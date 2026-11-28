@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T08:22:57.633Z",
+  "generatedAt": "2026-11-28T20:31:12.673Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
       "ok": true,
-      "count": 83,
+      "count": 86,
       "error": null
     },
     {
@@ -76,12 +76,68 @@
   ],
   "items": [
     {
+      "title": "Energies, Vol. 19, Pages 5776: Low-Carbon Optimal Scheduling of RIES Considering Source-Load Coordination Under Green Certificate and Carbon Trading",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5776",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "To achieve efficient clean energy accommodation and low-carbon economic operation of regional integrated energy systems (RIES), this paper proposes an optimal scheduling strategy that considers source&amp;ndash;load coor…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5773: Mitigation of Double-Line-Frequency DC-Link Current Ripple in Four-Wire T-NPC Converters Under Asymmetric Phase-Power Operation",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5773",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "The article addresses the mitigation of low-frequency current ripples in the DC link of a battery energy storage interface. Current ripples superimposed on the average battery current can increase losses and charge/disch…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5775: A Column-and-Constraint Elimination Method for Model Simplification of Local Energy Markets",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5775",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "Local energy markets (LEMs) enable the coordination of distributed energy resources (DERs), but their optimization models suffer from high dimensionality and tightly coupled constraints. This paper proposes a column-and-…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5774: Wind Turbine Blade Defect Detection and Localization with Attention and Dual-Target Supervision",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5774",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "Low-contrast boundaries and elongated defects in aerial wind turbine images make defect recognition and bounding-box placement difficult. When two annotators draw different boxes, the regression benefit of retaining both…"
+    },
+    {
       "title": "Energies, Vol. 19, Pages 5772: Adaptive Multi-Model Forecasting of Transformer Dissolved Gases from Short Monitoring Histories",
       "link": "https://www.mdpi.com/1996-1073/19/23/5772",
       "source": "Energies (MDPI)",
       "category": "energy",
       "published": "2026-11-28T00:00:00.000Z",
       "excerpt": "Short dissolved-gas histories are useful for transformer condition assessment, but they make record cleaning and predictor selection uncertain. We present a data-constrained forecasting pipeline that combines operating-s…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3845: A Nondimensional Physics-Informed Neural Network with CVT Adaptive Sampling for Electromagnetic Field Simulation in Electromagnetic Rail Launch Model",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3845",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "A novel nondimensional physics-informed neural network (ND-PINN) with centroidal Voronoi tessellation (CVT) adaptive sampling (CVT-ND-PINN) is proposed to simulate the spatiotemporal evolution of the electromagnetic fiel…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3844: CAE-Based Process Methodology and Optimization for Gas-Assisted Injection Molding",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3844",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "Standard and overflow gas-assisted injection molding (GAIM) of a handle were compared through Moldflow simulations with five-factor, four-level L16(45) orthogonal designs, with range and variance analysis, establishing a…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3843: Effects of Inclination and Gas Injection Rate on CO2 Migration and Sweep Characteristics During Gravity-Assisted CO2 Flooding in Low-Permeability Reservoirs",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3843",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-28T00:00:00.000Z",
+      "excerpt": "To characterize preferential CO2 migration in low-permeability reservoirs, oil&amp;ndash;gas relative-permeability tests were conducted at 56 &amp;deg;C and 5 MPa (gaseous, immiscible) and 18 MPa (supercritical, above th…"
     },
     {
       "title": "Processes, Vol. 14, Pages 3842: Membrane Separation for Helium Recovery from Boil-Off Gas: Process Design and Aspen Plus HYSYS Simulation",
@@ -300,38 +356,6 @@
       "excerpt": "CO2 storage with enhanced gas recovery (CSEGR) can raise recovery in tight sandstone reservoirs while retaining injected CO2, but the relative influence of transport and flow properties on these two targets is rarely com…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 5767: Where Are Poland&rsquo;s Agricultural Biogas Plants? Livestock Density and Municipal Context",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5767",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Are agricultural biogas plants in Poland more common in municipalities with high livestock densities? We linked the October 2026 register of the National Support Centre for Agriculture with livestock data from the 2020 A…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5765: Failure-Mode-Based Health Assessment of Major Power Equipment in MVDC Converter Stations",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5765",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Medium-voltage direct current (MVDC) converter stations integrate conventional power equipment and power-electronic components with distinct failure and degradation characteristics, making unified health assessment chall…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5761: Grid-Interactive Residential Buildings as Distributed Flexibility Providers: A Network-Constrained Energy Management Framework",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5761",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "The growing penetration of distributed energy resources, smart building technologies, and advanced control systems is transforming residential buildings from passive electricity consumers into active participants in mode…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5763: A Study on Grounding Fault Diagnosis for a 500 kV AC Submarine Cable Using a 1D-CNN&ndash;BiLSTM Hybrid Neural Network Model",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5763",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Extra-high voltage submarine cables serve as a vital component for new energy grid integration and island power grids, and reliable diagnosis of their grounding faults is of great significance to the safe and stable oper…"
-    },
-    {
       "title": "Processes, Vol. 14, Pages 3839: An Overview of Unconventional Photovoltaic Applications and the Numerical Methods Used in Their Design and Optimization",
       "link": "https://www.mdpi.com/2227-9717/14/23/3839",
       "source": "Processes (MDPI)",
@@ -378,30 +402,6 @@
       "category": "processing",
       "published": "2026-11-27T00:00:00.000Z",
       "excerpt": "Hydrogenases play roles in microbial anaerobic metabolism, yet their distribution and conservation across Enterobacteriaceae remain incompletely characterized. Their ability to catalyze reversible H2 conversion highlight…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3832: Numerical Analysis and Optimization of Load Uniformity in a Coiled Tubing Injector Head Clamping System for Deep Well Operations",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3832",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "As downhole operation depth increases, the structural optimization of the coiled tubing injector head clamping system becomes increasingly critical for deep well operations. This study addresses key issues, including ins…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3833: Physically Consistent, Regime-Aware Forecasting of Net Active and Reactive Power for PV&ndash;Battery Microgrids",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3833",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Forecasts at the grid connection of a photovoltaic (PV)&amp;ndash;battery site must respect physical laws and control logic that PV-only forecasters ignore. Using 21 months of 5 min grid-meter data (net active power P, r…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3829: Effect of Cobalt- and Nickel-Ion-Modified Zeolite on the Properties of Rubber Compounds",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3829",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "This study evaluates natural zeolite from the Chankanay deposit modified with cobalt (ZMC) and nickel (ZMN) ions as an alternative to conventional metal naphthenate adhesion promoters in isoprene rubber compounds bonded…"
     },
     {
       "title": "Repsol, Eni jointly commit $2bn to Venezuelan PDVSA ventures",
@@ -644,6 +644,14 @@
       "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Ida Lykke Fabricius"
     },
     {
+      "title": "Repurposing depleted hydrocarbon reservoirs of the Tano Basin, Ghana, for CO 2 -plume geothermal energy and geological CO 2 storage: A review of status, feasibility and research gaps",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005907?dgcid=rss_sd_all",
+      "source": "Geoenergy Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Kwesi Mensah Duodu-Turkson, Stephen Adjei, Raymond Timpong, Nana Kofi Omane Achamfour Frempong, Thomas Davor"
+    },
+    {
       "title": "Distributed fiber optic sensors for energy transition: Applications, challenges, and future opportunities",
       "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005737?dgcid=rss_sd_all",
       "source": "Geoenergy Science and Engineering",
@@ -722,14 +730,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Changping Li, Haixin Deng, Xiaohui Wang, Yunjun Li, Rulei Qin, Haowen Chen, Guole Yin, Yanjiang Yu"
-    },
-    {
-      "title": "In-situ CT characterization of pore-fracture evolution and H 2 /N 2 apparent permeability in pre-damaged salt rock under high-temperature triaxial conditions",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005786?dgcid=rss_sd_all",
-      "source": "Geoenergy Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Han Jiazhang, Meng Tao, Li Zhihong, Yu Guofeng, Su Chaohui, Xu Yifan"
     },
     {
       "title": "A review of vertical closed-loop geothermal heating and cooling systems with an Emphasis on the importance of the subsurface",
@@ -836,44 +836,44 @@
       "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Haotian Shi, Xufei Wen, Yongcun Fan, Yuyu Zhu, Jianhong Liang, Yongkang Zheng, Qi Huang"
     },
     {
-      "title": "Synergistic regulation of Co-acid dual sites for enhanced selective hydrodeoxygenation of furfural to 2-methylfuran over Co/Al 2 O 3 catalysts",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041682?dgcid=rss_sd_all",
+      "title": "Moisture adsorption and swelling of briquettes made of torrefied biomass: Divergent correlations with torrefaction severity factors",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041220?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Huiqi Ma, Wenman Liu, Min Li, Mengran Li, Jiaxi Wang, Shiwei Liu, Sai Geng, Lu Li, Minjuan Zhao, Yue Liu"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Martin Cooke-Willis, Bruce Kenah, Peter Hall, Bing Song"
     },
     {
-      "title": "A quantitative study relating surfactant concentration to middle-phase microemulsion phase behavior and oil recovery factor",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041578?dgcid=rss_sd_all",
+      "title": "A steam-enthalpy-aware algebraic model for equilibrium adiabatic flame temperature in steam-injected hydrocarbon–air combustion",
+      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604175X?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Moyi Li, Yiwei Fang, Guangzhi Liao, Zhengdong Lei, Yan Zhang, Xuezhi Zhao, Yujun Feng"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Hasan Kayhan Kayadelen"
     },
     {
-      "title": "Coal rank-dependent evolution of pore structure and coalbed methane (CBM) transport in anthracite and coking coal under hot steam injection",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040652?dgcid=rss_sd_all",
+      "title": "Fuel blending and CO 2 dilution effects on the H 2 /CH 4 oxyfuel flame stabilization in a micromix burner",
+      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604192X?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Minghao Chu, He Li, Quanle Zou, Yi Lu, Wei Yang, Jiexin Lu, Shiliang Shi, Yidu Hong"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Hai Huang, Weijie Zhang, Yuehao You, Haifeng Liu, Jinhua Wang, Zuohua Huang"
     },
     {
-      "title": "An omni-mechanistic dynamic model framework for circulating fluidized bed power plants",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041529?dgcid=rss_sd_all",
+      "title": "Experimental investigation of bedding effects on dynamic water migration during spontaneous imbibition in coal",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041669?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Xiannan Hu, David Pallarès, Diana Carolina Guio Perez, Haowen Wu, Tuo Zhou, Man Zhang, Hairui Yang"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Yongshuai Lai, Cheng Zhai, Hexiang Xu, Hongda Wen, Jizhao Xu, Yong Sun, Yangfeng Zheng, Aikun Chen, Hongyang Xu, Jing Huang, Zijian Yu"
     },
     {
-      "title": "Numerical investigation of boron-particle combustion characteristics in a scramjet combustor under O 2 /H 2 O conditions",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041207?dgcid=rss_sd_all",
+      "title": "Experimental study on CO 2 mineralization and gas–liquid mass transfer enhancement by carbonic anhydrase in a calcium hydroxide slurry bubble column",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041372?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Shulong Yang, Xibo Wang, Pengfei Ji, Jingbo Wang"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Qiru Jin, Weiling Li, Yang Zhang, Xuejiao Liu, Wenjing Zhao, Jian Sun, Yafei Guo, Chuanwen Zhao"
     }
   ]
 }
