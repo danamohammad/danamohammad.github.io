@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T07:55:16.192Z",
+  "generatedAt": "2026-11-29T20:51:21.593Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
       "ok": true,
-      "count": 86,
+      "count": 87,
       "error": null
     },
     {
@@ -76,12 +76,28 @@
   ],
   "items": [
     {
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "link": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-11-29T10:50:59.000Z",
+      "excerpt": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage."
+    },
+    {
       "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
       "source": "ScienceDaily — Geology",
       "category": "geoscience",
       "published": "2026-11-29T04:15:58.000Z",
       "excerpt": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest cr…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5779: Optimization of Well Configurations and Production&ndash;Injection Parameters in Sandstone Geothermal Reservoirs Using Thermo-Hydro-Mechanical Coupled Modeling",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5779",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Optimizing well spacing, well configurations and production&amp;ndash;injection parameters is crucial for maintaining the hydraulic and thermal performance of sandstone geothermal reservoirs during long-term exploitation…"
     },
     {
       "title": "Energies, Vol. 19, Pages 5778: Development and Experimental Validation of an Evapotranspiration-Based Thermo-Electrical Model for a Portable Hortovoltaic System Under Arid Climatic Conditions",
@@ -98,6 +114,30 @@
       "category": "energy",
       "published": "2026-11-29T00:00:00.000Z",
       "excerpt": "This manuscript investigates the energy potential of spontaneously developing vegetation in post-mining areas by integrating field biomass measurements, calorific characterization, environmental variables, and satellite-…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3848: Pressurized Water&ndash;Ethanol Extraction of Macrocystis pyrifera: Balancing Phenolic Recovery and Antioxidant Capacity Against Reducing Sugar Co-Extraction and Hydroxymethylfurfural Formation",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3848",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Brown seaweeds are exploited industrially mainly for their alginate and other hydrocolloids, whereas their phenolic fraction, including phlorotannins, remains underexploited. This study evaluated the pressurized liquid e…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3846: Techno-Economic Feasibility of Grid-Connected Residential PV Systems Under Highly Subsidized Electricity Tariffs",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3846",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-29T00:00:00.000Z",
+      "excerpt": "This study presents a techno-economic assessment and extended financial sensitivity analysis of a grid-connected residential photovoltaic (PV) system under Mexico&amp;rsquo;s highly subsidized electricity Tariff 1F. A re…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3847: Development and Experimental Validation of a Split-Mass U-Tube Coriolis Flowmeter with Enhanced Sensitivity",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3847",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-11-29T00:00:00.000Z",
+      "excerpt": "A split-mass U-tube Coriolis flowmeter is proposed to enhance the sensitivity of mass flow measurement. A lumped-parameter model is developed to characterize the dynamic behavior of the flowmeter and compare its performa…"
     },
     {
       "title": "Energies, Vol. 19, Pages 5776: Low-Carbon Optimal Scheduling of RIES Considering Source-Load Coordination Under Green Certificate and Carbon Trading",
@@ -276,14 +316,6 @@
       "excerpt": "Each spring, warmer temperatures can bring earlier leaf-out, while rising atmospheric carbon dioxide can stimulate plant growth, allowing land ecosystems to absorb more carbon. Yet a study published in Nature Plants on N…"
     },
     {
-      "title": "Ozone hole one of the largest in decades",
-      "link": "https://phys.org/news/2026-11-ozone-hole-largest-decades.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-11-27T18:20:05.000Z",
-      "excerpt": "In contrast to the 2025 seasonal ozone hole above Antarctica, which was the fifth smallest since 1992, this year's ozone hole ranks as one of the largest in 48 years, based on long-term atmospheric observations, includin…"
-    },
-    {
       "title": "Forte reports up to 5.8bbbl of prospective oil at Harrier, Alaska",
       "link": "https://www.offshore-technology.com/news/forte-5-8bbbl-prospective-oil-harrier-alaska/",
       "source": "Offshore Technology",
@@ -356,14 +388,6 @@
       "excerpt": "Buildings can support electricity-grid services through flexible energy use, but dependable delivery requires more than efficient local scheduling. This scoping review examines how artificial intelligence (AI) methods an…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 5766: Surfactant-Stabilized Iron Oxide&ndash;Decorated Halloysite Nanotubes for EOR in Carbonate Porous Media",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5766",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Surfactant&amp;ndash;nanoparticle formulations offer potential for enhanced oil recovery (EOR) in carbonate reservoirs. Iron oxide&amp;ndash;decorated halloysite nanotubes (IO@HNTs), containing Fe3O4 and FeOOH, were prep…"
-    },
-    {
       "title": "Processes, Vol. 14, Pages 3839: An Overview of Unconventional Photovoltaic Applications and the Numerical Methods Used in Their Design and Optimization",
       "link": "https://www.mdpi.com/2227-9717/14/23/3839",
       "source": "Processes (MDPI)",
@@ -386,30 +410,6 @@
       "category": "processing",
       "published": "2026-11-27T00:00:00.000Z",
       "excerpt": "Green and environmental processes are potentially the major trend in applied research related to critical fields such as water and wastewater treatment, and the treatment and valorization of solid waste [1,2]. [...]"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3836: A Deep Learning Parallel Search Method for the Effective Multiplication Factor of the Neutron Diffusion Equation",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3836",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Calculating the effective multiplication factor (keff) is fundamental to nuclear reactor criticality safety analysis. A parallel search method using a physics-informed neural network (PINN) with a fully connected archite…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3835: Deep Learning-Based Identification and Quantitative Characterization of Natural Microfractures Across Different Shale Lithofacies",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3835",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Natural microfractures are critical to shale pore and fracture systems, influencing reservoir storage and fluid flow. However, slender geometries, varied trace patterns, and complex mineral backgrounds hinder accurate id…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3834: Comparison Between hyc Operon in Escherichia coli (W3110) and Enterobacter roggenkampii Using Bioinformatics Analysis",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3834",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Hydrogenases play roles in microbial anaerobic metabolism, yet their distribution and conservation across Enterobacteriaceae remain incompletely characterized. Their ability to catalyze reversible H2 conversion highlight…"
     },
     {
       "title": "Repsol, Eni jointly commit $2bn to Venezuelan PDVSA ventures",
@@ -676,6 +676,22 @@
       "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Zenefa Rahaman, Shashank Shekhar, Zahir Abbas Rahaman, Mohan Kelkar, Sandip Sen"
     },
     {
+      "title": "Integrated uncertainty evaluation, data assimilation and robust optimization of CO 2 injection in the Rio Bonito Formation: Focusing on geomechanical aspects",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005919?dgcid=rss_sd_all",
+      "source": "Geoenergy Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Amin Izadpanahi, Paulo Ranazzi, Colombo Celso Gaeta Tassinari, Marcio Augusto Sampaio"
+    },
+    {
+      "title": "Study on the suitable buried depth range of the shallow-deepened ground source heat pump system based on the heat exchange rate during the cooling period",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005889?dgcid=rss_sd_all",
+      "source": "Geoenergy Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Hongzhi Zhang, Zongwei Han, Xueping Zhang, Jinghao Zhang, Yimei Lv, Lingyan Yang"
+    },
+    {
       "title": "Perforation geometry effects on cement sheath stress in shallow Waseca Formation CO 2 injection well",
       "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005798?dgcid=rss_sd_all",
       "source": "Geoenergy Science and Engineering",
@@ -714,22 +730,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Rishabh Tripathi, Sandeep D. Kulkarni, Ali Saeedi, Mohammad Sarmadivaleh"
-    },
-    {
-      "title": "CO 2 storage and methane recovery during CO 2 -ECBM: Key geological and operational controls",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005713?dgcid=rss_sd_all",
-      "source": "Geoenergy Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Lin Ye, Haiwen Yu, Chao Jia, Jiayi Du, Guangyao Chi"
-    },
-    {
-      "title": "Diagnostic approaches to fault detection in deep-sea mud lifting pumps",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005683?dgcid=rss_sd_all",
-      "source": "Geoenergy Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Changping Li, Haixin Deng, Xiaohui Wang, Yunjun Li, Rulei Qin, Haowen Chen, Guole Yin, Yanjiang Yu"
     },
     {
       "title": "A review of vertical closed-loop geothermal heating and cooling systems with an Emphasis on the importance of the subsurface",
@@ -844,36 +844,36 @@
       "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Martin Cooke-Willis, Bruce Kenah, Peter Hall, Bing Song"
     },
     {
-      "title": "A steam-enthalpy-aware algebraic model for equilibrium adiabatic flame temperature in steam-injected hydrocarbon–air combustion",
-      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604175X?dgcid=rss_sd_all",
+      "title": "Dynamic electrified CO 2 hydrogenation to methanol over magnetically heated Cu/ZnO catalysts",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040603?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Hasan Kayhan Kayadelen"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Anej Blažič, Anja Sedminek, Stanislav Iakushkin, Aleksandra Zamljen, Andraž Teržan, Blaž Likozar, Ilja Gasan Osojnik Črnivec, Janvit Teržan"
     },
     {
-      "title": "Fuel blending and CO 2 dilution effects on the H 2 /CH 4 oxyfuel flame stabilization in a micromix burner",
-      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604192X?dgcid=rss_sd_all",
+      "title": "Upcycling spent battery-derived manganese into CuMn 2 O 4 nanoparticles for efficient ethanol electrooxidation",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041797?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Hai Huang, Weijie Zhang, Yuehao You, Haifeng Liu, Jinhua Wang, Zuohua Huang"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Sapna Devi, Sushma Kumari, Menaka Jha"
     },
     {
-      "title": "Experimental investigation of bedding effects on dynamic water migration during spontaneous imbibition in coal",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041669?dgcid=rss_sd_all",
+      "title": "Oxygenated aromatic blending of methyl benzoate into TPRF surrogates: Sooting propensity, soot reactivity, and nanostructural characterization for advanced gasoline formulations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041943?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Yongshuai Lai, Cheng Zhai, Hexiang Xu, Hongda Wen, Jizhao Xu, Yong Sun, Yangfeng Zheng, Aikun Chen, Hongyang Xu, Jing Huang, Zijian Yu"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Rafiq Bin Hassan, Pranay Kumar, Abhijeet Raj, Emir Yilmaz, Mitsuhisa Ichiyanagi, Takashi Suzuki"
     },
     {
-      "title": "Experimental study on CO 2 mineralization and gas–liquid mass transfer enhancement by carbonic anhydrase in a calcium hydroxide slurry bubble column",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041372?dgcid=rss_sd_all",
+      "title": "Deep eutectic solvent swelling coupled with air carbonization of coal toward defect-rich hierarchical porous carbons for flexible zinc-ion hybrid capacitors",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041700?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Qiru Jin, Weiling Li, Yang Zhang, Xuejiao Liu, Wenjing Zhao, Jian Sun, Yafei Guo, Chuanwen Zhao"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part E Author(s): Xingxing Bai, Pengxu Ren, Yafen Zheng, Xiaomei Yang, Dongling Wu, Bo Li, Dianzeng Jia, Tao Wang"
     }
   ]
 }
