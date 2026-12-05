@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:09:30.101Z",
+  "generatedAt": "2026-12-05T08:22:06.135Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": true,
-      "count": 6,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "no items parsed"
     },
     {
       "name": "Phys.org — Earth",
@@ -75,6 +75,110 @@
     }
   ],
   "items": [
+    {
+      "title": "Portable test strip can detect phosphate pollution in water",
+      "link": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-05T00:00:01.000Z",
+      "excerpt": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quali…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5935: Experimental Study on Stress Sensitivity of Threshold Pressure Gradient in Tight Gas Reservoirs",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5935",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Stress-dependent gas flow can exhibit distinct loading and unloading responses in tight reservoir rocks. This study examines the hysteresis of the apparent threshold pressure gradient (TPG) and gas permeability using nit…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5934: Coordinated Supplementary Damping for Photovoltaic and Grid-Forming Energy Storage Systems over a Wide Range of Grid Inductances",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5934",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Photovoltaic generation is increasingly integrated with energy storage, but interactions between grid-following (GFL) photovoltaic converters, grid-forming (GFM) storage converters, and the network can cause oscillatory…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5932: Techno-Economic and Emission Assessment of Electric Vehicle Integration in Renewable Energy-Based Microgrids: A HOMER Grid Case Study in Egypt",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5932",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Electric vehicles (EVs) have attracted considerable attention as a promising alternative to conventional vehicles because of their potential to reduce fossil fuel consumption and greenhouse gas emissions. This study inve…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5933: The Impact of Electric Vehicle Diffusion on Renewable Energy Transition Pathways: A Scenario-Based Analysis",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5933",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "The growing adoption of electric vehicles (EVs) can support the transition to a net-zero energy system by reducing transport emissions and fossil fuel consumption. Nevertheless, large-scale EV deployment may create addit…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5931: Gas-Bearing Characteristics and Enrichment Controlling Factors of Deep Coalbed Methane in the Badaowan Formation, Fukang Mining Area, Southern Margin of the Junggar Basin",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5931",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Deep coalbed methane (CBM) enrichment in low- to medium-rank coals remains poorly constrained along the southern margin of the Junggar Basin. This study integrates geological records, coal petrography, pressure-dependent…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5930: Quantifying Nanoscale Pore Accessibility in Lacustrine Shales from China: A Comparative SANS Study of the Ordos, Bohai Bay, and Songliao Basins",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5930",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Pore accessibility is a key control on shale oil mobility, yet comparative studies across lacustrine shales remain scarce. Six samples from the Chang 73 Member (Ordos Basin), the lower Shahejie Formation (Bohai Bay Basin…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5929: Development and Evaluation of a Web-Based Digital Twin Prototype for Flood Risk Monitoring of Electrical Power Infrastructure in Almaty",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5929",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Urban flooding poses a significant threat to electrical power infrastructure, particularly in mountainous cities with rapidly changing river flows. This study presents a web-based digital twin prototype for hydrological…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3956: Coupled Thermo-Hydro-Mechanical Simulation of a Two-Dimensional Fractured Geothermal Reservoir Based on Discrete Fracture Networks",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3956",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "To investigate how fracture network geometry affects heat extraction from high-temperature geothermal reservoirs, discrete fracture networks (DFNs) were generated using Monte Carlo sampling and fractal geometry. A two-di…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3955: Simulation of Vertical Hydraulic Fracture Propagation and Interwell Fracture Interaction in Multilayered Shale Reservoirs",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3955",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-05T00:00:00.000Z",
+      "excerpt": "A three-dimensional, hydro-mechanically coupled lattice model implemented in XSite is used to examine cross-layer hydraulic fracture propagation and sequential interwell fracture geometry in a layered shale reservoir. Fo…"
+    },
+    {
+      "title": "Traffic is heating up your city, new maps show",
+      "link": "https://phys.org/news/2026-12-traffic-city.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-04T23:20:01.000Z",
+      "excerpt": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of th…"
+    },
+    {
+      "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
+      "link": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-04T21:40:02.000Z",
+      "excerpt": "If any of the clothes in your wardrobe are from a big brand, it's likely some were sewn by one of Cambodia's 900,000 garment workers."
+    },
+    {
+      "title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+      "link": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-04T21:20:03.000Z",
+      "excerpt": "A day at the beach in many parts of Australia can come with an unwelcome surprise: bluebottles."
+    },
     {
       "title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
       "link": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
@@ -140,38 +244,6 @@
       "excerpt": "In February 2011, University of Utah graduate students walked out to the middle of frozen Fish Lake in central Utah. They drilled a hole in the ice and lowered a coring device on a cable through 100 feet (30 meters) of w…"
     },
     {
-      "title": "Hot El Niño conditions set to stick around until at least March",
-      "link": "https://phys.org/news/2026-12-hot-el-nio-conditions.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-04T15:40:01.000Z",
-      "excerpt": "The record-breaking El Niño, which has had a major impact on weather and climate in many parts of the world, will last well into 2027, according to the latest El Niño/La Niña Update from the World Meteorological Organiza…"
-    },
-    {
-      "title": "How working toward climate goals might affect housing affordability",
-      "link": "https://phys.org/news/2026-12-climate-goals-affect-housing.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-04T15:00:06.000Z",
-      "excerpt": "As cities across the country aim to reduce carbon emissions, the building sector has emerged as a primary target for strict new energy efficiency mandates. While these policies are effective at making homes more energy-e…"
-    },
-    {
-      "title": "Declining salmon populations could increase mercury exposure for Indigenous communities",
-      "link": "https://phys.org/news/2026-12-declining-salmon-populations-mercury-exposure.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-04T14:40:10.000Z",
-      "excerpt": "For generations, salmon have been central to the diets and cultural traditions of Indigenous communities along Alaska's Yukon River. But as salmon populations have plummeted, access to this vital food source has dwindled…"
-    },
-    {
-      "title": "Cave sediments suggest 2021 Henan flood was unprecedented in 7,200 years",
-      "link": "https://phys.org/news/2026-12-cave-sediments-henan-unprecedented-years.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-04T13:30:01.000Z",
-      "excerpt": "A sediment deposit approximately 7 centimeters (2.8 inches) thick, left by the extreme rainstorm and flooding event of July 20, 2021, in Gaozhuang Cave in northern Henan province, provides insight into extreme flooding i…"
-    },
-    {
       "title": "OKEA begins production at Bestla field in North Sea",
       "link": "https://www.offshore-technology.com/news/okea-begins-production-bestla-north-sea/",
       "source": "Offshore Technology",
@@ -194,54 +266,6 @@
       "category": "industry",
       "published": "2026-12-04T07:41:19.000Z",
       "excerpt": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia."
-    },
-    {
-      "title": "From Fluxes to Traits: Uncertainty-aware one-point estimation of ecosystem-scale maximum carboxylation rate",
-      "link": "https://arxiv.org/abs/2612.05137",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2612.05137v1 Announce Type: new Abstract: The maximum carboxylation rate ($V_{cmax}$) is a key plant functional trait for modeling terrestrial carbon and water cycling. Eddy-covariance (EC) networks provide opportu…"
-    },
-    {
-      "title": "Surface-Wave Dispersion and Sensitivities in Vertically Transversely Isotropic Media Using Richardson Extrapolation and Automatic Differentiation",
-      "link": "https://arxiv.org/abs/2612.05744",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2612.05744v1 Announce Type: new Abstract: We develop a method for calculating Love- and Rayleigh-wave dispersion and sensitivities in horizontally layered, vertically transversely isotropic media with smooth gradie…"
-    },
-    {
-      "title": "Dual-Layer Bayesian Inverse Inference of Geotechnical Properties during Microtunneling: A Latent Variable Modeling Approach",
-      "link": "https://arxiv.org/abs/2612.04610",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2612.04610v1 Announce Type: cross Abstract: Lubrication is widely used in microtunneling to reduce pipe-soil interface friction, which fundamentally alters force transfer mechanisms. Measurements collected by micro…"
-    },
-    {
-      "title": "Forecasting Seismic Wavefields with Latent Flow Matching for Earthquake Early Warning",
-      "link": "https://arxiv.org/abs/2612.05146",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2612.05146v1 Announce Type: cross Abstract: Earthquake early warning requires accurate forecasts of ground shaking from seismic observations collected shortly after rupture onset. Forecasting large earthquakes is p…"
-    },
-    {
-      "title": "The Oxygen Fugacity Gradient of Rocky Worlds",
-      "link": "https://arxiv.org/abs/2612.06151",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2612.06151v1 Announce Type: cross Abstract: Oxygen fugacity is a key controlling parameter in rocky bodies (Solar system planets and moons, and exoplanets), as it describes the oxidation state of their mantles and…"
-    },
-    {
-      "title": "A Spectral-Domain Pseudo-Inverse Method for True 3D Gravity Inversion",
-      "link": "https://arxiv.org/abs/2608.11014",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-04T05:00:00.000Z",
-      "excerpt": "arXiv:2608.11014v4 Announce Type: replace Abstract: The main difficulty in 3D gravity inversion is that surface observations lack vertical wavenumber information, making the problem underdetermined and depth resolution p…"
     },
     {
       "title": "Energies, Vol. 19, Pages 5928: Dynamic Charging Schedule of Electric Buses for PV Surplus Power Utilization and Shelter Resilience Under Foreseeable Disasters",
@@ -282,62 +306,6 @@
       "category": "energy",
       "published": "2026-12-04T00:00:00.000Z",
       "excerpt": "With the continued development of new power systems, increasing wind and solar penetration has intensified the challenges of renewable energy accommodation and system regulation. Water electrolysis enables the temporal a…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5923: Multi-Factor Analysis of Window Depth Within Hempcrete Wall Regarding Thermal Bridging, Daylighting and Solar Gains for Energy Optimization",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5923",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "In light of the increasing requirements for energy efficiency and low-emission construction, alternative material technologies and their efficient applications are needed. The objective of this study was to perform a mul…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5922: Benchmarking Physics-Guided Learning Against Explicit Control for Fuel Cell Hybrid Vehicle Energy Management: A Vehicle-Level Evaluation Protocol at Moderate Ambient Temperature",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5922",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Learned energy-management policies for fuel cell hybrid vehicles are often trained on myopic labels and evaluated offline or on one cycle. This benchmarking study defines a vehicle-level evaluation protocol and applies i…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5921: Influence of Production Pressure Differential and Gas&ndash;Oil Ratio on the Apparent Viscosity and Recovery of Foamy Oil",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5921",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Foamy oil can increase the primary recovery of conventional heavy oil by 8&amp;ndash;15 percentage points. However, the relationship between its apparent viscosity and production conditions, as well as the effect of appa…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5920: Fa&ccedil;ade and Module Standardization for Early-Stage BIPV Planning in Apartment Buildings: A Rule-Based Parametric Approach",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5920",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Building-integrated photovoltaics (BIPVs) are a key technology for improving energy self-sufficiency in urban zero-energy buildings (ZEBs) with limited space for photovoltaic installation. However, variations in building…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5919: Transient Stability Limits for System Restoration Under Varying DER Penetration Levels",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5919",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Power system restoration and black start process is becoming increasingly challenging especially with the growing penetration of distributed energy resources (DERs). The grid is inherently weak during the early stages of…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5918: Two-Stage Capacity Configuration of Rural Multi-Energy Complementary Distributed Energy Systems Under Rule-Based Dispatch",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5918",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Rural energy systems are usually characterized by dispersed resources, seasonal demand, and limited multi-energy coordination. This study formulates a two-stage framework for capacity configuration of rural multi-energy…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5917: Modeling and Experimental Investigation of Active Shunt Losses in Medium-Voltage Overhead Lines",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5917",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Active shunt losses associated with the equivalent shunt conductance of medium-voltage overhead lines are commonly neglected in technical-loss assessments. Under actual operating conditions, however, weather conditions,…"
     },
     {
       "title": "Processes, Vol. 14, Pages 3954: Zinc Vapor-Induced Disintegration Kinetics of Industrial WC-Co Cemented Carbides: Experimental Investigation and Shrinking Core Analysis",
@@ -418,22 +386,6 @@
       "category": "processing",
       "published": "2026-12-04T00:00:00.000Z",
       "excerpt": "Background: Secondary hydrate formation during production from shallow gas hydrate reservoirs in deep water is a persistent flow-assurance risk, and kinetic hydrate inhibitors (KHIs) that delay nucleation are one mitigat…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3944: Valorization of Livestock Manure into Biochar: Effects of Pyrolysis Temperature and Feedstock Particle Size on Solid-Phase Carbon Yield and Physicochemical Properties",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3944",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Manure composition may influence both the mass of carbon recovered in biochar per unit mass of dry feedstock and the pore structure that develops during pyrolysis. This study compared biochars produced from pig, chicken,…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3943: Modulating Interstage Backmixing in a Multistage Compartmented Agitated Column by a Shaft-Mounted Rotating Disk: Effects of Axial Position and Disk&ndash;Baffle Spacing",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3943",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "In multistage stirred tanks, the annular clearance between the fixed baffle opening and the agitator shaft is the main passage for interstage exchange, and the resulting backmixing broadens the residence time distributio…"
     },
     {
       "title": "EIG-managed MidOcean acquires 13.05% economic interest in Santos",
@@ -874,6 +826,54 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
+    },
+    {
+      "title": "Off-design thermodynamic performance of an ammonia cracking integrated gas turbine system under different heat-supply configurations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041384?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Bimal Bhandari, Junsung Kim, Gyungmin Choi, Yeseul Park"
+    },
+    {
+      "title": "Model-informed strategies for mitigating platinum loss in polymer electrolyte membrane fuel cells",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126042298?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Gerard Agravante, Jeff Gostick"
+    },
+    {
+      "title": "Gasoline injection strategies for ammonia–gasoline spark-ignition engines",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043255?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Ying Ding, Qingxuan Wang, Zezhong Wang, Dong Han, Zhen Huang"
+    },
+    {
+      "title": "Mechanisms and mitigation of dryout-induced waterwall tube overheating in a supercritical boiler under low-load conditions",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040366?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Jingwen Yan, Yan Xie, Xin Liu, Chi Li, Xinying Li, Donghao Jin, Jian Li, Heyang Wang"
+    },
+    {
+      "title": "Lean-burn combustion characteristics of CNG-gasoline dual-fuel operation in a gasoline direct injection engine",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040809?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Ankur Kalwar, Avinash Kumar Agarwal"
+    },
+    {
+      "title": "Regulation mechanism of heterogeneous pore-throat structures on confined adsorption and mass transfer of CO 2 in quartz nanoslits: A molecular simulation study",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043140?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Lei Zhao, Fei Zhang, Yansong He, ShuRui Guo, Cheng Zhong, Zhan Meng"
     }
   ]
 }
