@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T08:06:15.357Z",
+  "generatedAt": "2026-12-06T20:53:32.423Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
       "ok": true,
-      "count": 53,
+      "count": 55,
       "error": null
     },
     {
@@ -76,12 +76,116 @@
   ],
   "items": [
     {
+      "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+      "link": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-06T18:00:02.000Z",
+      "excerpt": "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, h…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5953: Artificial Intelligence and Smart Algorithms for Wind Energy Systems: A Systematic Review of Forecasting, Nonlinear Control, Monitoring and Power Quality Enhancement",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5953",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Artificial intelligence (AI) and smart optimisation algorithms are emerging as key enablers of high-performance, reliable and grid-friendly wind energy conversion systems (WECS). This systematic review compiles some of t…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5951: Physically Aligned Response Transfer with First-Conduction Margin Constraints for Intermittent Ground-Fault Timing",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5951",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Short first-conduction episodes can be obscured by stronger reconductions during intermittent ground faults. This paper derives an event-wise transfer budget that protects the label-defined first region throughout the un…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5952: Evolution and Future Trends of Artificial Intelligence-Based Home Energy Management Systems: A Bibliometric Analysis",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5952",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "The growing need to improve residential energy efficiency in response to the integration of renewable energy resources and the transition toward smart grids has accelerated research on AI-based HEMS. Consequently, this s…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5950: Temporal Dependence, Reliability and Operational Decisions in Wind Energy: A Selective Review",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5950",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Wind-generation models retain different information according to whether the task is prediction, continuity of supply, income assessment, or constrained operation. This selective narrative review examines recent works in…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5949: Numerical Investigation of a Floating Wind-Wave Platform with a Submerged Reaction-Body WEC: Mooring-Load Reduction and PTO-Damping Tuning",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5949",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Integrating a wave energy converter (WEC) with a floating wind platform may combine energy capture with load and motion control, but the outcome depends on environmental severity and power-take-off (PTO) impedance. A cou…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5948: UAV-Based Inspection and Maintenance Decision Support for Utility-Scale Photovoltaic Power Plants Using RGB and Thermal Imaging",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5948",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "This paper presents a modular framework designed to support the inspection of photovoltaic (PV) power plants using an unmanned aerial vehicle (UAV) equipped with synchronized red-green-blue (RGB) and thermal cameras. The…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5945: Asymmetric Relationships Between Fossil Fuel and CO2 Emission Allowance Prices and Stock Valuations of Selected Companies in Central and Eastern Europe: Implications for the Low-Carbon Transition",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5945",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "The low-carbon energy transition, stringent EU climate policies, and recurrent energy supply crises shape industrial operating costs and resilience in coal-dependent Central and Eastern European (CEE) economies. This stu…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5947: Charging Allocation and Expert-Informed Service Continuity for Electric Airport Ground Support Equipment Under Grid Constraints",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5947",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Electric airport ground support equipment (eGSE) relies on timely battery charging to maintain essential ground services. During electricity shortages, airport operators must decide how to distribute limited charging pow…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5946: Primary Frequency Response Requirements in Renewable-Rich Power Systems Under Deep Peak Shaving",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5946",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Deep peak shaving by synchronous thermal units has become a routine practice for accommodating renewable generation. However, assessments that neglect the resulting reduction in primary frequency-response (PFR) capabilit…"
+    },
+    {
       "title": "Energies, Vol. 19, Pages 5944: A Trajectory- and First-Cycle-Phase-Matched Mode Transition Strategy for Wide-Input Three-Mode LLC Resonant Converters",
       "link": "https://www.mdpi.com/1996-1073/19/23/5944",
       "source": "Energies (MDPI)",
       "category": "energy",
       "published": "2026-12-06T00:00:00.000Z",
       "excerpt": "This paper proposes a joint trajectory and first-cycle phase matching strategy for wide-input three-mode LLC resonant converters. A normalized piecewise state-trajectory model is established for full-bridge pulse-frequen…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3966: Evaluation of Oxidative Pretreatments for Laccase-Based Treatment of Industrial Polyurethane Foams at Different Service Stages",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3966",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "The condition of polyurethane foam (PUF) waste may influence its response to enzymatic treatment, but the benefits of oxidative pretreatment remain unclear. In this study, we explore the potential of laccase enzymes in d…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3965: Stress Distribution Beneath Remnant Coal Pillars and Goafs in Overlapping Multi-Seam Mining",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3965",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "Mining a lower coal seam beneath remnant pillars and adjacent goafs subjects the seam to concentrated loading and stress relief. This study combined an elastic half-plane analysis, scaled physical modeling, FLAC3D simula…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3964: Hydrochemical Characteristics of Formation Water in the First Member of Jurassic Shaximiao Formation in Zitong Area and Their Implications for Natural Gas Accumulation",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3964",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-06T00:00:00.000Z",
+      "excerpt": "The hydrochemical characteristics of formation water record geological and geochemical information associated with hydrocarbon generation, migration, accumulation and preservation. Earlier studies have shown that formati…"
     },
     {
       "title": "Processes, Vol. 14, Pages 3963: Intraday Rolling Scheduling Optimization for Photovoltaic-Storage-Compressed-Air Systems Considering Adaptive SOC Flexible Tracking and Electricity-Air Coupling",
@@ -106,6 +210,14 @@
       "category": "processing",
       "published": "2026-12-06T00:00:00.000Z",
       "excerpt": "After multi-stage fracturing of horizontal shale-gas wells, an improper flowback and blowdown schedule readily induces proppant flowback and irreversible damage to the conductivity of hydraulic fractures, which directly…"
+    },
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "source": "ScienceDaily — Energy Technology",
+      "category": "energy",
+      "published": "2026-12-05T21:29:51.000Z",
+      "excerpt": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades,…"
     },
     {
       "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
@@ -162,78 +274,6 @@
       "category": "energy",
       "published": "2026-12-05T00:00:00.000Z",
       "excerpt": "Water hyacinth (WH) is an invasive aquatic weed but also a renewable biomass resource. This life cycle assessment (LCA) evaluates the environmental and energy performance of co-digesting WH with food waste (FW) after dif…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5938: Measurement-Based Power-Quality Diagnosis and Design of a Hybrid STATCOM&ndash;Detuned Filter Scheme for a Steel Rolling Mill",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5938",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Power-quality (PQ) management in energy-intensive steel plants supports energy efficiency and carbon neutrality. Rolling-mill drives cause low power factor, repetitive voltage drop and flicker, and harmonic and interharm…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5937: Integrating an Open-Source IEC 61850 MMS Client with Commercial Protection Relays: Architecture, Engineering Workflow and Secondary-Injection Validation in a 150 kV Line-Bay Testbed",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5937",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Open-source IEC 61850 software is widely used in smart-grid research but has mostly been validated against software-emulated servers. This paper integrates OpenPLC61850, an open-source programmable logic controller (PLC)…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5940: Techno-Economic Evaluation of Coal-to-Hydrogen Coupled with CCUS: Regional Heterogeneity and CO2 Utilization Pathways in China",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5940",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Coal-to-hydrogen (CTH) production provides an important source of large-scale hydrogen supply, but its carbon-intensive nature poses challenges to the low-carbon transition of the hydrogen industry. Integrating carbon ca…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5941: Modeling Innovative, Investment-Energy-Independent Projects in Urban Planning Based on Smart Solutions: The Case of Ukraine",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5941",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Under conditions of military risk and the destruction of energy infrastructure, developing an energy-independent housing stock is a critically important task for the post-war reconstruction of Ukraine. The purpose of thi…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5939: Investigation of Chiller Performance with Drop-In Replacement of R-134a by R-1234ze(E) Based on Compressor Specific Speed",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5939",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "This study experimentally and numerically investigates the performance changes in an in-line two-stage centrifugal chiller after drop-in replacing R-134a refrigerant with R-1234ze(E) refrigerant. This study maintains the…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5936: Oxygen Chemistry in Fluoride Liquid-Fuel Systems: Interactions with Fuel Salts and Implications for the Fuel Cycle",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5936",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "In a fluoride liquid fuel, oxygen contamination moves uranium and thorium among dissolved fluoride complexes, oxyfluoride species and solid oxides; the ligand chemistry that drives this redistribution also sets the oxide…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5935: Experimental Study on Stress Sensitivity of Threshold Pressure Gradient in Tight Gas Reservoirs",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5935",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Stress-dependent gas flow can exhibit distinct loading and unloading responses in tight reservoir rocks. This study examines the hysteresis of the apparent threshold pressure gradient (TPG) and gas permeability using nit…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5934: Coordinated Supplementary Damping for Photovoltaic and Grid-Forming Energy Storage Systems over a Wide Range of Grid Inductances",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5934",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Photovoltaic generation is increasingly integrated with energy storage, but interactions between grid-following (GFL) photovoltaic converters, grid-forming (GFM) storage converters, and the network can cause oscillatory…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5932: Techno-Economic and Emission Assessment of Electric Vehicle Integration in Renewable Energy-Based Microgrids: A HOMER Grid Case Study in Egypt",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5932",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Electric vehicles (EVs) have attracted considerable attention as a promising alternative to conventional vehicles because of their potential to reduce fossil fuel consumption and greenhouse gas emissions. This study inve…"
     },
     {
       "title": "Processes, Vol. 14, Pages 3960: A Virtual-Impedance-Based DC-Side Stability Control Strategy for Multi-Terminal Flexible Interconnection Systems in Distribution Networks",
@@ -332,14 +372,6 @@
       "excerpt": "A newly developed ground-based lidar method can identify different types of ice crystals in clouds and distinguish their mixtures. The method was developed by a team led by professor Liu Dong at the Hefei Institutes of P…"
     },
     {
-      "title": "PFAS may remain in N.C. drinking water for decades",
-      "link": "https://phys.org/news/2026-12-pfas-nc-decades.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-04T19:30:01.000Z",
-      "excerpt": "A new study finds that per- and polyfluoroalkyl substances (PFAS) in groundwater near the Chemours Fayetteville Works fluorochemical manufacturing facility may remain there for nearly 30 years or more, beyond the limit o…"
-    },
-    {
       "title": "OKEA begins production at Bestla field in North Sea",
       "link": "https://www.offshore-technology.com/news/okea-begins-production-bestla-north-sea/",
       "source": "Offshore Technology",
@@ -362,30 +394,6 @@
       "category": "industry",
       "published": "2026-12-04T07:41:19.000Z",
       "excerpt": "Sarawak Shell, a part of Shell, has decided to proceed with the development of the Teja-Pepulut and Temu-Inai gas fields, located about 150km northwest of Bintulu, offshore Sarawak, Malaysia."
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3954: Zinc Vapor-Induced Disintegration Kinetics of Industrial WC-Co Cemented Carbides: Experimental Investigation and Shrinking Core Analysis",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3954",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Cemented carbides are essential for cutting and drilling applications but rely on critical raw materials such as tungsten and cobalt, making efficient recycling increasingly important. The industrial zinc process is a di…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3953: Hybrid Metaheuristics for Process Modelling and Control: A Unified Convergence Framework and Future Directions",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3953",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Hybrid metaheuristics are widely used for parameter identification and controller tuning in process systems, where objective functions are simulation-based, multimodal and non-differentiable. Their global search ability,…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3951: Imbibition Characteristics of Tight Reservoirs in the Conventional&ndash;Unconventional Integrated Reservoir System of the Dongwan Oilfield",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3951",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-04T00:00:00.000Z",
-      "excerpt": "Imbibition displacement is an important method for enhancing oil recovery from tight reservoirs and unconventional shale oil reservoirs. In this study, nuclear magnetic resonance (NMR) monitoring, imbibition experiments,…"
     },
     {
       "title": "EIG-managed MidOcean acquires 13.05% economic interest in Santos",
@@ -628,12 +636,12 @@
       "excerpt": "Researchers discovered a hidden factor that can determine whether chemical reactions succeed or fail, and then used it to boost the proportion of the desired product from 16% to 97%. By controlling acidity near electrode…"
     },
     {
-      "title": "Scientists may have found a shortcut to fusion energy",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261008005242.htm",
-      "source": "ScienceDaily — Energy Technology",
-      "category": "energy",
-      "published": "2026-10-10T18:57:27.000Z",
-      "excerpt": "Princeton Plasma Physics Laboratory may have found a dramatically more efficient route to fusion energy by reversing the traditional approach: heating plasma first, then increasing its density. Their calculations could h…"
+      "title": "Cooperative enhancement of CO 2 miscible flooding and geological storage by multiester CO 2 -soluble surfactants: Part II. Mechanisms across different miscibility degrees and pore-scale mobilization",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005245?dgcid=rss_sd_all",
+      "source": "Geoenergy Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: March 2027 Source: Geoenergy Science and Engineering, Volume 270 Author(s): Shaopeng Li, Jiawei Zhao, Shibo Feng, Yaohui Wei, Jian Guan, Songyan Li"
     },
     {
       "title": "A dynamic lightweight surrogate-based data assimilation method for geological CO 2 storage",
@@ -722,14 +730,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Zenefa Rahaman, Shashank Shekhar, Zahir Abbas Rahaman, Mohan Kelkar, Sandip Sen"
-    },
-    {
-      "title": "Electric-field-induced fracture stress redistribution and thermal breakthrough regulation in electrically enhanced geothermal systems",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026005804?dgcid=rss_sd_all",
-      "source": "Geoenergy Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: February 2027 Source: Geoenergy Science and Engineering, Volume 269, Part B Author(s): Wenyang Shi, Gerui Wang, Fuquan Song, Lei Tao, Jiajia Bai, Zhengxiao Xu"
     },
     {
       "title": "A review of vertical closed-loop geothermal heating and cooling systems with an Emphasis on the importance of the subsurface",
@@ -844,36 +844,36 @@
       "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Gerard Agravante, Jeff Gostick"
     },
     {
-      "title": "Total nitrogen retention in hydrochar from co-hydrothermal carbonization of cooked rice and egg in water or ethylene glycol: effects of brønsted acid additives",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126042717?dgcid=rss_sd_all",
+      "title": "Water absorption, icing characteristics, and dehydration strategy of sustainable aviation fuels",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043371?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Sana Sadaqat, Wenjian Liu, Faisal Maqbool, Yuchen Jiang, Baihong Li, Shu Zhang, Xun Hu"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Zongwei Zhang, Senquan Dai, Xinyuan Wang, Jiahao Fan, Jiajie Yu, Wenjie Li, Junhui Zheng"
     },
     {
-      "title": "Mechanochemically prepared Cu–ZnO–ZrO 2 catalysts for CO 2 hydrogenation to methanol: ZrO 2 phase evolution and catalytic performance",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043243?dgcid=rss_sd_all",
+      "title": "Evolution of air leakage and coal spontaneous combustion in composite goafs beneath staggered coal pillars in shallow closely spaced coal seams",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126042870?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Iván Martínez-López, Faisal Zafar, Haresh Manyar, Arantxa Davó-Quiñonero, Dolores Lozano-Castelló, Agustín Bueno-López"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Yujie Shi, Yuannan Zheng, Sheng Xue, He Li, Bo Ren"
     },
     {
-      "title": "C ombustion of acetic acid: Experimental and kinetic study with insights into the α-carboxymethyl radical",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040640?dgcid=rss_sd_all",
+      "title": "Effects of electrical discharge on physicochemical properties of heavy oil in carbonate porous media",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041086?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Guoxing Li, Yue Chen, Xinlei Wang, Junfeng Bai"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Alexey V. Vakhin, Arash Tajik, Marsel M. Khamiev, Sergey A. Sitnov, Temurali Kholmurodov, Igor Kiselev, Rail I. Kadyrov, Yaroslav V. Onishchenko"
     },
     {
-      "title": "Effect of catalyst loading configuration on the flow characteristics of a catalyzed diesel particulate filter",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126040639?dgcid=rss_sd_all",
+      "title": "MFe 2 O 4 (M = CuNi, CuCo, and NiCo) catalyze co-pyrolysis of chlorella vulgaris and coffee grounds: Pyrolysis characteristics, bio-oil component and mechanism analysis",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043413?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Yunhua Zhang, Jizhuo Wei, Liang Fang, Sen Zheng, Piqiang Tan, Zhiyuan Hu, Diming Lou, Rui Mo, Qingfei Zhao, Jilin Lei, Dongfang Wang, Guiyong Wang"
+      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Guangsheng Wei, Zhiwei Sun, Shuoshuo Han, Chunxiang Chen, Liangyu Hu, Haimin Ning, Xiaodong Huang"
     }
   ]
 }
