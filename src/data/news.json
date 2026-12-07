@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:53:32.423Z",
+  "generatedAt": "2026-12-07T08:53:26.499Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": false,
-      "count": 0,
-      "error": "no items parsed"
+      "ok": true,
+      "count": 5,
+      "error": null
     },
     {
       "name": "Phys.org — Earth",
@@ -75,6 +75,150 @@
     }
   ],
   "items": [
+    {
+      "title": "Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty",
+      "link": "https://arxiv.org/abs/2612.06660",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-07T05:00:00.000Z",
+      "excerpt": "arXiv:2612.06660v1 Announce Type: new Abstract: Reliable geological carbon storage requires accurate monitoring of subsurface CO2 plume evolution to ensure long-term containment and storage integrity. While time-lapse se…"
+    },
+    {
+      "title": "Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control",
+      "link": "https://arxiv.org/abs/2612.06740",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-07T05:00:00.000Z",
+      "excerpt": "arXiv:2612.06740v1 Announce Type: new Abstract: Practical control of weather has long been a technological dream. Transitions between distinct dynamical regimes, common in atmospheric systems and often deadly importance…"
+    },
+    {
+      "title": "DeepRock: A Seismic Foundation Model Benchmark",
+      "link": "https://arxiv.org/abs/2612.07379",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-07T05:00:00.000Z",
+      "excerpt": "arXiv:2612.07379v1 Announce Type: new Abstract: Recent advances in foundation models have transformed computer vision and natural language processing as well as seismic interpretation. However, the evaluation of seismic…"
+    },
+    {
+      "title": "TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling",
+      "link": "https://arxiv.org/abs/2612.06336",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-07T05:00:00.000Z",
+      "excerpt": "arXiv:2612.06336v1 Announce Type: cross Abstract: Flood warning and emergency response require timely, accurate, and spatially detailed flood maps. Fine-grid hydrodynamic simulations provide such maps but are computation…"
+    },
+    {
+      "title": "Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization",
+      "link": "https://arxiv.org/abs/2611.31479",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-07T05:00:00.000Z",
+      "excerpt": "arXiv:2611.31479v3 Announce Type: replace-cross Abstract: Time-parallel neural operators (FNO and successors) have transformed PDE surrogates on regular grids. Mesh-based operators (MeshGraphNets, Transolver) extend oper…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5959: Broadband Stability Analysis of Grid-Following Converters Under Weak-Grid Conditions",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5959",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Broadband converter&amp;ndash;grid interactions threaten weak-grid stability, while parameter effects vary across frequency bands. This study investigates a three-phase grid-following converter with an inductor&amp;ndash…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5958: Industrial Battery Storage: Sizing and Economic Viability Under Power Constraints",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5958",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Industrial battery storage shares electrical infrastructure with production demand and on-site generation. This case study evaluates two-hour batteries with equal charging and discharging ratings of 0.2&amp;ndash;5.0 MW…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5957: AI-Enabled Household Energy Management and Renewable Energy Investment Readiness: Determinants of Self-Reported Household Intentions in Poland",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5957",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "The growing role of distributed renewable energy sources (RESs) increases the importance of understanding household readiness to make investment decisions in increasingly digital energy environments. This study examines…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5956: Analysis of Carbon Emission Reduction Potential Through Co-Firing Landfill Stale Waste in Municipal Solid Waste Incineration Plants",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5956",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "The excavation of stale waste from landfills and its co-firing with raw municipal solid waste (MSW) in MSW incineration plants is a new form of harmless waste disposal. The greenhouse-gas balance of a co-firing scheme wa…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5955: Lithium-Ion Battery RUL and Capacity Degradation Prediction Based on Capacity Fade Amplification",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5955",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Because the capacity degradation of lithium-ion batteries depends on operating conditions, long-term prediction of their remaining useful life (RUL) remains difficult. Early-stage data often show a gradual decline, where…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 5954: Integrated Speed Planning and Power and Thermal Management for Plug-In Hybrid Electric Vehicles in Cold Conditions",
+      "link": "https://www.mdpi.com/1996-1073/19/23/5954",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Cold-weather plug-in hybrid vehicles can reach the same destination with similar battery charge but different temperatures, creating different heating and recharging requirements after arrival. This study addresses that…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3969: Influence of the Synthesis Route on the Structural Properties and Rhodamine B Photocatalytic Degradation Performance of TiO2&ndash;Ag3PO4 Nano-Heterostructures",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3969",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "The development of visible-light-responsive photocatalysts is essential for sustainable treatment of environmental contaminants. TiO2&amp;ndash;Ag3PO4 heterostructures are promising materials because they combine the sta…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3973: Multi-Heat-Ssource Arrangement Optimization for Cabinets Based on CFD and Machine-Learning Surrogate Models",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3973",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Exhaustive CFD evaluation of device arrangements is computationally expensive for cabinets containing multiple heat sources. A framework combining computational fluid dynamics (CFD) and machine-learning surrogate models…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3972: IDPC-YOLO: A Lightweight Rotation-Aware Object Detection Framework for Vision-Guided Precision Assembly of Electronic Components",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3972",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Vision-guided robotic assembly of electronic components in 3C (Computer, Communication, and Consumer Electronics) manufacturing demands high-precision object detection and pose estimation under tight spatial constraints…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3971: Mix Proportion Optimization of Multi-Source Coal-Based Solid Waste Backfill Slurry Using Response Surface Methodology",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3971",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "In view of the serious threat to the ecological environment from the accumulation of solid waste in the open air, solid waste was developed into a slurry and backfilled into the underground goaf for consuming solid waste…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3970: Fabrication and Biofilm Formation Performance of Basalt Fiber Pile Fabric as a Microbial Carrier",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3970",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "The escalating demand for water resource protection necessitates the development of efficient and sustainable wastewater treatment technologies. Biofilm processes are extensively employed, wherein the performance of carr…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3967: CFD&ndash;DPM Analysis of Particle Impact and Erosion Around an Idealized Electronic Pod in a Drill-Bit Flow Passage",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3967",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "Electronic pods in intelligent PDC drill-bit passages are exposed to particle-laden drilling fluid. Particle impact and erosion were computed for an idealized pod, a 30 mm &amp;times; 120 mm cylinder on the axis of a 50…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 3968: Complementary Analysis of the Apparent kt/kp2 Ratio During the Free-Radical Polymerization of Methyl Methacrylate: Effect of CNF",
+      "link": "https://www.mdpi.com/2227-9717/14/23/3968",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-07T00:00:00.000Z",
+      "excerpt": "This study examines conversion-dependent kinetic behavior during the free-radical suspension polymerization of methyl methacrylate (MMA) using previously reported polymerization rate and conversion data for formulations…"
+    },
     {
       "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
       "link": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
@@ -132,38 +276,6 @@
       "excerpt": "This paper presents a modular framework designed to support the inspection of photovoltaic (PV) power plants using an unmanned aerial vehicle (UAV) equipped with synchronized red-green-blue (RGB) and thermal cameras. The…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 5945: Asymmetric Relationships Between Fossil Fuel and CO2 Emission Allowance Prices and Stock Valuations of Selected Companies in Central and Eastern Europe: Implications for the Low-Carbon Transition",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5945",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-06T00:00:00.000Z",
-      "excerpt": "The low-carbon energy transition, stringent EU climate policies, and recurrent energy supply crises shape industrial operating costs and resilience in coal-dependent Central and Eastern European (CEE) economies. This stu…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5947: Charging Allocation and Expert-Informed Service Continuity for Electric Airport Ground Support Equipment Under Grid Constraints",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5947",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-06T00:00:00.000Z",
-      "excerpt": "Electric airport ground support equipment (eGSE) relies on timely battery charging to maintain essential ground services. During electricity shortages, airport operators must decide how to distribute limited charging pow…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5946: Primary Frequency Response Requirements in Renewable-Rich Power Systems Under Deep Peak Shaving",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5946",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-06T00:00:00.000Z",
-      "excerpt": "Deep peak shaving by synchronous thermal units has become a routine practice for accommodating renewable generation. However, assessments that neglect the resulting reduction in primary frequency-response (PFR) capabilit…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5944: A Trajectory- and First-Cycle-Phase-Matched Mode Transition Strategy for Wide-Input Three-Mode LLC Resonant Converters",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5944",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-06T00:00:00.000Z",
-      "excerpt": "This paper proposes a joint trajectory and first-cycle phase matching strategy for wide-input three-mode LLC resonant converters. A normalized piecewise state-trajectory model is established for full-bridge pulse-frequen…"
-    },
-    {
       "title": "Processes, Vol. 14, Pages 3966: Evaluation of Oxidative Pretreatments for Laccase-Based Treatment of Industrial Polyurethane Foams at Different Service Stages",
       "link": "https://www.mdpi.com/2227-9717/14/23/3966",
       "source": "Processes (MDPI)",
@@ -202,14 +314,6 @@
       "category": "processing",
       "published": "2026-12-06T00:00:00.000Z",
       "excerpt": "This study investigates the effect of pulsed electric field (PEF) treatment (15, 20 and 25 kV/cm) and micronization on the techno-functional and structural properties of red pepper seed protein isolates (RPSPI) and galli…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3961: Early Warning of Hydraulic Fracture Damage During Flowback of Shale-Gas Wells Based on Rate Transient Analysis",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3961",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-06T00:00:00.000Z",
-      "excerpt": "After multi-stage fracturing of horizontal shale-gas wells, an improper flowback and blowdown schedule readily induces proppant flowback and irreversible damage to the conductivity of hydraulic fractures, which directly…"
     },
     {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
@@ -260,70 +364,6 @@
       "excerpt": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quali…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 5943: Automated Reduction, Multi-Condition Evaluation, and Engine Simulation of a Skeletal Ignition Mechanism for Cyclopentanol",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5943",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "An ignition-oriented reduced cyclopentanol mechanism was developed for three-dimensional engine simulations using an automated Python-based PyMARS workflow. Directed relation graph (DRG), path flux analysis (PFA), direct…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 5942: Life Cycle Assessment of Large-Scale Anaerobic Co-Digestion of Water Hyacinth with Food Waste in India: Effect of Water Hyacinth Pretreatments",
-      "link": "https://www.mdpi.com/1996-1073/19/23/5942",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Water hyacinth (WH) is an invasive aquatic weed but also a renewable biomass resource. This life cycle assessment (LCA) evaluates the environmental and energy performance of co-digesting WH with food waste (FW) after dif…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3960: A Virtual-Impedance-Based DC-Side Stability Control Strategy for Multi-Terminal Flexible Interconnection Systems in Distribution Networks",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3960",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Compared with conventional two-terminal configurations, multi-terminal flexible interconnection systems involve more complex DC-side impedance interactions among multiple converters under varying power-transfer condition…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3959: Image Denoising Method for Part Inspection Using Synergistic Integration of Adaptive Region Guidance and Differential Hybrid Filtering",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3959",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "To address the degradation of part inspection images under mixed-noise interference and the difficulty of balancing noise suppression, structural information preservation, and computational efficiency, this paper propose…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3958: From Spectral Features to Foundation-Model Representations for Constituent-Count Classification of Cotton-Containing Fibre Mixtures",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3958",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "This study compared six strategies for classifying 415 cotton-containing textile specimens as Cotton + 1 fibre (CO1f; n=270), Cotton + 2 fibres (CO2f; n=85) or Cotton + 3 fibres (CO3f; n=60), using FTIR, NIR and combined…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3957: Surrogate-Based Hydrodynamic Optimisation of the Hermetic Centrifugal Pump Impeller",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3957",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Improving the energy efficiency of centrifugal pumps whilst strictly maintaining the specified performance characteristics is a pressing challenge in modern applied turbomachinery. This paper presents a methodology for s…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3956: Coupled Thermo-Hydro-Mechanical Simulation of a Two-Dimensional Fractured Geothermal Reservoir Based on Discrete Fracture Networks",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3956",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "To investigate how fracture network geometry affects heat extraction from high-temperature geothermal reservoirs, discrete fracture networks (DFNs) were generated using Monte Carlo sampling and fractal geometry. A two-di…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 3955: Simulation of Vertical Hydraulic Fracture Propagation and Interwell Fracture Interaction in Multilayered Shale Reservoirs",
-      "link": "https://www.mdpi.com/2227-9717/14/23/3955",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-05T00:00:00.000Z",
-      "excerpt": "A three-dimensional, hydro-mechanically coupled lattice model implemented in XSite is used to examine cross-layer hydraulic fracture propagation and sequential interwell fracture geometry in a layered shale reservoir. Fo…"
-    },
-    {
       "title": "Traffic is heating up your city, new maps show",
       "link": "https://phys.org/news/2026-12-traffic-city.html",
       "source": "Phys.org — Earth",
@@ -370,6 +410,14 @@
       "category": "geoscience",
       "published": "2026-12-04T19:40:02.000Z",
       "excerpt": "A newly developed ground-based lidar method can identify different types of ice crystals in clouds and distinguish their mixtures. The method was developed by a team led by professor Liu Dong at the Hefei Institutes of P…"
+    },
+    {
+      "title": "Petronas strikes oil at Kiskadee-1 in Suriname’s Block 52",
+      "link": "https://www.offshore-technology.com/news/petronas-oil-kiskadee-1-surinames/",
+      "source": "Offshore Technology",
+      "category": "industry",
+      "published": "2026-12-04T11:53:40.000Z",
+      "excerpt": "Petronas Suriname has discovered oil at the Kiskadee-1 exploration well in offshore Block 52, Suriname, its ninth successful well in the country."
     },
     {
       "title": "OKEA begins production at Bestla field in North Sea",
@@ -450,14 +498,6 @@
       "category": "industry",
       "published": "2026-12-02T09:31:46.000Z",
       "excerpt": "Offshore drilling company Transocean has completed its $5.8bn acquisition of Valaris, creating a combined fleet of 68 rigs."
-    },
-    {
-      "title": "US DOE grants 15.45% increase in Corpus Christi LNG exports",
-      "link": "https://www.offshore-technology.com/news/doe-grants-increase-corpus-christi-lng-exports/",
-      "source": "Offshore Technology",
-      "category": "industry",
-      "published": "2026-12-02T09:24:16.000Z",
-      "excerpt": "The US Department of Energy (DOE) has approved a 15.45% increase in permitted liquefied natural gas (LNG) exports from Cheniere Energy’s Corpus Christi Liquefaction facility in Texas, US."
     },
     {
       "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
@@ -834,46 +874,6 @@
       "category": "processing",
       "published": null,
       "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Bimal Bhandari, Junsung Kim, Gyungmin Choi, Yeseul Park"
-    },
-    {
-      "title": "Model-informed strategies for mitigating platinum loss in polymer electrolyte membrane fuel cells",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126042298?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Gerard Agravante, Jeff Gostick"
-    },
-    {
-      "title": "Water absorption, icing characteristics, and dehydration strategy of sustainable aviation fuels",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043371?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Zongwei Zhang, Senquan Dai, Xinyuan Wang, Jiahao Fan, Jiajie Yu, Wenjie Li, Junhui Zheng"
-    },
-    {
-      "title": "Evolution of air leakage and coal spontaneous combustion in composite goafs beneath staggered coal pillars in shallow closely spaced coal seams",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126042870?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Yujie Shi, Yuannan Zheng, Sheng Xue, He Li, Bo Ren"
-    },
-    {
-      "title": "Effects of electrical discharge on physicochemical properties of heavy oil in carbonate porous media",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126041086?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Alexey V. Vakhin, Arash Tajik, Marsel M. Khamiev, Sergey A. Sitnov, Temurali Kholmurodov, Igor Kiselev, Rail I. Kadyrov, Yaroslav V. Onishchenko"
-    },
-    {
-      "title": "MFe 2 O 4 (M = CuNi, CuCo, and NiCo) catalyze co-pyrolysis of chlorella vulgaris and coffee grounds: Pyrolysis characteristics, bio-oil component and mechanism analysis",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043413?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: March 2027 Source: Fuel, Volume 431, Part F Author(s): Guangsheng Wei, Zhiwei Sun, Shuoshuo Han, Chunxiang Chen, Liangyu Hu, Haimin Ning, Xiaodong Huang"
     }
   ]
 }
