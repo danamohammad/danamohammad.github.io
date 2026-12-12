@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:46:28.914Z",
+  "generatedAt": "2026-12-12T18:28:15.560Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -8,8 +8,8 @@
     },
     "orcid": {
       "ok": true,
-      "count": 7,
-      "lastSuccess": "2026-12-11T19:46:26.761Z",
+      "count": 40,
+      "lastSuccess": "2026-12-12T18:28:06.270Z",
       "error": null
     },
     "crossref": {
@@ -21,7 +21,7 @@
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-11T19:46:28.723Z",
+      "lastSuccess": "2026-12-12T18:28:15.548Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -39,6 +39,28 @@
     "asOf": "2026-07-29"
   },
   "publications": [
+    {
+      "title": "Bio-magnetic fluid dynamics: Analyzing thermophoretic particle deposition in biomedical applications via RKF-45 technique",
+      "authors": [
+        "Kumar, K.Ganesh",
+        "Ali, Ali B.M.",
+        "Sarvajith, M.S.",
+        "Kumar, V.S. Sampath",
+        "Khidhir, Dana Mohammad",
+        "Abduvalieva, Dilsora",
+        "Khan, M. Ijaz"
+      ],
+      "year": 2026,
+      "venue": "Next Materials",
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.nxmate.2026.101635",
+      "url": "https://doi.org/10.1016/j.nxmate.2026.101635",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 0,
+      "source": "orcid"
+    },
     {
       "title": "Convergence analysis of nanoparticle-dispersed flow past a porous rotating disk: A Darcy-Forchheimer model with radiation and convective heating",
       "authors": [
@@ -64,6 +86,86 @@
       "source": "orcid"
     },
     {
+      "title": "Modeling heat and mass transfer in Williamson nanofluid stagnation flow: Influence of porosity, chemical reaction, and internal heating",
+      "authors": [
+        "Sobale, Shital",
+        "Tawade, Jagadish V.",
+        "Ali, Ali B.M.",
+        "Khidhir, Dana Mohammad",
+        "Norberdiyeva, Muyassar",
+        "Al-Harbi, F.F.",
+        "Satpute, Nitin",
+        "Khedher, Nidhal Ben"
+      ],
+      "year": 2026,
+      "venue": "Chemical Engineering Journal Advances",
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.ceja.2025.100995",
+      "url": "https://doi.org/10.1016/j.ceja.2025.100995",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 2,
+      "source": "orcid"
+    },
+    {
+      "title": "Nonlinear dynamics of triple-stratified bioconvective maxwell nanofluid flow over a porous rotating disk with a darcy–forchheimer effect: Residual error and convergence perspective",
+      "authors": [
+        "Ahmed, Muhammad Faizan",
+        "Arafat, Hussain",
+        "Zafar, Syed Sohaib",
+        "Ali, Farhan",
+        "Sidi, Hamed Ould",
+        "Khidhi, Dana Mohammad",
+        "Shah, Nehad Ali",
+        "Anjum, Asra"
+      ],
+      "year": 2026,
+      "venue": "Journal of King Saud University – Science",
+      "publisher": "Scientific Scholar",
+      "doi": "10.25259/jksus_1245_2025",
+      "url": "https://doi.org/10.25259/jksus_1245_2025",
+      "pdf": null,
+      "type": "article",
+      "abstract": "This study investigates the nonlinear dynamics of a triple-stratified bioconvective Maxwell nanofluid flow over a porous rotating disk subject to Darcy–Forchheimer resistance, accounting for thermal, solutal, and microorganism stratification effects. The governing nonlinear partial differential equations are transformed into dimensionless ordinary differential equations using similarity transforma",
+      "citations": 2,
+      "source": "orcid"
+    },
+    {
+      "title": "Numerical attribution of bioconvection magnetised electrical flow of thermal radiation in a nanoliquid with thermal/solutal convective curve surface",
+      "authors": [],
+      "year": 2026,
+      "venue": "Indian Journal of Chemical Technology",
+      "publisher": "CSIR-National Institute of Science Communication and Policy Research (NIScPR)",
+      "doi": "10.56042/ijct.v33i3.17347",
+      "url": "https://doi.org/10.56042/ijct.v33i3.17347",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 0,
+      "source": "orcid"
+    },
+    {
+      "title": "Revealing rotational impacts on radiative bioconvective nanoflows",
+      "authors": [
+        "Abdelsalam, Sara I.",
+        "Ali, Farhan",
+        "Khidhir, Dana Mohammad",
+        "Saeed, Abdulkafi Mohammed",
+        "Sidi, Hamed Ould"
+      ],
+      "year": 2026,
+      "venue": "Separation Science and Technology",
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/01496395.2026.2656235",
+      "url": "https://doi.org/10.1080/01496395.2026.2656235",
+      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/01496395.2026.2656235",
+      "type": "article",
+      "abstract": null,
+      "citations": 4,
+      "source": "orcid"
+    },
+    {
       "title": "Ternary Nanofluid Heat Transfer in Dilating/Squeezing Channel With Uniform Walls Seepage Under Joule Heating and Radiation Effects",
       "authors": [
         "Adnan",
@@ -81,6 +183,27 @@
       "type": "article",
       "abstract": "ABSTRACT Heat transfer in a ternary nanofluid between dilating and squeezing walls channel with uniform permeation is an interesting research direction. The use of thermal radiation, magnetic field, and Joule heating promotes its novelty regarding heat transfer. Thus, the key purpose of this research is to model and simulate innovative ternary nanofluid heat transfer under the influence of solar r",
       "citations": 0,
+      "source": "orcid"
+    },
+    {
+      "title": "Thermal radiation and elastic deformation effects on the flow of dusty Boger hybrid nanofluid with gyrotactic microbes and Stefan blowing",
+      "authors": [
+        "Mohsin, Bandar Bin",
+        "Abbas, Munawar",
+        "Khidhir, Dana Mohammad",
+        "Orlova, Tatyana",
+        "Ali, Liaqat",
+        "Abbas, Ansar"
+      ],
+      "year": 2026,
+      "venue": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s40430-025-06081-z",
+      "url": "https://doi.org/10.1007/s40430-025-06081-z",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s40430-025-06081-z.pdf",
+      "type": "article",
+      "abstract": null,
+      "citations": 5,
       "source": "orcid"
     },
     {
@@ -108,6 +231,71 @@
       "source": "scholar"
     },
     {
+      "title": "Analytical study of the hybrid nanofluid for the porosity flowing through an accelerated plate: Laplace transform for the rheological behavior",
+      "authors": [
+        "Arafat, Hussain",
+        "Alosaimi, Moataz",
+        "Ali, Farhan",
+        "Khidhir, Dana Mohammad"
+      ],
+      "year": 2025,
+      "venue": "Applied Rheology",
+      "publisher": "Walter de Gruyter GmbH",
+      "doi": "10.1515/arh-2025-0057",
+      "url": "https://doi.org/10.1515/arh-2025-0057",
+      "pdf": null,
+      "type": "article",
+      "abstract": "Abstract This evaluation inspects an analytical computation of magneto carboxymethylcellulose (CMC)–water-based hybrid nanofluid containing molybdenum disulfide (MoS 2 ) and zinc oxide (ZnO) nanoparticles through an immersed porous surface. The flow is considered an exponential surface along a hybrid nanofluid. The energy and mass expression has been computed through thermal radiation, heat genera",
+      "citations": 1,
+      "source": "orcid"
+    },
+    {
+      "title": "Challenging thermal mechanisms in nanofluid wedge flow over a melting surface: applications of Al2O3 and CuO nanomaterials",
+      "authors": [
+        "Adnan",
+        "Ullah Khan, Sami",
+        "Mahmood, Zafar",
+        "Khidhir, Dana Mohammad",
+        "Saidani, Taoufik",
+        "Khan, Yasir",
+        "Tlili, Iskander"
+      ],
+      "year": 2025,
+      "venue": "Multidiscipline Modeling in Materials and Structures",
+      "publisher": "Emerald",
+      "doi": "10.1108/mmms-03-2025-0089",
+      "url": "https://doi.org/10.1108/mmms-03-2025-0089",
+      "pdf": "https://www.emerald.com/mmms/article-pdf/21/6/1513/10046030/mmms-03-2025-0089en.pdf",
+      "type": "article",
+      "abstract": "Purpose The importance of heat transfer in nanofluids across a wedge is its vast array of real-world applications as well as the possibility of thermal performance improvement in engineering systems. Wedge-like geometry is relatively frequent in aerospace, automotive and industrial design, e.g. aircraft wings, turbine blades and heat exchangers. Thus, the purpose of this study is to analyze the co",
+      "citations": 2,
+      "source": "orcid"
+    },
+    {
+      "title": "Electrodeposition of Ni by oxidation of Ni powder using I\n                    <sub>2</sub>\n                    in a choline chloride-ethylene glycol electrolyte",
+      "authors": [
+        "Juma, Jamil A.",
+        "Abdallah, Hassan H.",
+        "Karim, Wrya O.",
+        "Ryder, Karl S.",
+        "Abbott, Andrew P.",
+        "Pallett, Lloyd",
+        "Pattinson, Glen",
+        "Khidhir, Dana M.",
+        "Sarbast, Rasan"
+      ],
+      "year": 2025,
+      "venue": "Transactions of the IMF",
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/00202967.2025.2586493",
+      "url": "https://doi.org/10.1080/00202967.2025.2586493",
+      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00202967.2025.2586493",
+      "type": "article",
+      "abstract": null,
+      "citations": 0,
+      "source": "orcid"
+    },
+    {
       "title": "Entropy generation in radiative bioconvective Maxwell nanofluid flow",
       "authors": [],
       "year": 2025,
@@ -120,6 +308,30 @@
       "abstract": null,
       "citations": 4,
       "source": "scholar"
+    },
+    {
+      "title": "Entropy generation in radiative bioconvective Maxwell nanofluid flow influenced by Lorentz force and Darcy–Forchheimer porous rotating disk",
+      "authors": [
+        "Arafat, Hussain",
+        "Anjum, Asra",
+        "Zafar, S.S.",
+        "Ahmed, Muhammad Faizan",
+        "Ali, Farhan",
+        "Saeed, Abdulkafi Mohammed",
+        "Sidi, Hamed Ould",
+        "Khidhi, Dana Mohammad",
+        "Shah, Nehad Ali"
+      ],
+      "year": 2025,
+      "venue": "Journal of Radiation Research and Applied Sciences",
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.jrras.2025.101993",
+      "url": "https://doi.org/10.1016/j.jrras.2025.101993",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 9,
+      "source": "orcid"
     },
     {
       "title": "Exergy and energy analysis for dimple tube solar water heater using deionized water zinc oxide based nanofluid",
@@ -147,6 +359,53 @@
       "source": "scholar"
     },
     {
+      "title": "Exploring the impact of Prabhakar fractional operator and heat transfer on flow of fluid with applications in solar energy",
+      "authors": [
+        "Ramzan, Muhammad",
+        "Shafique, Ahmad",
+        "Abbas, Shajar",
+        "Alhushaybari, Abdullah",
+        "Khidhir, Dana Mohammad",
+        "Alawaideh, Yazen M.",
+        "Orlova, Tatyana",
+        "Al Agha, Afnan",
+        "Garalleh, Hakim AL"
+      ],
+      "year": 2025,
+      "venue": "Radiation Effects and Defects in Solids",
+      "publisher": "Informa UK Limited",
+      "doi": "10.1080/10420150.2025.2509217",
+      "url": "https://doi.org/10.1080/10420150.2025.2509217",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 1,
+      "source": "orcid"
+    },
+    {
+      "title": "Exploring the impact of Schmidt number and fractional operator on free convection flow of fluid with ANN approach",
+      "authors": [
+        "Ramzan, Muhammad",
+        "Abbas, Shajar",
+        "Hotak, Abdul Hakim",
+        "Khidhir, Dana Mohammad",
+        "Abduvalieva, Dilsora",
+        "Agha, Afnan Al",
+        "Garalleh, Hakim AL",
+        "Mahariq, Ibrahim"
+      ],
+      "year": 2025,
+      "venue": "Proceedings of the Institution of Mechanical Engineers, Part N: Journal of Nanomaterials, Nanoengineering and Nanosystems",
+      "publisher": "SAGE Publications",
+      "doi": "10.1177/23977914251347837",
+      "url": "https://doi.org/10.1177/23977914251347837",
+      "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/23977914251347837",
+      "type": "article",
+      "abstract": "In this paper, it has been studied the fractional model of the second grade fluid holding hybrid nanoparticles. Diamond ( Tio 2 ) and ( Co 3 O 4 ) nanoparticles were liquefied with propylene glycol ( C 3 H 8 O 2 ) (base fluid) to make a hybrid nanofluid. This study applies the fractional derivative to the flow of nanofluid with combined effects of mass and thermal diffusion, chemical reaction, exo",
+      "citations": 1,
+      "source": "orcid"
+    },
+    {
       "title": "FEM-based numerical study for enhanced electrical and thermal effectiveness in photovoltaic thermal systems with attached trapezoidal flow channels",
       "authors": [
         "Alshanbari, Huda M",
@@ -165,6 +424,71 @@
       "abstract": null,
       "citations": 7,
       "source": "scholar"
+    },
+    {
+      "title": "Gyrotactic microbes and activation energy aspects in magnetized nanofluid flow through swirling tube embedded in porous medium",
+      "authors": [
+        "Ullah, Ikram",
+        "Ahmad, Shabir",
+        "Khidhir, Dana Mohammad",
+        "Shukat, Saira",
+        "Kouki, Marouan"
+      ],
+      "year": 2025,
+      "venue": "Multiscale and Multidisciplinary Modeling, Experiments and Design",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s41939-025-00907-y",
+      "url": "https://doi.org/10.1007/s41939-025-00907-y",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s41939-025-00907-y.pdf",
+      "type": "article",
+      "abstract": null,
+      "citations": 3,
+      "source": "orcid"
+    },
+    {
+      "title": "Investigating the effect of variable heat flux on buckling of carbon nanotube using non-equilibrium molecular dynamic simulation",
+      "authors": [
+        "Hou, Guoliang",
+        "Al-Mussawi, Waqid",
+        "Khidhir, Dana Mohammad",
+        "Singh, Narinderjit Singh Sawaran",
+        "Saeidlou, Salman",
+        "Al-Bahrani, Mohammed",
+        "Salahshour, Soheil",
+        "Sajadi, S. Mohammad",
+        "Hasanabad, Ali Mohammadi"
+      ],
+      "year": 2025,
+      "venue": "International Communications in Heat and Mass Transfer",
+      "publisher": "Elsevier BV",
+      "doi": "10.1016/j.icheatmasstransfer.2025.109300",
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2025.109300",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 1,
+      "source": "orcid"
+    },
+    {
+      "title": "Investigation of thermal nanofluids inspired by the nanolayer effects around (Al2O3, CuO) and solar radiations over a convective permeable domain: comparative analysis",
+      "authors": [
+        "Adnan",
+        "Khan, Sami Ullah",
+        "Khidhir, Dana Mohammad",
+        "Saidani, Taoufik",
+        "Khan, Yasir",
+        "Tlili, Iskander"
+      ],
+      "year": 2025,
+      "venue": "Journal of Thermal Analysis and Calorimetry",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi": "10.1007/s10973-025-14471-7",
+      "url": "https://doi.org/10.1007/s10973-025-14471-7",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s10973-025-14471-7.pdf",
+      "type": "article",
+      "abstract": null,
+      "citations": 1,
+      "source": "orcid"
     },
     {
       "title": "Machine learning investigation of wavy fin using penta type nanomaterial with multiple Parameters: Computational design",
@@ -294,6 +618,27 @@
       "source": "scholar"
     },
     {
+      "title": "Recovery of pure sulfur from residual foam at Al-Mishraq sulfur plant- Iraq by solvent extraction",
+      "authors": [
+        "Mohammed, Qasim Yahya",
+        "Maaroof, Yousif Taha",
+        "khidhir, Dana mohammad",
+        "faisal, Rasan sarbast",
+        "Salih, Fahmi",
+        "Muhanned, Ibrahim"
+      ],
+      "year": 2025,
+      "venue": "Egyptian Journal of Petroleum",
+      "publisher": "Egyptian Petroleum Research Institute",
+      "doi": "10.62593/2090-2468.1079",
+      "url": "https://doi.org/10.62593/2090-2468.1079",
+      "pdf": null,
+      "type": "article",
+      "abstract": "At the Al-Mishraq field in the Iraqi city of Mosul, sulfur was extracted from the remaining foam using heavy naphtha as an extraction solvent. The operational circumstances during the two-hour, 90 °C digestion of the foam sample using light naphtha, heavy naphtha, and fuel jet using standard reflux and Soxhlet techniques were investigated in this work. Sulfur recovery rates with the method were 90",
+      "citations": 0,
+      "source": "orcid"
+    },
+    {
       "title": "RETRACTED: Heat and mass transfer analysis of Williamson nanofluids under the influence of magnetic field and Joule's heating",
       "authors": [
         "Swami, Sharanayya",
@@ -358,6 +703,29 @@
       "abstract": null,
       "citations": 6,
       "source": "scholar"
+    },
+    {
+      "title": "Thermal Performance and Melting Behavior of Partially Funnel‐Shaped Anisotropic Copper Foam/Paraffin PCM Within an LHTES",
+      "authors": [
+        "Mozaffari, Masoud",
+        "Hajlaoui, Khalil",
+        "Younis, Obai",
+        "Ahmed, Awadallah",
+        "Khidhir, Dana Mohammad",
+        "Hajjar, Ahmad",
+        "Ghalambaz, Mehdi",
+        "Alrasheedi, Nashmi H."
+      ],
+      "year": 2025,
+      "venue": "Heat Transfer",
+      "publisher": "Wiley",
+      "doi": "10.1002/htj.23387",
+      "url": "https://doi.org/10.1002/htj.23387",
+      "pdf": null,
+      "type": "article",
+      "abstract": "ABSTRACT Improving the thermal properties of phase change materials is essential for enhancing thermal energy storage systems. This paper seeks to enhance the thermal efficiency of latent heat thermal energy storage by the integration of anisotropic metal foams (AMFs). The thermal efficiency and melting behavior of partly AMF designs, with systematic variations in placement, covering, and orientat",
+      "citations": 3,
+      "source": "orcid"
     },
     {
       "title": "Thermal radiation effect on SiC-Co3O4+Diamond/H2O trihybrid nanofluid with Stefan blowing and LTNE effects using classical and modified Hamilton-crosser models",
@@ -461,6 +829,23 @@
       "abstract": null,
       "citations": 5,
       "source": "scholar"
+    },
+    {
+      "title": "Designing an environmentally friendly nano-chemical dispersant/inhibitor for asphaltene in Iraqi oil-field crudes",
+      "authors": [
+        "Mohammad, Dana",
+        "Sidiq, Hiwa"
+      ],
+      "year": 2024,
+      "venue": "International Journal of Oil, Gas and Coal Technology",
+      "publisher": "Inderscience Publishers",
+      "doi": "10.1504/ijogct.2024.142073",
+      "url": "https://doi.org/10.1504/ijogct.2024.142073",
+      "pdf": null,
+      "type": "article",
+      "abstract": null,
+      "citations": 3,
+      "source": "orcid"
     },
     {
       "title": "Experimental Investigation of Asphaltene Deposition Remediation in Northern Iraqi Fields Using Green Metal Oxide Nanofluids/chemicals as Dispersants",
