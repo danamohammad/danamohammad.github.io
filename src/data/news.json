@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:22:06.231Z",
+  "generatedAt": "2026-12-17T06:32:00.967Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -58,7 +58,7 @@
     {
       "name": "arXiv — Geophysics",
       "ok": true,
-      "count": 8,
+      "count": 10,
       "error": null
     },
     {
@@ -75,6 +75,158 @@
     }
   ],
   "items": [
+    {
+      "title": "Fine-Tuning Deep-Learning Phase Pickers for Seismic Event Detection and Location in Industrial Settings",
+      "link": "https://arxiv.org/abs/2612.25376",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.25376v1 Announce Type: new Abstract: Industrial seismic waveforms can differ from those in public training datasets, which may limit pretrained phase pickers. We evaluated SEMISI (Seismic Event Monitoring Inte…"
+    },
+    {
+      "title": "A cloud-based scientific agentic system for geophysics analysis",
+      "link": "https://arxiv.org/abs/2612.25607",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.25607v1 Announce Type: new Abstract: Interpreting a spectral induced polarization (SIP) experiment chains many computations, from spectral quality checks and relaxation fits to pore-fluid chemistry, transport…"
+    },
+    {
+      "title": "Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators",
+      "link": "https://arxiv.org/abs/2612.25808",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.25808v1 Announce Type: new Abstract: Accurate prediction of earthquake ground motion in complex geology is required for the seismic safety assessment of nuclear facilities. Three-dimensional physics-based simu…"
+    },
+    {
+      "title": "Mean-teacher-guided iterative data refinement for self-supervised distributed acoustic sensing data denoising",
+      "link": "https://arxiv.org/abs/2612.26420",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.26420v1 Announce Type: cross Abstract: Distributed acoustic sensing (DAS) records are often contaminated by strong random and coupling noise, and clean labels for supervised denoising are rarely available. Sel…"
+    },
+    {
+      "title": "Subdaily geopotential sensing with paired optical lattice clocks",
+      "link": "https://arxiv.org/abs/2612.26534",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.26534v1 Announce Type: cross Abstract: Transient deformation and mass redistribution of the Earth alter the gravitational potential, providing an observable distinct from surface displacement. Optical clocks m…"
+    },
+    {
+      "title": "When is a Hawkes process a Cox process?",
+      "link": "https://arxiv.org/abs/2612.26908",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2612.26908v1 Announce Type: cross Abstract: Hawkes gave an example of a self-exciting process with the same second-order properties as a doubly stochastic Poisson process. We ask when the two descriptions give the…"
+    },
+    {
+      "title": "Analysis of MTInSAR Data from Ascending and Descending Orbits of Sentinel-1: The Cazzaso Case Study",
+      "link": "https://arxiv.org/abs/2504.12306",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2504.12306v2 Announce Type: replace Abstract: Synthetic Aperture Radar interferometry (InSAR) has become a cornerstone for monitoring ground deformation; however, complex terrain imposes significant challenges in r…"
+    },
+    {
+      "title": "DiffSIM: Unconditional and conditional facies simulation based on denoising diffusion generative models",
+      "link": "https://arxiv.org/abs/2603.07383",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2603.07383v2 Announce Type: replace Abstract: Constructing geologically plausible subsurface facies models constrained by well-facies data is essential for analyzing sedimentary evolution, reservoir characterizatio…"
+    },
+    {
+      "title": "Performance and user response of android's smartphone-based alerts in the 2025 Marmara Ere\\u{g}lisi earthquake",
+      "link": "https://arxiv.org/abs/2607.08975",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2607.08975v2 Announce Type: replace Abstract: This study presents a comprehensive evaluation of Google's Android Earthquake Alert (AEA) system during the Mw 6.2 Marmara Ere\\u{g}lisi, T\\\"urkiye earthquake. AEA detec…"
+    },
+    {
+      "title": "Hydrodynamic outflows from the proto-lunar disk and the origin of the Earth-Moon volatile dichotomy",
+      "link": "https://arxiv.org/abs/2603.05322",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-17T05:00:00.000Z",
+      "excerpt": "arXiv:2603.05322v3 Announce Type: replace-cross Abstract: Volatile elements - those that vaporize at low temperatures - are depleted in lunar rocks relative to terrestrial rocks. This systematic chemical depletion is evi…"
+    },
+    {
+      "title": "As US wildfires become more destructive, research helps to protect and repair water systems",
+      "link": "https://phys.org/news/2026-12-wildfires-destructive.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-17T04:40:02.000Z",
+      "excerpt": "Over the past decade, dozens of wildfires across the U.S. have damaged public water systems, leaving many towns with undrinkable water for months or years. At the sites of the most destructive of these fires, Purdue Univ…"
+    },
+    {
+      "title": "AI helps map 180 million acres of Western Canada to test farming practices",
+      "link": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-17T03:20:02.000Z",
+      "excerpt": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're…"
+    },
+    {
+      "title": "How environmental concern has reshaped tourism research over three decades",
+      "link": "https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-17T01:40:01.000Z",
+      "excerpt": "When we book a hotel, choose a vacation destination or decide how to travel, environmental considerations can influence our decisions. We may look for accommodations that use renewable energy, avoid activities that harm…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6180: Valuing Deferred Renewable Support: Producer Present Values and Quota Accounting in Romania",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6180",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Deferring renewable support preserves a nominal entitlement while postponing its availability for trading. This study values Romania&amp;rsquo;s 2013&amp;ndash;2020 green certificate deferrals and examines whether certif…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 4101: Multimodal Characterization of Shale Microstructure Integrating Multiscale Experiments and Deep Learning",
+      "link": "https://www.mdpi.com/2227-9717/14/24/4101",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-17T00:00:00.000Z",
+      "excerpt": "Given the abundance and resource potential of continental shale oil, characterizing shale microstructure is essential to understand hydrocarbon storage space and fluid transport pathways. However, shale pore sizes span f…"
+    },
+    {
+      "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
+      "link": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-16T23:20:06.000Z",
+      "excerpt": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models have…"
+    },
+    {
+      "title": "Semiconductor technology heads into space aboard new European weather satellite",
+      "link": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-16T23:10:02.000Z",
+      "excerpt": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect…"
+    },
+    {
+      "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
+      "link": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-16T22:40:06.000Z",
+      "excerpt": "Seismology, the study of how vibrations travel, can reveal tsunamis on Earth or interiors of distant planets—now a UCL-led team has used it to estimate the number of sandworms on a fictional planet."
+    },
+    {
+      "title": "AI could increase global emissions by 11% by 2040, study finds",
+      "link": "https://phys.org/news/2026-12-ai-global-emissions.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-16T22:20:01.000Z",
+      "excerpt": "Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that guide it, according to new rese…"
+    },
     {
       "title": "Distinct Ordovician carbonate ramp discovered in China",
       "link": "https://phys.org/news/2026-12-distinct-ordovician-carbonate-ramp-china.html",
@@ -116,62 +268,6 @@
       "excerpt": "Hot summers and low water levels in rivers are becoming increasingly common in Europe, as last summer also demonstrated. A study by researchers at the Climate Service Center Germany (GERICS), an institution of the Helmho…"
     },
     {
-      "title": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal",
-      "link": "https://phys.org/news/2026-12-deep-ocean-began-oxygenating-million.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T20:00:06.000Z",
-      "excerpt": "Deep-ocean oxygenation began around 600 million years ago, tracking a rise in atmospheric oxygen, according to a study published in PNAS on Dec. 14."
-    },
-    {
-      "title": "Date syrup waste shows promise for clean biofuel production, say researchers",
-      "link": "https://phys.org/news/2026-12-date-syrup-biofuel-production.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T20:00:01.000Z",
-      "excerpt": "The global date industry generates an estimated 1.5 million metric tons of waste annually. Much of this massive biomass residue—known as date press cake—is left over from the production of date syrup, locally known by it…"
-    },
-    {
-      "title": "What underwater noise means for tiny marine organisms",
-      "link": "https://phys.org/news/2026-12-underwater-noise-tiny-marine.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T19:40:04.000Z",
-      "excerpt": "How sensitively marine organisms respond to chronic underwater noise may also depend on the conditions in which they previously lived. This is the finding of a new study by an international research team led by the Resea…"
-    },
-    {
-      "title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
-      "link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T19:22:19.000Z",
-      "excerpt": "A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said."
-    },
-    {
-      "title": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds",
-      "link": "https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T19:00:12.000Z",
-      "excerpt": "Risk management programs in the U.S. agricultural sector reward unsustainable behaviors rather than climate adaptation, leaving taxpayers—and the environment—more vulnerable in a warming world, according to a study by Si…"
-    },
-    {
-      "title": "Bubble breakthrough: Solution to cold water pollution will help protect fish populations",
-      "link": "https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T16:00:47.000Z",
-      "excerpt": "A major engineering project involving UNSW's Water Research Laboratory could transform how Australia manages one of its most damaging—and least understood—river health problems."
-    },
-    {
-      "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
-      "link": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-16T16:00:43.000Z",
-      "excerpt": "Scientists have discovered a \"chimney\" of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water."
-    },
-    {
       "title": "TotalEnergies, Sembcorp Fuels agree on Singapore LNG venture",
       "link": "https://www.offshore-technology.com/news/totalenergies-sembcorp-singapore-lng-venture/",
       "source": "Offshore Technology",
@@ -202,70 +298,6 @@
       "category": "industry",
       "published": "2026-12-16T07:20:47.000Z",
       "excerpt": "ExxonMobil Guyana Limited (EMGL) has selected SLB OneSubsea to supply umbilical systems for the Longtail development offshore Guyana."
-    },
-    {
-      "title": "Isolating Predictable Subduction Dynamics from Noise using Physics-Based Filtering",
-      "link": "https://arxiv.org/abs/2612.23277",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.23277v1 Announce Type: new Abstract: Slow slip events within subduction zones offer a unique window into the physics underlying plate dynamics. The subducting plate drives dehydration reactions in the fault, c…"
-    },
-    {
-      "title": "De-noising and Signal Separation in GRACE-type Temporal Gravity Data Using Deep Learning",
-      "link": "https://arxiv.org/abs/2612.24248",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.24248v1 Announce Type: new Abstract: Time-variable gravity data from the Gravity Recovery and Climate Experiment (GRACE) and its successor GRACE Follow-On (GRACE-FO) contain many superimposed mass change signa…"
-    },
-    {
-      "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
-      "link": "https://arxiv.org/abs/2612.23264",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.23264v1 Announce Type: cross Abstract: Repeating fast radio bursts show aftershock-like timing, but whether larger bursts trigger more successors, as larger earthquakes do, is poorly constrained. Using 17,025…"
-    },
-    {
-      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
-      "link": "https://arxiv.org/abs/2612.23292",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.23292v1 Announce Type: cross Abstract: As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction.…"
-    },
-    {
-      "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
-      "link": "https://arxiv.org/abs/2612.23397",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.23397v1 Announce Type: cross Abstract: Predicting flow in fractured geologic networks requires resolving fracture structures across many length scales, because large fractures enable large fluid fluxes while s…"
-    },
-    {
-      "title": "Alteration of nonlinear cascade topology of turbulence in shear flows: the two-dimensional case",
-      "link": "https://arxiv.org/abs/2612.23480",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2612.23480v1 Announce Type: cross Abstract: Turbulent cascades are conventionally understood mainly as radial transfers of energy across scales in Fourier space. We demonstrate that in shear flows the topology of n…"
-    },
-    {
-      "title": "GeoSim: a reproducible benchmark dataset and multi-field graph neural operator for mantle-plume dynamics",
-      "link": "https://arxiv.org/abs/2611.04517",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2611.04517v2 Announce Type: replace Abstract: High-resolution thermo-mechanical mantle-convection simulations are expensive but central to understanding planetary evolution. Machine-learning surrogates can accelera…"
-    },
-    {
-      "title": "Amplified transport variability in pulse-shaken granular slopes below the critical angle",
-      "link": "https://arxiv.org/abs/2611.04440",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-16T05:00:00.000Z",
-      "excerpt": "arXiv:2611.04440v2 Announce Type: replace-cross Abstract: Mechanical disturbances such as seismic shaking can induce transient flow in granular slopes below the critical angle for sustained flow. The statistics of the re…"
     },
     {
       "title": "Energies, Vol. 19, Pages 6179: Beyond Levelized Cost of Energy (LCOE): A Critical Review of Biophysical and Macroeconomic Metrics for Sustainable Energy Policy in the Polycrisis Era",
@@ -354,14 +386,6 @@
       "category": "energy",
       "published": "2026-12-16T00:00:00.000Z",
       "excerpt": "Agrivoltaic design requires field evidence that links electricity yield and generation timing to annual orientation response and ground-irradiation distribution. Published work has largely focused on model-based optimiza…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 6168: Artificial Intelligence and Service Risk Assessment for Monitoring and Battery Planning at Public Electric Vehicle Charging Stations",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6168",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-16T00:00:00.000Z",
-      "excerpt": "Public electric vehicle charging operators must decide which measurements warrant remote transmission and which service risks require additional battery or connection capacity. Forecasting studies quantify prediction err…"
     },
     {
       "title": "Processes, Vol. 14, Pages 4100: Linear Sea Currents Driven by Wind: Parallel Computation on Graphics Processing Units",
@@ -506,14 +530,6 @@
       "category": "processing",
       "published": "2026-12-15T00:00:00.000Z",
       "excerpt": "Photovoltaic (PV)&amp;ndash;battery&amp;ndash;grid hybrid power supply systems require real-time power-sharing configuration; however, transient hard switching between sources can cause oscillations and abrupt changes, d…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 4089: Comparative Evaluation of Bio-Based and Conventional Antioxidants and an Epoxy Chain Extender for Polypropylene Stabilization During Mechanical Recycling",
-      "link": "https://www.mdpi.com/2227-9717/14/24/4089",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-15T00:00:00.000Z",
-      "excerpt": "Thermo-oxidative degradation during mechanical recycling limits the performance and reuse potential of polypropylene (PP). This study compares two fundamentally different approaches to maintaining PP properties during re…"
     },
     {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
@@ -858,22 +874,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Abdulmalek Ahmed, Ahmed Abdelaal, Salaheldin Elkatatny"
-    },
-    {
-      "title": "Dynamic effect of gas initial desorption in coals with different moisture contents and energy-controlling mechanism for outburst prevention of water injection in coal seams",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011226?dgcid=rss_sd_all",
-      "source": "Journal of Petroleum Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Chaojie Wang, Xiaowei Li, Lutan Liu, Zexiang Tang, Changhang Xu"
-    },
-    {
-      "title": "New insights into Upper Cretaceous hydrocarbon traps of platform-basin flanks in the Sahel Eastern Tunisian petroleum province: Inferred optimal hydrocarbon reserves accumulations",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010841?dgcid=rss_sd_all",
-      "source": "Journal of Petroleum Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Mourad Bédir, Amina Mabrouk El Asmi"
     }
   ]
 }
