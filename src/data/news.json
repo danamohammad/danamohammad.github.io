@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:24:09.993Z",
+  "generatedAt": "2026-12-19T05:41:33.098Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": true,
-      "count": 11,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "no items parsed"
     },
     {
       "name": "Phys.org — Earth",
@@ -75,6 +75,30 @@
     }
   ],
   "items": [
+    {
+      "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2026-12-19T02:35:19.000Z",
+      "excerpt": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additio…"
+    },
+    {
+      "title": "East Asia sees more heat waves followed by heavy rainfall",
+      "link": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-19T00:20:01.000Z",
+      "excerpt": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become…"
+    },
+    {
+      "title": "El Niño flooding submerges Paraguayan village, displaces thousands nationwide",
+      "link": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-18T23:00:06.000Z",
+      "excerpt": "Flooding powered by the El Niño weather phenomenon displaced tens of thousands of people around Paraguay and submerged almost an entire village, AFP journalists at the scene said Friday."
+    },
     {
       "title": "Climate change may reshape where harmful algal blooms threaten coastlines",
       "link": "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html",
@@ -156,22 +180,6 @@
       "excerpt": "Research led by University of Michigan Engineering has produced a compound flood modeling tool that allows coastal Great Lakes communities to accurately assess how effective mitigation approaches will be."
     },
     {
-      "title": "MBARI technology tracks how ocean predators respond to El Niño",
-      "link": "https://phys.org/news/2026-12-mbari-technology-tracks-ocean-predators.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T14:10:01.000Z",
-      "excerpt": "The ocean is a dynamic environment, constantly reshaped by factors like temperature, currents and nutrients. Understanding our changing ocean requires persistent observations for weeks at a time. Piscivore is a novel sys…"
-    },
-    {
-      "title": "How a Pacific Ocean oscillation drives mangrove forest diebacks",
-      "link": "https://phys.org/news/2026-12-pacific-ocean-oscillation-mangrove-forest.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T13:00:06.000Z",
-      "excerpt": "Mangrove forests along the Pacific Ocean rim are an important mitigating factor for, among other things, coastal erosion. Living in the immediate waters offshore in or near the tropics, mangroves break up ocean waves, es…"
-    },
-    {
       "title": "OMV Petrom and Romgaz finish drilling Neptun Deep gas wells",
       "link": "https://www.offshore-technology.com/news/omv-petrom-romgaz-neptun/",
       "source": "Offshore Technology",
@@ -202,94 +210,6 @@
       "category": "industry",
       "published": "2026-12-18T07:49:36.000Z",
       "excerpt": "Black Bayou Energy Hub has reached a final investment decision and secured $1.4bn in debt and equity financing to develop a salt-cavern natural gas storage facility in Cameron and Calcasieu parishes, Louisiana, US."
-    },
-    {
-      "title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
-      "link": "https://arxiv.org/abs/2612.27671",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.27671v1 Announce Type: new Abstract: By 2050, most of the world's population will live downstream of a dam built in the 20th century, yet many dams lack a flood map for failure planning, risk assessment, and p…"
-    },
-    {
-      "title": "An Observation-Constrained Flow-Matching Solver for 3D Seismic Data Reconstruction",
-      "link": "https://arxiv.org/abs/2612.28541",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.28541v1 Announce Type: new Abstract: Environmental constraints and acquisition costs often lead to sparse or irregular sampling of seismic data. Reconstructing missing traces is an underdetermined inverse prob…"
-    },
-    {
-      "title": "Improved resilience estimates show diverging trends in tropical forest properties",
-      "link": "https://arxiv.org/abs/2612.28638",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.28638v1 Announce Type: new Abstract: Tropical forests are major carbon sinks and biodiversity hotspots. Emerging evidence indicates that climate and environmental change reduces their resilience, measured as t…"
-    },
-    {
-      "title": "Disentangling endogenous and exogenous drivers of landslide clustering",
-      "link": "https://arxiv.org/abs/2612.29184",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.29184v1 Announce Type: new Abstract: Clustering is ubiquitous in complex event systems, yet disentangling internally generated dependence from externally driven activity remains a fundamental challenge. Self-e…"
-    },
-    {
-      "title": "First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets",
-      "link": "https://arxiv.org/abs/2612.27503",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.27503v1 Announce Type: cross Abstract: Terrestrial exoplanets are exciting cases of geophysical modeling, primarily for their aspects of being fringe cases and for habitability. A rocky planet's ability to hol…"
-    },
-    {
-      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
-      "link": "https://arxiv.org/abs/2612.28434",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.28434v1 Announce Type: cross Abstract: A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical…"
-    },
-    {
-      "title": "Dynamos Driven by Thermohaline Convection: Application to White Dwarfs and Terrestrial Planetary Cores",
-      "link": "https://arxiv.org/abs/2612.28984",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.28984v1 Announce Type: cross Abstract: Crystallisation of the carbon-oxygen core in cooling white dwarfs can drive compositional convection, offering a plausible mechanism for generating magnetic fields via a…"
-    },
-    {
-      "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
-      "link": "https://arxiv.org/abs/2612.29183",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.29183v1 Announce Type: cross Abstract: Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although la…"
-    },
-    {
-      "title": "Magnetohydrodynamic drag on an oscillating sphere in a rotating spherical cavity",
-      "link": "https://arxiv.org/abs/2604.10594",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2604.10594v4 Announce Type: replace-cross Abstract: Oscillating-sphere drag is a classical fluid-mechanics problem, yet no theory simultaneously accounts for confinement, rotation, viscosity and magnetic fields. We…"
-    },
-    {
-      "title": "Towards a unified theory of catchment hydrology: Three laws of form shape a model matching deep-learning accuracy",
-      "link": "https://arxiv.org/abs/2611.06382",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2611.06382v2 Announce Type: replace-cross Abstract: Dooge asked whether hydrology has laws at the catchment scale. A unified theory would derive them from small-scale physics, closing the fluxes between stores and…"
-    },
-    {
-      "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
-      "link": "https://arxiv.org/abs/2612.22729",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-18T05:00:00.000Z",
-      "excerpt": "arXiv:2612.22729v2 Announce Type: replace-cross Abstract: When a protoplanetary disk disperses, a planet's H/He envelope loses its confining pressure. Whether the envelope is then lost depends on whether the gas is bound…"
     },
     {
       "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
@@ -700,14 +620,6 @@
       "excerpt": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem…"
     },
     {
-      "title": "NASA reveals Earth's ozone hole has grown to a size not seen in a decade",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261110042546.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-11-11T12:32:48.000Z",
-      "excerpt": "The Antarctic ozone hole expanded to its seventh-largest size on record in 2026, driven by unusual weather conditions that pushed it close to its historic maximum. Scientists say international restrictions on ozone-destr…"
-    },
-    {
       "title": "Global fossil fuel emissions set to fall in 2026, but total CO2 keeps rising",
       "link": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
       "source": "ScienceDaily — Energy Technology",
@@ -874,6 +786,94 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Yanxia Peng, Shaobin Guo"
+    },
+    {
+      "title": "Evaluation of hematite and Micromax-based cement systems for high- density well cementing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522009779?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Abdulmalek Ahmed, Ahmed Abdelaal, Salaheldin Elkatatny"
+    },
+    {
+      "title": "Dynamic effect of gas initial desorption in coals with different moisture contents and energy-controlling mechanism for outburst prevention of water injection in coal seams",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011226?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Chaojie Wang, Xiaowei Li, Lutan Liu, Zexiang Tang, Changhang Xu"
+    },
+    {
+      "title": "New insights into Upper Cretaceous hydrocarbon traps of platform-basin flanks in the Sahel Eastern Tunisian petroleum province: Inferred optimal hydrocarbon reserves accumulations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010841?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Mourad Bédir, Amina Mabrouk El Asmi"
+    },
+    {
+      "title": "Hole cleaning and wet-granular rheology of rock cutting beds: Impact of drilling fluid composition",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011196?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Camilo Pedrosa, Arild Saasen, Jan David Ytrehus"
+    },
+    {
+      "title": "Design and performance study of a two-stage inline gas-liquid cyclone separator with large range of inlet gas volume fraction",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010701?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
+    },
+    {
+      "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
+    },
+    {
+      "title": "Mechanistic insights on selective electrooxidation of ammonia borane on Ni-Ag electrodes via experimental-computational coupled investigations: tuning electrodes for direct ammonia borane fuel cells",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045436?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ava N Nair, Devyani Sanjay Patil, Sweta Lal, Niranjan R, Sai Phani Kumar Vangala"
+    },
+    {
+      "title": "Multiobjective surrogate optimization of industrial coal gasification with conformal calibration and data support constraints",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045187?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Jiangchuan Song, Zhihui Jiang, Nan Gui, Haiquan An, Fangcheng Tian, Shengyao Jiang"
+    },
+    {
+      "title": "Maceral-controlled macromolecular structural differences and pyrolysis-induced molecular evolution of tar-rich coal revealed by pyrolysis experiments and ReaxFF molecular dynamics simulations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044911?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yujing Li, Minrui Cui, Qingmin Shi, Ying Shi, Wu Li"
+    },
+    {
+      "title": "Synergistic mechanisms and the targeted control of fuel fractions in the liquefaction of polyethylene mixtures with different structures",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044285?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Chengye Song, Zetong Zhang, Jingyi Wang, Guoquan Cen, Yangling Shen, Chengchen Dai, Chao Feng, Tongqiang Xia, Longji Yuan, Peitao Zhao, Xinle Kang, Yuting…"
+    },
+    {
+      "title": "Impact of different coking coals on the yield and quality of coal tar and coke oven gas",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045448?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Christian Manera, Guilherme Liziero Ruggio Da Silva, Bruno Deves Flores, Anderson Azevedo Agra, Eduardo Osório, Marcelo Godinho, Antônio Cezar Faria Vilela"
     }
   ]
 }
