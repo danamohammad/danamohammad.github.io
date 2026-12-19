@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:43:18.174Z",
+  "generatedAt": "2026-12-19T21:38:57.798Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -16,7 +16,7 @@
     {
       "name": "Fuel",
       "ok": true,
-      "count": 80,
+      "count": 88,
       "error": null
     },
     {
@@ -76,6 +76,22 @@
   ],
   "items": [
     {
+      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+      "link": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-19T18:20:01.000Z",
+      "excerpt": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air qual…"
+    },
+    {
+      "title": "Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain",
+      "link": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-19T13:30:01.000Z",
+      "excerpt": "Canada implemented regulations in 2022 banning six categories of single-use plastics, including grocery store bags, straws, stir sticks and cutlery."
+    },
+    {
       "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
       "source": "ScienceDaily — Geology",
@@ -90,6 +106,30 @@
       "category": "geoscience",
       "published": "2026-12-19T00:20:01.000Z",
       "excerpt": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6249: Conditional Wind Power Scenario Generation-Augmented Graph Reinforcement Learning for Transmission System Load Restoration",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6249",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-19T00:00:00.000Z",
+      "excerpt": "Uncertain wind power generation complicates transmission system load restoration following widespread power outages. Learning-based methods offer a promising solution to adaptive restoration decision-making by transferri…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6251: Global-Reference Benchmarking of Four MPPT Families Under Static and Moving Partial Shading in a Grid-Connected PV&ndash;Battery System with Sliding-Mode State Observation",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6251",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-19T00:00:00.000Z",
+      "excerpt": "Partial shading produces several local maxima on the power&amp;ndash;voltage curve of a photovoltaic (PV) string, and published maximum power point tracking (MPPT) efficiencies are difficult to compare because they come…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6250: Cross-Layer Supply Risk and Resilience in the Manganese Supply Chain: Implications for Mineral Security in the Energy Transition",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6250",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-19T00:00:00.000Z",
+      "excerpt": "The delivery of suitable manganese materials is a supply-security concern for the energy transition. We develop a cross-layer cascade model for six trade categories over 2014&amp;ndash;2024. The model combines end-use al…"
     },
     {
       "title": "Energies, Vol. 19, Pages 6245: Influence of Biochar and Biocompost on Oat Growth, Yield and the Energy Potential of Biomass in Iron-Contaminated Soil",
@@ -164,28 +204,12 @@
       "excerpt": "Aging and changes in operating conditions can increase heat generation in lithium-ion batteries. When heat dissipation is insufficient, localized heating can lead to thermal runaway and propagation between cells, creatin…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 6237: Irradiance Forecasting for Low-Carbon Heating: How Forecast Information Reshapes the Cost&ndash;Carbon&ndash;Thermal Stability Trade-Off in Solar-Assisted Multi-Energy Systems",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6237",
-      "source": "Energies (MDPI)",
-      "category": "energy",
+      "title": "Processes, Vol. 14, Pages 4140: How Much of the Microwave Feed Must Be Modelled? Feed-Model Sensitivity of the Power Partition in a 2.45 GHz Multimode Applicator with a Silicon Carbide Susceptor",
+      "link": "https://www.mdpi.com/2227-9717/14/24/4140",
+      "source": "Processes (MDPI)",
+      "category": "processing",
       "published": "2026-12-19T00:00:00.000Z",
-      "excerpt": "Decarbonizing building heating is central to carbon neutrality, yet solar-assisted multi-energy heating systems must cope with intermittent solar availability and dynamic heat demand. To address this, this study proposes…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 6238: Experimental Assessment of the Effects of Biodiesel Blends on the Performance, Combustion Characteristics, and Emissions of an Off-Road Diesel Engine",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6238",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-19T00:00:00.000Z",
-      "excerpt": "The use of biodiesel in compression-ignition engines represents a promising solution for reducing the environmental impact of off-road applications. This study presents an experimental investigation on the effects of fue…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 6239: Quantitative Characterization and Influencing Factors of the Degree of Miscibility During CO2 Flooding",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6239",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-19T00:00:00.000Z",
-      "excerpt": "CO2 flooding is an important approach for enhancing oil recovery and increasing recoverable reserves in low-permeability reservoirs. Characterizing miscible flooding behavior is essential for optimizing development perfo…"
+      "excerpt": "Microwave heating simulations must represent the feed, but this choice is rarely justified. We quantified its effect for a 2.45 GHz multimode cavity with a silicon carbide susceptor and a water load of 90.5, 20.0 or 5.0…"
     },
     {
       "title": "Processes, Vol. 14, Pages 4139: Renewable Energy Grid Integration and Carbon Reduction Strategies in Modern Power Markets",
@@ -308,22 +332,6 @@
       "excerpt": "The bad news: Land in river deltas around the U.S. is sinking, a problem compounded by sea-level rise. Rising waves and diminishing land leave coastal communities underwater. The good news: UC Riverside research shows th…"
     },
     {
-      "title": "The influence of Arctic waves on winter weather",
-      "link": "https://phys.org/news/2026-12-arctic-winter-weather.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T15:40:04.000Z",
-      "excerpt": "The polar vortex is a vast wind system that forms every winter in the stratosphere above the Arctic. Its strong winds influence how gravity waves propagate through the atmosphere. Conversely, the waves can alter the stre…"
-    },
-    {
-      "title": "Mitigating Great Lakes flooding: New tool assesses all 3 flood types",
-      "link": "https://phys.org/news/2026-12-mitigating-great-lakes-tool.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T15:20:01.000Z",
-      "excerpt": "Research led by University of Michigan Engineering has produced a compound flood modeling tool that allows coastal Great Lakes communities to accurately assess how effective mitigation approaches will be."
-    },
-    {
       "title": "OMV Petrom and Romgaz finish drilling Neptun Deep gas wells",
       "link": "https://www.offshore-technology.com/news/omv-petrom-romgaz-neptun/",
       "source": "Offshore Technology",
@@ -402,14 +410,6 @@
       "category": "processing",
       "published": "2026-12-18T00:00:00.000Z",
       "excerpt": "Cu2+ contamination poses a substantial threat to both the ecological environment and human health. However, reducing interference and developing novel highly sensitive sensors suitable for online detection remain key cha…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 4128: Experimental and Modeling Study of Scaling Damage in Tight Sandstone Under High-Pressure and High-Temperature Conditions",
-      "link": "https://www.mdpi.com/2227-9717/14/24/4128",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-18T00:00:00.000Z",
-      "excerpt": "During the development of ultradeep tight sandstone gas reservoirs, scaling damage is a key problem that restricts stable gas production, and core-based scaling experiments are an important means of clarifying the damage…"
     },
     {
       "title": "ExxonMobil and partners approve $14bn Papua LNG project",
@@ -836,44 +836,44 @@
       "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
     },
     {
-      "title": "Mechanistic insights on selective electrooxidation of ammonia borane on Ni-Ag electrodes via experimental-computational coupled investigations: tuning electrodes for direct ammonia borane fuel cells",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045436?dgcid=rss_sd_all",
+      "title": "Highly efficient and selective conversion of glucose to lactic acid with decoupled alkaline earth metal hydroxide catalysts",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044807?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ava N Nair, Devyani Sanjay Patil, Sweta Lal, Niranjan R, Sai Phani Kumar Vangala"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Pengfei Chen, Renjie Yang, Yang Yang, Xu Liu, Jinping Cheng, Fangming Jin"
     },
     {
-      "title": "Multiobjective surrogate optimization of industrial coal gasification with conformal calibration and data support constraints",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045187?dgcid=rss_sd_all",
+      "title": "Structural effects of bio-derived phenolic compounds as fuel components in a heavy-duty diesel engine",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045631?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Jiangchuan Song, Zhihui Jiang, Nan Gui, Haiquan An, Fangcheng Tian, Shengyao Jiang"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Sunita Sisodiya, Nicos Ladommatos, Amy Kittoe, Cameron Webb, Paul Hellier"
     },
     {
-      "title": "Maceral-controlled macromolecular structural differences and pyrolysis-induced molecular evolution of tar-rich coal revealed by pyrolysis experiments and ReaxFF molecular dynamics simulations",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044911?dgcid=rss_sd_all",
+      "title": "Ce 3+ -mediated morphology reconstruction of CeO 2 /Fe-N-C for acidic oxygen reduction",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044832?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yujing Li, Minrui Cui, Qingmin Shi, Ying Shi, Wu Li"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ruirui Yang, Zifeng Zeng, Jiajun Chen, Chuangchuang Gong, Xiaomin Wang"
     },
     {
-      "title": "Synergistic mechanisms and the targeted control of fuel fractions in the liquefaction of polyethylene mixtures with different structures",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044285?dgcid=rss_sd_all",
+      "title": "Effects of n-Al/Fe 2 O 3 incorporation on the thermal decomposition kinetics and combustion behavior of CL-20/AP composite microspheres",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043516?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Chengye Song, Zetong Zhang, Jingyi Wang, Guoquan Cen, Yangling Shen, Chengchen Dai, Chao Feng, Tongqiang Xia, Longji Yuan, Peitao Zhao, Xinle Kang, Yuting…"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yanjie Wang, Peng Xu, Lifang Deng, Zhaoqi Niu, Gazi Hao, Wei Jiang, Lei Xiao"
     },
     {
-      "title": "Impact of different coking coals on the yield and quality of coal tar and coke oven gas",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045448?dgcid=rss_sd_all",
+      "title": "Resin subfractions regulate wax crystallization and rheology of model waxy oils",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043681?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Christian Manera, Guilherme Liziero Ruggio Da Silva, Bruno Deves Flores, Anderson Azevedo Agra, Eduardo Osório, Marcelo Godinho, Antônio Cezar Faria Vilela"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yougang Wang, Zhichao Zhou, Zhenhua Yu, Zilong Li, Fei Yang, Guangyu Sun, Chuanxian Li, Bo Yao"
     }
   ]
 }
