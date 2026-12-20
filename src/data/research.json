@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:08:56.886Z",
+  "generatedAt": "2026-12-20T09:31:03.201Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-19T19:08:47.702Z",
+      "lastSuccess": "2026-12-20T09:30:51.908Z",
       "error": null
     },
     "crossref": {
-      "ok": false,
+      "ok": true,
       "count": 4,
-      "lastSuccess": "2026-12-19T09:22:34.193Z",
-      "error": "HTTP 429"
+      "lastSuccess": "2026-12-20T09:31:02.400Z",
+      "error": null
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-19T19:08:56.871Z",
+      "lastSuccess": "2026-12-20T09:31:03.189Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -82,7 +82,7 @@
       "pdf": null,
       "type": "article",
       "abstract": null,
-      "citations": null,
+      "citations": 10,
       "source": "orcid"
     },
     {
@@ -162,7 +162,7 @@
       "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/01496395.2026.2656235",
       "type": "article",
       "abstract": null,
-      "citations": 5,
+      "citations": 6,
       "source": "orcid"
     },
     {
@@ -894,7 +894,7 @@
       "url": "https://doi.org/10.3390/en15186833",
       "pdf": null,
       "type": "article",
-      "abstract": null,
+      "abstract": "Asphaltene are large molecular crude constituents and their existence is related to numerous problems. However, nanofluids have proven to be a very stable and effective way of dealing with asphaltene agglomerations. This research addresses the effectiveness of nanofluids as compared to traditional and available (FLOW-X) commercial inhibitors. The synthesis and characterization of two green NPs and",
       "citations": 16,
       "source": "scholar"
     },
