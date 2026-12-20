@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:49:28.161Z",
+  "generatedAt": "2026-12-20T21:54:04.118Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -16,7 +16,7 @@
     {
       "name": "Fuel",
       "ok": true,
-      "count": 88,
+      "count": 97,
       "error": null
     },
     {
@@ -76,12 +76,44 @@
   ],
   "items": [
     {
+      "title": "Second delay for global climate framework for shipping",
+      "link": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-20T17:00:04.000Z",
+      "excerpt": "The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the rec…"
+    },
+    {
+      "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+      "link": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-20T15:30:01.000Z",
+      "excerpt": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Au…"
+    },
+    {
+      "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+      "link": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-20T13:00:01.000Z",
+      "excerpt": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reaction…"
+    },
+    {
       "title": "Digital transformation together with eco-innovation improves company productivity",
       "link": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
       "source": "Phys.org — Earth",
       "category": "geoscience",
       "published": "2026-12-20T01:30:01.000Z",
       "excerpt": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But w…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6263: Hydrocarbon Carryover and Polar Contaminant Migration During Sequential Methanol Transportation Through a Refined-Product Pipeline: Molecular Evidence and Quality Implications",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6263",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-20T00:00:00.000Z",
+      "excerpt": "Sequential transportation of methanol through existing refined-product pipelines can improve infrastructure utilization but may introduce petroleum-derived contaminants. This study investigated hydrocarbon and polar cont…"
     },
     {
       "title": "Energies, Vol. 19, Pages 6262: Does the Horizontal Visibility-Graph Peak/Pit Distance Improve Next-Day Probability Forecasts of Extreme-Price Hours? A Pre-Specified Test for Five Central European Day-Ahead Markets",
@@ -244,14 +276,6 @@
       "excerpt": "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become…"
     },
     {
-      "title": "Energies, Vol. 19, Pages 6249: Conditional Wind Power Scenario Generation-Augmented Graph Reinforcement Learning for Transmission System Load Restoration",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6249",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-19T00:00:00.000Z",
-      "excerpt": "Uncertain wind power generation complicates transmission system load restoration following widespread power outages. Learning-based methods offer a promising solution to adaptive restoration decision-making by transferri…"
-    },
-    {
       "title": "Processes, Vol. 14, Pages 4140: How Much of the Microwave Feed Must Be Modelled? Feed-Model Sensitivity of the Power Partition in a 2.45 GHz Multimode Applicator with a Silicon Carbide Susceptor",
       "link": "https://www.mdpi.com/2227-9717/14/24/4140",
       "source": "Processes (MDPI)",
@@ -338,30 +362,6 @@
       "category": "geoscience",
       "published": "2026-12-18T19:20:04.000Z",
       "excerpt": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orland…"
-    },
-    {
-      "title": "How wildland managers in US and Europe are adapting to a changing climate",
-      "link": "https://phys.org/news/2026-12-wildland-europe-climate.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T19:10:01.000Z",
-      "excerpt": "In the American West, ponderosa pine forests—long adapted to periodic wildfires—are under threat as a result of more frequent high-intensity blazes. Some ecosystems are shifting from dry forests of mixed conifers to gras…"
-    },
-    {
-      "title": "Tree rings suggest forests respond more strongly to rising CO₂ than models predict",
-      "link": "https://phys.org/news/2026-12-tree-forests-strongly.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T19:00:09.000Z",
-      "excerpt": "Forests have been more responsive to rising concentrations of atmospheric carbon dioxide than commonly used models suggest, according to tree-ring analyses led by scientists at Oregon State University."
-    },
-    {
-      "title": "Tool helps homes withstand multiple climate hazards",
-      "link": "https://phys.org/news/2026-12-tool-homes-multiple-climate-hazards.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T18:00:12.000Z",
-      "excerpt": "The significance of protecting your home against climate hazards cannot be overstated. Catastrophic insured losses associated with damage from extreme weather have been trending exponentially upward. Between 2001 and 201…"
     },
     {
       "title": "OMV Petrom and Romgaz finish drilling Neptun Deep gas wells",
@@ -836,44 +836,44 @@
       "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
     },
     {
-      "title": "Highly efficient and selective conversion of glucose to lactic acid with decoupled alkaline earth metal hydroxide catalysts",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044807?dgcid=rss_sd_all",
+      "title": "Optimization of iso-energetic multi-pulse diesel micro-pilot injection strategies for ammonia RCCI combustion using 3D CFD and pareto multi-objective analysis",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045825?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Pengfei Chen, Renjie Yang, Yang Yang, Xu Liu, Jinping Cheng, Fangming Jin"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Samuel Molima, Takwa Hamdi, Muya Nguamaha, Matthieu Kongolo, Amsini Sadiki, Mouldi Chrigui"
     },
     {
-      "title": "Structural effects of bio-derived phenolic compounds as fuel components in a heavy-duty diesel engine",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045631?dgcid=rss_sd_all",
+      "title": "Conversion of cycloalkanols and aromatic oxygenates to high-density fuels over amorphous silica-alumina catalysts",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045552?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Sunita Sisodiya, Nicos Ladommatos, Amy Kittoe, Cameron Webb, Paul Hellier"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Jingfeng Wu, Jie Pan, Qingyi Mao, Shurong Wang"
     },
     {
-      "title": "Ce 3+ -mediated morphology reconstruction of CeO 2 /Fe-N-C for acidic oxygen reduction",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126044832?dgcid=rss_sd_all",
+      "title": "Construction of a dual-functional electrolyte based on molecular perovskites energetic materials and its electrochemical performance",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045710?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ruirui Yang, Zifeng Zeng, Jiajun Chen, Chuangchuang Gong, Xiaomin Wang"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yang Cheng, Yu-Ruizhi Lin, Wan-Jun Wei, Yunlong Zhang, Jie Gao, Xiangye Liu, Shan Wang, Hongqi Nie"
     },
     {
-      "title": "Effects of n-Al/Fe 2 O 3 incorporation on the thermal decomposition kinetics and combustion behavior of CL-20/AP composite microspheres",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043516?dgcid=rss_sd_all",
+      "title": "Microscopic reaction mechanisms involving C, O, H, and N during CH 2 OH/pulverized coal co-firing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045758?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yanjie Wang, Peng Xu, Lifang Deng, Zhaoqi Niu, Gazi Hao, Wei Jiang, Lei Xiao"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ping Chen, Jian Wang, Mingyan Gu, Kun Luo"
     },
     {
-      "title": "Resin subfractions regulate wax crystallization and rheology of model waxy oils",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043681?dgcid=rss_sd_all",
+      "title": "Operando parent-phase-selective Ru segregation in Ru-doped Co(OH) 2 /Co 3 O 4 hybrids for durable alkaline hydrogen production via overall water splitting",
+      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604576X?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yougang Wang, Zhichao Zhou, Zhenhua Yu, Zilong Li, Fei Yang, Guangyu Sun, Chuanxian Li, Bo Yao"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yun Wang, Chengda Li, Hansong Cheng, Chunhong Qu, Lei Wang, Chunmei Li, Lichun Liu, Hongjun Dong"
     }
   ]
 }
