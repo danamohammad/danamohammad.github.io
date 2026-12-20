@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:31:03.201Z",
+  "generatedAt": "2026-12-20T19:23:02.774Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-20T09:30:51.908Z",
+      "lastSuccess": "2026-12-20T19:22:53.194Z",
       "error": null
     },
     "crossref": {
       "ok": true,
       "count": 4,
-      "lastSuccess": "2026-12-20T09:31:02.400Z",
+      "lastSuccess": "2026-12-20T19:23:02.228Z",
       "error": null
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-20T09:31:03.189Z",
+      "lastSuccess": "2026-12-20T19:23:02.761Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
