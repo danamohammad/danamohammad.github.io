@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:54:04.118Z",
+  "generatedAt": "2026-12-21T06:14:11.446Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": false,
-      "count": 0,
-      "error": "no items parsed"
+      "ok": true,
+      "count": 6,
+      "error": null
     },
     {
       "name": "Phys.org — Earth",
@@ -75,6 +75,94 @@
     }
   ],
   "items": [
+    {
+      "title": "Elastic joint migration inversion using P- and S-wave vector reflectivities",
+      "link": "https://arxiv.org/abs/2612.30252",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2612.30252v1 Announce Type: new Abstract: In elastic full-waveform inversion (EFWI), the low-wavenumber components of the density model are often poorly constrained by seismic data. We propose a two-dimensional ela…"
+    },
+    {
+      "title": "Geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits",
+      "link": "https://arxiv.org/abs/2612.30346",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2612.30346v1 Announce Type: new Abstract: Tortuosity is a key descriptor of transport in porous media, but its extension to mechanical and coupled hydro-thermo-mechanical properties remains insufficiently explored.…"
+    },
+    {
+      "title": "Geocenter Motion Estimated from GPS Array Observations Using Optimal Sequence Estimation",
+      "link": "https://arxiv.org/abs/2612.30396",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2612.30396v1 Announce Type: new Abstract: Geocenter motion (GCM) describes the temporal variation of the Earth's center of mass relative to the origin of a terrestrial reference frame. GCM serves as an integrated i…"
+    },
+    {
+      "title": "Depth-progressive diffusion-prior-regularized full-waveform inversion",
+      "link": "https://arxiv.org/abs/2612.30789",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2612.30789v1 Announce Type: new Abstract: Full-waveform inversion is severely ill-posed, and its accuracy degrades with depth because deep structures are often weakly illuminated, and thus constrained by surface-re…"
+    },
+    {
+      "title": "Pore-scale agent: an agentic framework for autonomous digital-rock simulation",
+      "link": "https://arxiv.org/abs/2612.31102",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2612.31102v1 Announce Type: new Abstract: Agents built on large language models (LLMs) can drive multi-step scientific workflows, but most let a generative model make every coordination decision. On high-performanc…"
+    },
+    {
+      "title": "Structure-Driven Inversion: A New Paradigm for Solving Inverse Problems",
+      "link": "https://arxiv.org/abs/2609.16536",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-21T05:00:00.000Z",
+      "excerpt": "arXiv:2609.16536v4 Announce Type: replace-cross Abstract: Inverse problems are predominantly solved within the optimization-driven paradigm, which formulates the problem as objective-function minimization and approaches…"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6265: Energy Efficiency and Economic Growth: A Research Agenda",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6265",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Energy efficiency is widely regarded as a cornerstone of sustainable energy development because it can simultaneously support climate change mitigation, energy security, and economic competitiveness [...]"
+    },
+    {
+      "title": "Energies, Vol. 19, Pages 6264: Stage-Resolved Damage Evolution and Contact-State Reorganization in Heterogeneous Shale During Thermal Shock and Shut-In: Insights from PFC2D Modeling",
+      "link": "https://www.mdpi.com/1996-1073/19/24/6264",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Thermal recovery acts on a contact system already altered by preceding thermal treatment, making it necessary to distinguish additional shut-in failure from inherited damage and subsequent contact-state reorganization. A…"
+    },
+    {
+      "title": "Processes, Vol. 14, Pages 4145: Performance of 5000 L Tubular Anaerobic Digesters Treating Mezcal Vinasse Wastewater Under Field Conditions: Biogas Production and Digestate Characterization",
+      "link": "https://www.mdpi.com/2227-9717/14/24/4145",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Mezcal vinasse is an acidic agro-industrial wastewater with potential for resource recovery. Three unheated 5000 L tubular digesters were evaluated over three draw and fill cycles, with three sampling positions and seven…"
+    },
+    {
+      "title": "Using satellites and traditional knowledge to map nature's grocery store",
+      "link": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-20T23:30:01.000Z",
+      "excerpt": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard…"
+    },
+    {
+      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico",
+      "link": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-20T22:00:02.000Z",
+      "excerpt": "An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the…"
+    },
     {
       "title": "Second delay for global climate framework for shipping",
       "link": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
@@ -186,22 +274,6 @@
       "category": "energy",
       "published": "2026-12-20T00:00:00.000Z",
       "excerpt": "This study evaluates the thermal performance of an earth&amp;ndash;air heat exchanger (EAHE) coupled with a residential test-house model across three distinct Algerian climates: Mediterranean (Oran), semi-arid (El Bayadh…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 6254: Control of a Bearingless Permanent Magnet Synchronous Motor Using FxTESO and Barrier-Adaptive Super-Twisting Control",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6254",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-20T00:00:00.000Z",
-      "excerpt": "This study proposes a composite control strategy for speed regulation and radial suspension of a bearingless permanent magnet synchronous motor subject to unknown disturbances and parameter variations. The strategy integ…"
-    },
-    {
-      "title": "Energies, Vol. 19, Pages 6252: Prospective Energy and Greenhouse Gas Screening of Brewer&rsquo;s Spent Grain Anaerobic Digestion: Biogas Production and Process Heat Recovery",
-      "link": "https://www.mdpi.com/1996-1073/19/24/6252",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-20T00:00:00.000Z",
-      "excerpt": "Brewer&amp;rsquo;s spent grain (BSG) can be used both as livestock feed and as a substrate for biogas production. However, its utilization for biogas production instead of animal feeding may require alternative feed mate…"
     },
     {
       "title": "Processes, Vol. 14, Pages 4144: From Floor Pickup to Duct Capture: A Particle-Resolved Immersed Boundary&ndash;Contact Simulation of Spheres and Capsules",
@@ -348,22 +420,6 @@
       "excerpt": "Scientists are warning that algal blooms are moving significant distances as a result of climate change. Professor Iestyn Woolway, an NERC independent research fellow at Bangor University, is a contributor to the paper,…"
     },
     {
-      "title": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer",
-      "link": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T19:40:08.000Z",
-      "excerpt": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than…"
-    },
-    {
-      "title": "Report assesses wind damage from Hurricane Ian's landfall in Florida",
-      "link": "https://phys.org/news/2026-12-hurricane-ian-landfall-florida.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-18T19:20:04.000Z",
-      "excerpt": "When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orland…"
-    },
-    {
       "title": "OMV Petrom and Romgaz finish drilling Neptun Deep gas wells",
       "link": "https://www.offshore-technology.com/news/omv-petrom-romgaz-neptun/",
       "source": "Offshore Technology",
@@ -402,14 +458,6 @@
       "category": "geoscience",
       "published": "2026-12-18T02:54:17.000Z",
       "excerpt": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet coul…"
-    },
-    {
-      "title": "Processes, Vol. 14, Pages 4133: Fuzzy Chance-Constrained Optimal Scheduling of Integrated Energy Systems with Mutual Recognition and Offset Between Green Certificates and Carbon Allowances",
-      "link": "https://www.mdpi.com/2227-9717/14/24/4133",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-18T00:00:00.000Z",
-      "excerpt": "Under China&amp;rsquo;s carbon peak and carbon-neutrality targets, the low-carbon operation of an integrated energy system is driven by the green certificate and carbon markets. The two are regulated separately and linke…"
     },
     {
       "title": "ExxonMobil and partners approve $14bn Papua LNG project",
@@ -826,54 +874,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
-    },
-    {
-      "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
-    },
-    {
-      "title": "Optimization of iso-energetic multi-pulse diesel micro-pilot injection strategies for ammonia RCCI combustion using 3D CFD and pareto multi-objective analysis",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045825?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Samuel Molima, Takwa Hamdi, Muya Nguamaha, Matthieu Kongolo, Amsini Sadiki, Mouldi Chrigui"
-    },
-    {
-      "title": "Conversion of cycloalkanols and aromatic oxygenates to high-density fuels over amorphous silica-alumina catalysts",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045552?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Jingfeng Wu, Jie Pan, Qingyi Mao, Shurong Wang"
-    },
-    {
-      "title": "Construction of a dual-functional electrolyte based on molecular perovskites energetic materials and its electrochemical performance",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045710?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yang Cheng, Yu-Ruizhi Lin, Wan-Jun Wei, Yunlong Zhang, Jie Gao, Xiangye Liu, Shan Wang, Hongqi Nie"
-    },
-    {
-      "title": "Microscopic reaction mechanisms involving C, O, H, and N during CH 2 OH/pulverized coal co-firing",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045758?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Ping Chen, Jian Wang, Mingyan Gu, Kun Luo"
-    },
-    {
-      "title": "Operando parent-phase-selective Ru segregation in Ru-doped Co(OH) 2 /Co 3 O 4 hybrids for durable alkaline hydrogen production via overall water splitting",
-      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604576X?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yun Wang, Chengda Li, Hansong Cheng, Chunhong Qu, Lei Wang, Chunmei Li, Lichun Liu, Hongjun Dong"
     }
   ]
 }
