@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:23:02.774Z",
+  "generatedAt": "2026-12-21T10:48:58.886Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-20T19:22:53.194Z",
+      "lastSuccess": "2026-12-21T10:48:45.068Z",
       "error": null
     },
     "crossref": {
       "ok": true,
       "count": 4,
-      "lastSuccess": "2026-12-20T19:23:02.228Z",
+      "lastSuccess": "2026-12-21T10:48:55.697Z",
       "error": null
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-20T19:23:02.761Z",
+      "lastSuccess": "2026-12-21T10:48:58.871Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -203,7 +203,7 @@
       "pdf": "https://link.springer.com/content/pdf/10.1007/s40430-025-06081-z.pdf",
       "type": "article",
       "abstract": null,
-      "citations": 5,
+      "citations": 6,
       "source": "orcid"
     },
     {
