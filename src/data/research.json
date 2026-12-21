@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:48:58.886Z",
+  "generatedAt": "2026-12-21T22:39:50.872Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-21T10:48:45.068Z",
+      "lastSuccess": "2026-12-21T22:39:38.426Z",
       "error": null
     },
     "crossref": {
       "ok": true,
       "count": 4,
-      "lastSuccess": "2026-12-21T10:48:55.697Z",
+      "lastSuccess": "2026-12-21T22:39:49.061Z",
       "error": null
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-21T10:48:58.871Z",
+      "lastSuccess": "2026-12-21T22:39:50.642Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -246,7 +246,7 @@
       "pdf": null,
       "type": "article",
       "abstract": "Abstract This evaluation inspects an analytical computation of magneto carboxymethylcellulose (CMC)–water-based hybrid nanofluid containing molybdenum disulfide (MoS 2 ) and zinc oxide (ZnO) nanoparticles through an immersed porous surface. The flow is considered an exponential surface along a hybrid nanofluid. The energy and mass expression has been computed through thermal radiation, heat genera",
-      "citations": 1,
+      "citations": 2,
       "source": "orcid"
     },
     {
