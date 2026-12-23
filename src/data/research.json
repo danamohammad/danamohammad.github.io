@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:52:52.401Z",
+  "generatedAt": "2026-12-23T10:21:26.541Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-22T20:52:40.439Z",
+      "lastSuccess": "2026-12-23T10:21:16.607Z",
       "error": null
     },
     "crossref": {
-      "ok": true,
+      "ok": false,
       "count": 4,
       "lastSuccess": "2026-12-22T20:52:51.644Z",
-      "error": null
+      "error": "HTTP 429"
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-22T20:52:52.389Z",
+      "lastSuccess": "2026-12-23T10:21:26.525Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -82,7 +82,7 @@
       "pdf": null,
       "type": "article",
       "abstract": null,
-      "citations": 10,
+      "citations": null,
       "source": "orcid"
     },
     {
@@ -128,7 +128,7 @@
       "pdf": null,
       "type": "article",
       "abstract": "This study investigates the nonlinear dynamics of a triple-stratified bioconvective Maxwell nanofluid flow over a porous rotating disk subject to Darcy–Forchheimer resistance, accounting for thermal, solutal, and microorganism stratification effects. The governing nonlinear partial differential equations are transformed into dimensionless ordinary differential equations using similarity transforma",
-      "citations": 2,
+      "citations": 3,
       "source": "orcid"
     },
     {
@@ -894,7 +894,7 @@
       "url": "https://doi.org/10.3390/en15186833",
       "pdf": null,
       "type": "article",
-      "abstract": "Asphaltene are large molecular crude constituents and their existence is related to numerous problems. However, nanofluids have proven to be a very stable and effective way of dealing with asphaltene agglomerations. This research addresses the effectiveness of nanofluids as compared to traditional and available (FLOW-X) commercial inhibitors. The synthesis and characterization of two green NPs and",
+      "abstract": null,
       "citations": 16,
       "source": "scholar"
     },
