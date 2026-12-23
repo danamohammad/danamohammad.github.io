@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:30:25.824Z",
+  "generatedAt": "2026-12-23T06:29:11.402Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -58,7 +58,7 @@
     {
       "name": "arXiv — Geophysics",
       "ok": true,
-      "count": 12,
+      "count": 4,
       "error": null
     },
     {
@@ -75,6 +75,78 @@
     }
   ],
   "items": [
+    {
+      "title": "SLB to provide three-year production support for Shell in Venezuela",
+      "link": "https://www.offshore-technology.com/news/slb-three-year-production-support-shell-venezuela/",
+      "source": "Offshore Technology",
+      "category": "industry",
+      "published": "2026-12-23T05:26:52.000Z",
+      "excerpt": "SLB has commenced a three-year agreement to deliver well intervention and production support services for Shell at the Carito and Pirital fields in the North Monagas region of Venezuela."
+    },
+    {
+      "title": "Matching uncertainty representations to decisions in automated seismology",
+      "link": "https://arxiv.org/abs/2612.36171",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-23T05:00:00.000Z",
+      "excerpt": "arXiv:2612.36171v1 Announce Type: new Abstract: A weak arrival can complete a travel-time pattern across a seismic network. Discarding it at the station removes that possibility. We use conditional rectified flow to samp…"
+    },
+    {
+      "title": "A Heterogeneous Graph Neural Network for Nonergodic Ground-Motion Prediction: Resolving Station Response and Its Deep-Basin Signature",
+      "link": "https://arxiv.org/abs/2612.36921",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-23T05:00:00.000Z",
+      "excerpt": "arXiv:2612.36921v1 Announce Type: new Abstract: Nonergodic ground-motion models (GMMs) resolve the repeatable source, path and site effects that ergodic models average away, and underpin regional seismic hazard assessmen…"
+    },
+    {
+      "title": "Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator",
+      "link": "https://arxiv.org/abs/2612.36822",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-23T05:00:00.000Z",
+      "excerpt": "arXiv:2612.36822v1 Announce Type: cross Abstract: Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake s…"
+    },
+    {
+      "title": "Optimally accurate operators for partial differential equations",
+      "link": "https://arxiv.org/abs/2505.02320",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-23T05:00:00.000Z",
+      "excerpt": "arXiv:2505.02320v2 Announce Type: replace Abstract: In this contribution, we generalize the concept of \\textit{optimally accurate operators} proposed and used in a series of studies on the simulation of seismic wave prop…"
+    },
+    {
+      "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+      "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-23T03:40:01.000Z",
+      "excerpt": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable tempe…"
+    },
+    {
+      "title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+      "link": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-23T00:20:04.000Z",
+      "excerpt": "A new climate simulation study found that tornado occurrence will increase by about 30% on average in the midcentury period of 2040–2059, with more storms popping up in the southeastern United States—away from the tradit…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 38: Fault Diagnosis of 27.5 kV Disconnector Based on Vibration and Current Signal Fusion",
+      "link": "https://www.mdpi.com/1996-1073/20/1/38",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-23T00:00:00.000Z",
+      "excerpt": "To address frequent mechanical faults occurring in the outdoor catenary disconnector of high-speed railway traction power supply systems under harsh service conditions, this paper investigates a mechanical fault diagnosi…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 37: Estimating Battery Reserve Requirements for Delivery Multirotors Using Mission-Wide Conformal Prediction",
+      "link": "https://www.mdpi.com/1996-1073/20/1/37",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-23T00:00:00.000Z",
+      "excerpt": "Delivery multirotors must balance the risk of an energy shortfall against the cost of interrupting a mission that the battery could support. We propose the Simultaneous Conformal Energy Certificate (SCEC), which uses the…"
+    },
     {
       "title": "'Contrail predictor' could help reduce global warming from flights",
       "link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
@@ -156,22 +228,6 @@
       "excerpt": "From January through March 2025, Santorini, Greece, was shaken by thousands of earthquakes. Most of these were little quivers that people didn't register, but hundreds were large enough to cause residents and tourists to…"
     },
     {
-      "title": "Simulations identify how drones could help during typhoons",
-      "link": "https://phys.org/news/2026-12-simulations-drones-typhoons.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-22T16:00:06.000Z",
-      "excerpt": "During a typhoon, unmanned aerial vehicles (UAVs) can potentially be used to conduct necessary services, like delivering emergency supplies and medication or surveying damage, without putting humans in the path of danger…"
-    },
-    {
-      "title": "El Niño to peak in January, then stay strong: UN",
-      "link": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-22T15:09:00.000Z",
-      "excerpt": "El Niño is expected to peak in January, the World Meteorological Organization said Tuesday, warning that the warming phenomenon will remain \"very strong\" over the next three months."
-    },
-    {
       "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
       "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
       "source": "ScienceDaily — Geology",
@@ -210,102 +266,6 @@
       "category": "industry",
       "published": "2026-12-22T07:03:22.000Z",
       "excerpt": "Baker Hughes has entered into a long-term lifecycle services agreement with NextDecade for the ongoing maintenance of key liquefaction equipment at the Rio Grande LNG facility in the Port of Brownsville, Texas, US."
-    },
-    {
-      "title": "Prediction of Basin-Scale Flow Quantities in CCS from Pressure, Rate, and Surface Displacement Data",
-      "link": "https://arxiv.org/abs/2612.31504",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.31504v1 Announce Type: new Abstract: To achieve gigatonne-scale carbon storage, multiple CO$_2$ storage projects must operate within the same aquifer. In such cases, injection at one site can drive brine acros…"
-    },
-    {
-      "title": "Hierarchical crustal relaxation and seismic hazard after large earthquakes",
-      "link": "https://arxiv.org/abs/2612.33238",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.33238v1 Announce Type: new Abstract: After an earthquake, faults and surrounding crustal volumes continue to redistribute stress. Whether this postseismic process is governed by a dominant relaxation timescale…"
-    },
-    {
-      "title": "An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys",
-      "link": "https://arxiv.org/abs/2612.33459",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.33459v1 Announce Type: new Abstract: An autoregressive world model for predicting the multiyear evolution of subsurface CO2 storage systems is developed and evaluated. The proposed framework learns the spatiot…"
-    },
-    {
-      "title": "Fast evaluation of spherical harmonic models at scattered points in a spherical shell",
-      "link": "https://arxiv.org/abs/2612.35446",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.35446v1 Announce Type: new Abstract: Global models of the geomagnetic and gravity fields are spherical harmonic expansions, and evaluating a model of degree $L$ by direct summation costs $O(L^2)$ operations at…"
-    },
-    {
-      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
-      "link": "https://arxiv.org/abs/2612.27768",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.27768v1 Announce Type: cross Abstract: Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and…"
-    },
-    {
-      "title": "Simulating the transient poroelastic and electrical conductivity response of a high-pressure borehole packer",
-      "link": "https://arxiv.org/abs/2612.33603",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.33603v1 Announce Type: cross Abstract: Stress-electrical conductivity coupling in saturated crystalline rock is well established, but the transient electrical response to borehole packer loading remains undere…"
-    },
-    {
-      "title": "Do multi-model blends beat a large operational ensemble? A pre specified test of calibrated sub seasonal rainfall forecasts for Mexico",
-      "link": "https://arxiv.org/abs/2612.33614",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.33614v1 Announce Type: cross Abstract: Sub-seasonal precipitation forecasts reach meteorological services from several global centres with different delays and ensemble sizes and no regional calibration. This…"
-    },
-    {
-      "title": "DCSCI: A LiDAR-derived index of canopy structural complexity based on spherical directional representation",
-      "link": "https://arxiv.org/abs/2612.34406",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.34406v1 Announce Type: cross Abstract: Canopy structural complexity (CSC) describes 3D foliage and branch arrangement and influences forest biodiversity, habitat, and productivity. Existing LiDAR indices may u…"
-    },
-    {
-      "title": "GeoSim: a reproducible benchmark dataset and multi-field graph neural operator for mantle-plume dynamics",
-      "link": "https://arxiv.org/abs/2611.04517",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2611.04517v3 Announce Type: replace Abstract: High-resolution simulations of plume-lithosphere interaction are costly to repeat across a range of plume temperatures and lithospheric thicknesses. Machine-learning su…"
-    },
-    {
-      "title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
-      "link": "https://arxiv.org/abs/2612.27671",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2612.27671v2 Announce Type: replace Abstract: By 2050, most people worldwide will live downstream of dams built mainly in the 20th century, yet many lack a flood map. In Brazil, only 128 of the 1,308 dams rated hig…"
-    },
-    {
-      "title": "Reliability of Spatial Colorimetric Mapping of pH and Dissolved Carbon during Convective Dissolution of CO$_2$ in a Porous Medium",
-      "link": "https://arxiv.org/abs/2610.37335",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2610.37335v2 Announce Type: replace-cross Abstract: Quantifying the dissolution and buoyancy-driven transport of dissolved carbon dioxide (CO2) is critical to understanding solubility trapping of CO2 during geologi…"
-    },
-    {
-      "title": "Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization",
-      "link": "https://arxiv.org/abs/2611.31479",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-22T05:00:00.000Z",
-      "excerpt": "arXiv:2611.31479v4 Announce Type: replace-cross Abstract: Time-parallel neural operators (FNO and successors) have transformed PDE surrogates on regular grids. Mesh-based operators (MeshGraphNets, Transolver) extend oper…"
     },
     {
       "title": "Energies, Vol. 20, Pages 35: A TCN&ndash;Informer Multivariate Wind Speed Prediction Model with Sliding Window ICEEMDAN Decomposition and Multi-Head Cross-Attention",
@@ -386,22 +346,6 @@
       "category": "energy",
       "published": "2026-12-22T00:00:00.000Z",
       "excerpt": "Direct molten nitrate salt eliminates the oil&amp;ndash;salt heat exchanger in parabolic-trough plants, but electric freeze protection can offset that benefit at cold sites. An hourly thermo-economic model compares direc…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 27: Decomposition-Guided Multiscale Mamba for Lithium-Ion Battery State-of-Health Estimation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/27",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-22T00:00:00.000Z",
-      "excerpt": "Charging measurements provide accessible information for lithium-ion battery state-of-health (SOH) estimation, but effectively organizing multi-cycle charging histories remains challenging. This study proposes Decomposit…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 26: Techno-Economic Sensitivity Assessment of a Hydrogen-Enabled Community Microgrid: An Australian Case Study",
-      "link": "https://www.mdpi.com/1996-1073/20/1/26",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-22T00:00:00.000Z",
-      "excerpt": "The economic competitiveness of hydrogen storage in grid-connected community microgrids depends on its performance relative to alternative backup technologies. This study evaluates four candidate microgrid architectures…"
     },
     {
       "title": "Processes, Vol. 15, Pages 7: Enrichment of Tortillas Made from Native Mexican Maize with Edible Xuta (Jatropha curcas L.) Flour: Nutritional Quality, In Vitro Protein Digestibility, and Biofunctional Properties",
@@ -570,14 +514,6 @@
       "category": "industry",
       "published": "2026-12-18T12:25:42.000Z",
       "excerpt": "OMV Petrom and Romgaz have completed drilling 10 production wells for the Neptun Deep project, with first gas expected in the first half of 2027."
-    },
-    {
-      "title": "SK Innovation agrees to divest 50% of SK Incheon Petrochem to Vitol",
-      "link": "https://www.offshore-technology.com/news/sk-innovation-to-divest-50-sk-incheon-petrochem-vitol/",
-      "source": "Offshore Technology",
-      "category": "industry",
-      "published": "2026-12-18T09:46:44.000Z",
-      "excerpt": "South Korean oil refining company SK Innovation has agreed to sell a 50% stake in its subsidiary SK Incheon Petrochem to Vitol for Won918.54bn ($682.27m), reported Business Korea."
     },
     {
       "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
@@ -874,6 +810,70 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Huiying Tang, Zhicheng Wen, Liehui Zhang, Junsheng Zeng, Xiao He, Jianfa Wu, Jian Zheng"
+    },
+    {
+      "title": "Lithofacies analysis and paleosedimentary evolution of Taiyuan Formation in Southern North China Basin",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522009792?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Yanxia Peng, Shaobin Guo"
+    },
+    {
+      "title": "Evaluation of hematite and Micromax-based cement systems for high- density well cementing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522009779?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Abdulmalek Ahmed, Ahmed Abdelaal, Salaheldin Elkatatny"
+    },
+    {
+      "title": "Dynamic effect of gas initial desorption in coals with different moisture contents and energy-controlling mechanism for outburst prevention of water injection in coal seams",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011226?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Chaojie Wang, Xiaowei Li, Lutan Liu, Zexiang Tang, Changhang Xu"
+    },
+    {
+      "title": "New insights into Upper Cretaceous hydrocarbon traps of platform-basin flanks in the Sahel Eastern Tunisian petroleum province: Inferred optimal hydrocarbon reserves accumulations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010841?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Mourad Bédir, Amina Mabrouk El Asmi"
+    },
+    {
+      "title": "Hole cleaning and wet-granular rheology of rock cutting beds: Impact of drilling fluid composition",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011196?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Camilo Pedrosa, Arild Saasen, Jan David Ytrehus"
+    },
+    {
+      "title": "Design and performance study of a two-stage inline gas-liquid cyclone separator with large range of inlet gas volume fraction",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010701?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
+    },
+    {
+      "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
+    },
+    {
+      "title": "DoE-guided screening of transition and noble metal-promoted In 2 O 3 /ZrO 2 catalysts for sustainable methanol production via CO 2 hydrogenation",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045783?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Rodrigo González-Pizarro, Javier Lasobras, Simona Renda, Jaime Soler, Miguel Menéndez, Javier Herguido"
     }
   ]
 }
