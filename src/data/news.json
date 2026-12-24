@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:20:27.928Z",
+  "generatedAt": "2026-12-24T23:13:20.118Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -76,6 +76,22 @@
   ],
   "items": [
     {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2026-12-24T17:40:53.000Z",
+      "excerpt": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of…"
+    },
+    {
+      "title": "Model screens CO₂ storage scenarios faster than full-physics simulations",
+      "link": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-24T16:20:04.000Z",
+      "excerpt": "Long-term geological CO₂ storage depends on knowing how much injected carbon remains mobile and how much becomes dissolved, residually trapped or mineralized. Full-physics reservoir simulations can provide this informati…"
+    },
+    {
       "title": "Experts call for proactive action on aging levees",
       "link": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
       "source": "Phys.org — Earth",
@@ -148,6 +164,78 @@
       "excerpt": "arXiv:2505.02320v3 Announce Type: replace Abstract: In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation,…"
     },
     {
+      "title": "Energies, Vol. 20, Pages 85: A Methodology for Electric Arc Detection in Photovoltaic Systems at a Low Sampling Frequency",
+      "link": "https://www.mdpi.com/1996-1073/20/1/85",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "The dynamic development of distributed photovoltaic (PV) systems creates a demand for advanced fault detection and diagnosis systems. One of the most serious threats to the operational integrity and fire safety of such i…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 87: Optimized Dispatch of a Microgrid Considering the Uncertainty of Combined Wind and Solar Power and Adaptive Inertia Support Based on the State of Charge of Grid-Forming Energy Storage",
+      "link": "https://www.mdpi.com/1996-1073/20/1/87",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Microgrids with high levels of wind and photovoltaic (PV) generation must accommodate uncertain renewable output while maintaining sufficient frequency support from a grid-forming battery energy storage system (GFM-BESS)…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 86: A Synchronized Multi-Point Measurement System for the Preliminary Assessment of the Energy Potential of Vehicle-Induced Airflow",
+      "link": "https://www.mdpi.com/1996-1073/20/1/86",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "The aim of this study was to develop and experimentally verify a system for simultaneous multi-point measurements of vehicle-induced airflow velocities and preliminary assessment of the associated energy-harvesting poten…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 84: Component Supervision and Error Cancellation in Aggregated Residential Net Power Forecasting",
+      "link": "https://www.mdpi.com/1996-1073/20/1/84",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "In residential multi-resource forecasting, whether component accuracy gains translate into net-power improvements depends on how errors cancel during aggregation. To analyze this translation, we formulate an exact paired…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 83: Effect of the Number of Blade-Type Turbulators on the Thermo-Hydraulic Performance and Fluid Entropy Generation of a Parabolic Trough Receiver Under Non-Uniform Solar Flux",
+      "link": "https://www.mdpi.com/1996-1073/20/1/83",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Non-uniform concentrated solar flux on parabolic trough receivers (PTRs) generates circumferential temperature gradients that degrade thermal performance and may lead to thermal stresses. This paper numerically studies t…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 82: Dynamic Tube-Based Economic Model Predictive Control for Residential Microgrid Energy Management",
+      "link": "https://www.mdpi.com/1996-1073/20/1/82",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "The increasing penetration of renewable energy sources (RESs) into residential microgrids introduces significant operational challenges owing to uncertainties in renewable generation and electricity demand. Conventional…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 81: Performance Study of Medium-to-Deep Geothermal Clean Heating Systems Based on TRNSYS Simulation and Field Measurements",
+      "link": "https://www.mdpi.com/1996-1073/20/1/81",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Driven by the dual carbon goals and ecological and environmental governance demands, geothermal energy, as a clean and low-carbon renewable energy source, is crucial for clean urban heating and energy structure optimizat…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 80: Cycles Versus Shocks in Energy-to-Agriculture Spillovers: A Fourier-Adjusted Quantile Connectedness Approach",
+      "link": "https://www.mdpi.com/1996-1073/20/1/80",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Energy price shocks reach agricultural markets through costs, biofuels and finance, but connectedness studies typically use daily returns. We split each log futures price into a single-frequency Fourier cycle and a devia…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 79: Experimental and Numerical Study of Thermal Energy Storage in a Compact Heat Exchanger with PCM-Filled Plates",
+      "link": "https://www.mdpi.com/1996-1073/20/1/79",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "The growing demand for efficient thermal energy storage (TES) systems has increased interest in phase change materials (PCMs) because of their high latent heat storage capacity. This study investigates the charging and d…"
+    },
+    {
       "title": "Energies, Vol. 20, Pages 77: An RC-Timed Four-Level SiC MOSFET Driver with Transient Negative Bias and Zero-Voltage Recovery",
       "link": "https://www.mdpi.com/1996-1073/20/1/77",
       "source": "Energies (MDPI)",
@@ -172,76 +260,20 @@
       "excerpt": "Hydrogen is increasingly being considered as an alternative energy carrier for marine propulsion, primarily through fuel cells and, to a lesser extent, internal combustion engines (ICEs). This review focuses specifically…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 75: Machine Learning for Thermoelectric Materials: Screening, Transport Prediction, Inverse Design, and Claim-Specific Validation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/75",
-      "source": "Energies (MDPI)",
-      "category": "energy",
+      "title": "Processes, Vol. 15, Pages 29: Advances in Fiber-Based Adsorbents for Uranium Extraction from Seawater",
+      "link": "https://www.mdpi.com/2227-9717/15/1/29",
+      "source": "Processes (MDPI)",
+      "category": "processing",
       "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Machine learning (ML) can accelerate thermoelectric materials research, but statistical accuracy alone does not establish physical reliability or experimental feasibility. This review examines composition- and structure-…"
+      "excerpt": "A stable, long-term uranium supply is essential to the continued development of nuclear energy. Uranium extraction from seawater (UES) could diversify uranium resources and strengthen the nuclear fuel supply, but trace u…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 74: Age-Aware Repair Crew Dispatch: Operational Value of Asset-Age Information in Transmission-System Restoration",
-      "link": "https://www.mdpi.com/1996-1073/20/1/74",
-      "source": "Energies (MDPI)",
-      "category": "energy",
+      "title": "Processes, Vol. 15, Pages 30: GPU-Accelerated Decision Support System for Open-Pit Mine Planning Under Geological Uncertainty Using Generative Deep Learning and Hybrid Metaheuristics",
+      "link": "https://www.mdpi.com/2227-9717/15/1/30",
+      "source": "Processes (MDPI)",
+      "category": "processing",
       "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Asset aging in electrical power systems is usually modeled as a higher failure probability, while repair duration is treated as age-independent. This paper examines what restoration loses when crews are dispatched withou…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 73: Development Stages and Conditions of the Ba&#322;tyk 2 Offshore Wind Farm in the Context of Polish and European Projects: A Comparative Analysis",
-      "link": "https://www.mdpi.com/1996-1073/20/1/73",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "In 2023&amp;ndash;2026, Polish first-phase offshore wind farm projects moved from planning to construction, and Baltic Power delivered its first electricity to the national grid in July 2026. The article analyzes the dev…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 72: Energy Transition in Road Transport: Environmental Beliefs, Monitoring of Vehicle Technical Condition, and Stated Preferences Regarding Alternative Powertrains",
-      "link": "https://www.mdpi.com/1996-1073/20/1/72",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "The study aimed to assess whether environmental beliefs were associated with self-reported vehicle technical condition monitoring and whether beliefs, monitoring and pro-environmental transport practices were associated…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 71: A Large-Step Active-Set Optimization Framework for Nonlinearly Constrained Combined Economic&ndash;Emission Dispatch with Cubic Cost Formulations and Per-Generator Penalty Factors",
-      "link": "https://www.mdpi.com/1996-1073/20/1/71",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Combined economic&amp;ndash;emission dispatch (CEED) seeks a generation schedule that balances fuel cost against pollutant emissions while satisfying operating constraints. This paper applies a large-step active-set algo…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 70: Joint Estimation of State of Charge and Internal Parameters in Sodium-Ion Batteries by a Physics-Informed Neural Network",
-      "link": "https://www.mdpi.com/1996-1073/20/1/70",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Accurate state of charge (SOC) estimation for sodium-ion batteries (SIBs) remains challenging in Prussian Blue Analog (PBA)-based cells because aging, temperature, and load variations cause time-varying electrochemical b…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 69: Utilizing Natural Gamma Spectrometry Mud Log of Cuttings to Calculate TOC in Shale Gas Reservoir of the Lower Cambrian Qiongzhusi Formation in Ziyang Area, Sichuan Basin",
-      "link": "https://www.mdpi.com/1996-1073/20/1/69",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Total organic carbon (TOC, %) is one of the most important indicators for evaluating the quality of shale reservoirs. The Lower Cambrian Qiongzhusi Formation in the Ziyang Area of the Sichuan Basin, China has been shown…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 68: Analysis of the Energy Transition Toward a 100% Renewable Scenario, Incorporating Small-Scale Floating Photovoltaic (FPV) Systems as a Strategy for Electricity Generation During Periods of Drought in Ecuador",
-      "link": "https://www.mdpi.com/1996-1073/20/1/68",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Ecuador is promoting a 100% renewable energy matrix by 2050, recognizing that hydroelectric power continues to play a fundamental role in the current electricity system. However, the country has also experienced severe d…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 67: Digital Twins and Physics-Informed Artificial Intelligence for Renewable Energy Conversion Machinery: A Systematic Review from Multiphysics Simulation and Experimental Correlation to Predictive Operation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/67",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "Digital twins (DTs) and physics-informed artificial intelligence (PIAI) are increasingly applied to renewable energy conversion machinery, but operational functionality and validation evidence remain insufficiently disti…"
+      "excerpt": "Long-term open-pit mine planning must account for geological uncertainty, yet stochastic mixed-integer programs solved with commercial solvers scale poorly with the number of blocks and scenarios. This study presents a d…"
     },
     {
       "title": "Processes, Vol. 15, Pages 28: From Electrostatic Potential to Interpretable Models: Computational Chemistry and Machine Learning of Noncovalent Interactions for the Molecular Design of Separation Systems",
@@ -388,14 +420,6 @@
       "excerpt": "The California coast was pummeled by high waves in November due to \"king tides,\" the highest tides of the year, which occur when the sun, moon and Earth align and are close together. And the situation has now reached its…"
     },
     {
-      "title": "Smart plant combinations could make farming more resilient to climate change",
-      "link": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-23T14:40:01.000Z",
-      "excerpt": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect m…"
-    },
-    {
       "title": "bp signs HoA for northern Gabon deepwater PSA talks",
       "link": "https://www.offshore-technology.com/news/bp-northern-gabon-deepwater-psa/",
       "source": "Offshore Technology",
@@ -426,22 +450,6 @@
       "category": "industry",
       "published": "2026-12-23T05:26:52.000Z",
       "excerpt": "SLB has commenced a three-year agreement to deliver well intervention and production support services for Shell at the Carito and Pirital fields in the North Monagas region of Venezuela."
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 18: Utah FORGE Reservoir Modeling, Open-Science Data, and AI/ML Integration (Part Four of a Four-Part Review)",
-      "link": "https://www.mdpi.com/2227-9717/15/1/18",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-23T00:00:00.000Z",
-      "excerpt": "This paper is the last part of a four-part review of the Utah Frontier Observatory for Research in Geothermal Energy (FORGE). Parts I&amp;ndash;III of this series reviewed, respectively, the geological characterization a…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 17: Causality-Guided Adaptive Consistent Mediation Network for Cross-Domain Fault Diagnosis",
-      "link": "https://www.mdpi.com/2227-9717/15/1/17",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-23T00:00:00.000Z",
-      "excerpt": "Reliable fault diagnosis of physical equipment is essential for the safe and stable operation of industrial cyber&amp;ndash;physical systems (ICPSs). However, changes in operating conditions can alter sensor-data distrib…"
     },
     {
       "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
@@ -626,14 +634,6 @@
       "category": "energy",
       "published": "2026-11-27T03:22:20.000Z",
       "excerpt": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock s…"
-    },
-    {
-      "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-11-26T02:42:37.000Z",
-      "excerpt": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these…"
     },
     {
       "title": "America is building just 10% of the power lines it needs, experts warn",
