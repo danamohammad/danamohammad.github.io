@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:28:58.200Z",
+  "generatedAt": "2026-12-24T06:39:47.438Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -75,6 +75,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Propagation of Rayleigh and Love Waves on Curved Surfaces of Homogeneous and Layered Media",
+      "link": "https://arxiv.org/abs/2612.37837",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-24T05:00:00.000Z",
+      "excerpt": "arXiv:2612.37837v1 Announce Type: new Abstract: Accurate first-order curvature corrections to surface-wave phase velocity are essential across ultrasonic nondestructive evaluation, curved surface-acoustic-wave devices, a…"
+    },
+    {
+      "title": "Complete causal Green's tensor for an elastic half-space under a moving surface point load: Cagniard--de Hoop formulation and benchmark",
+      "link": "https://arxiv.org/abs/2612.39438",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-24T05:00:00.000Z",
+      "excerpt": "arXiv:2612.39438v1 Announce Type: new Abstract: Moving-load elastodynamic solutions in an elastic half-space are fundamental to soil dynamics, transportation-induced ground vibration, and near-surface seismology. Canonic…"
+    },
+    {
+      "title": "Joint neural operator for efficient geothermal forecasting and inference under uncertainty",
+      "link": "https://arxiv.org/abs/2612.38372",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-24T05:00:00.000Z",
+      "excerpt": "arXiv:2612.38372v1 Announce Type: cross Abstract: Reliable geothermal development requires forecasts of heat extraction and pressure buildup under uncertain permeability, but high-fidelity multiphysics simulations make e…"
+    },
+    {
+      "title": "Optimally accurate operators for partial differential equations",
+      "link": "https://arxiv.org/abs/2505.02320",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-24T05:00:00.000Z",
+      "excerpt": "arXiv:2505.02320v3 Announce Type: replace Abstract: In this contribution, we generalize the concept of optimally accurate operators proposed and used in a series of studies on the simulation of seismic wave propagation,…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 64: Combination-Level Low-Carbon Coordination of Heterogeneous Microgrids Under Synchronous Emission Feedback",
+      "link": "https://www.mdpi.com/1996-1073/20/1/64",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "When heterogeneous microgrids (MGs) respond to a common carbon signal, their aggregate response shifts the upstream operating point. Because the system emission rate is piecewise linear in load, stand-alone emission redu…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 65: Effects of Inlet Velocity Pulsation on Swirl Development and Oil-Core Enrichment in a Guided-Vane Oil&ndash;Water Pre-Separator",
+      "link": "https://www.mdpi.com/1996-1073/20/1/65",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Sinusoidal inflow changes how the oil-rich core develops in an axial guide-vane pre-separator. We analyzed archived transient fields at the tested inlet frequencies and amplitudes. Using six-second windows of complete cy…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 63: Tax Non-Neutrality and Regulatory Uncertainty in Renewable Energy Investment: A PV&ndash;Battery Simulation Study of Microenterprises",
+      "link": "https://www.mdpi.com/1996-1073/20/1/63",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "The profitability of renewable energy investments depends on the legal and tax conditions under which entrepreneurs operate. This article examines how tax regulations and differences in their interpretation affect the pr…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 22: Gold Dissolution During Sodium Thiosulfate&ndash;Glycine Leaching of a Complex Copper&ndash;Gold Ore",
+      "link": "https://www.mdpi.com/2227-9717/15/1/22",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Gold dissolution from copper-bearing ores in thiosulfate media may depend on ore-derived copper availability. Gold leaching from a complex copper&amp;ndash;gold ore in an ammonia-free sodium thiosulfate&amp;ndash;glycine…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 19: Numerical Modeling and Experimental Validation of the Rotational Dieless Drawing Process of ZnMg0.004 Alloy Wire",
+      "link": "https://www.mdpi.com/2227-9717/15/1/19",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-24T00:00:00.000Z",
+      "excerpt": "Dieless drawing (DD) is a process involving simultaneous localized heating of material and axial stretching to create a local deformation zone. Controlling the velocity of this zone allows for precise control over produc…"
+    },
     {
       "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
       "link": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
@@ -196,38 +268,6 @@
       "excerpt": "SLB has commenced a three-year agreement to deliver well intervention and production support services for Shell at the Carito and Pirital fields in the North Monagas region of Venezuela."
     },
     {
-      "title": "Matching uncertainty representations to decisions in automated seismology",
-      "link": "https://arxiv.org/abs/2612.36171",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-23T05:00:00.000Z",
-      "excerpt": "arXiv:2612.36171v1 Announce Type: new Abstract: A weak arrival can complete a travel-time pattern across a seismic network. Discarding it at the station removes that possibility. We use conditional rectified flow to samp…"
-    },
-    {
-      "title": "A Heterogeneous Graph Neural Network for Nonergodic Ground-Motion Prediction: Resolving Station Response and Its Deep-Basin Signature",
-      "link": "https://arxiv.org/abs/2612.36921",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-23T05:00:00.000Z",
-      "excerpt": "arXiv:2612.36921v1 Announce Type: new Abstract: Nonergodic ground-motion models (GMMs) resolve the repeatable source, path and site effects that ergodic models average away, and underpin regional seismic hazard assessmen…"
-    },
-    {
-      "title": "Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator",
-      "link": "https://arxiv.org/abs/2612.36822",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-23T05:00:00.000Z",
-      "excerpt": "arXiv:2612.36822v1 Announce Type: cross Abstract: Physics-based 3D simulations of seismic wave propagation provide realistic ground-motion predictions, but their computational cost limits their use when many earthquake s…"
-    },
-    {
-      "title": "Optimally accurate operators for partial differential equations",
-      "link": "https://arxiv.org/abs/2505.02320",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-23T05:00:00.000Z",
-      "excerpt": "arXiv:2505.02320v2 Announce Type: replace Abstract: In this contribution, we generalize the concept of \\textit{optimally accurate operators} proposed and used in a series of studies on the simulation of seismic wave prop…"
-    },
-    {
       "title": "Energies, Vol. 20, Pages 62: Risk-Aware Digital Forecasting for Power Adequacy Through Battery Storage and Firm Reserve Coordination",
       "link": "https://www.mdpi.com/1996-1073/20/1/62",
       "source": "Energies (MDPI)",
@@ -298,30 +338,6 @@
       "category": "energy",
       "published": "2026-12-23T00:00:00.000Z",
       "excerpt": "Small-scale wind turbines (SWTs) play an important role in decentralised electricity generation, yet their performance is often limited by the cost and mechanical complexity of active pitch control systems. Passive pitch…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 53: Household Actionability in China&rsquo;s Residential Electrification: An Iterative Framework for Heat Pump Policy Assessment",
-      "link": "https://www.mdpi.com/1996-1073/20/1/53",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-23T00:00:00.000Z",
-      "excerpt": "Heat pump (HP) adoption depends on whether households have opportunities to reconsider their heating systems and what they choose when those opportunities arise. We develop an iterative agent-based assessment across 25 C…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 54: Experimental Study of Thermal Radiation from Non-Premixed Natural Gas Jet Combustion Flame at Different Hydrogen Blending Ratios",
-      "link": "https://www.mdpi.com/1996-1073/20/1/54",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-23T00:00:00.000Z",
-      "excerpt": "This study quantifies how hydrogen blending and fuel flow rate affect the radiative fraction of non-premixed jet diffusion flames, with methane serving as a natural gas surrogate. Experiments covered hydrogen volume frac…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 47: Voltage Correction and State-of-Charge Error in Sodium-Ion Batteries Under Moving-Horizon Estimation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/47",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-23T00:00:00.000Z",
-      "excerpt": "Temperature and polarization complicate state-of-charge (SOC) estimation from terminal voltage in sodium-ion batteries. We examined when voltage correction improves SOC estimates using 48 dynamic records from 16 cells. A…"
     },
     {
       "title": "Processes, Vol. 15, Pages 18: Utah FORGE Reservoir Modeling, Open-Science Data, and AI/ML Integration (Part Four of a Four-Part Review)",
@@ -442,22 +458,6 @@
       "category": "industry",
       "published": "2026-12-22T07:03:22.000Z",
       "excerpt": "Baker Hughes has entered into a long-term lifecycle services agreement with NextDecade for the ongoing maintenance of key liquefaction equipment at the Rio Grande LNG facility in the Port of Brownsville, Texas, US."
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 7: Enrichment of Tortillas Made from Native Mexican Maize with Edible Xuta (Jatropha curcas L.) Flour: Nutritional Quality, In Vitro Protein Digestibility, and Biofunctional Properties",
-      "link": "https://www.mdpi.com/2227-9717/15/1/7",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-22T00:00:00.000Z",
-      "excerpt": "Native maize varieties and edible Jatropha curcas L. (Xuta, Totonac language) are agrobiodiversity resources with potential for food diversification. Tortillas prepared from commercial nixtamalized maize flour and two na…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 8: Effect of Binder Pitch Content on the Properties of Carbonized Blocks Prepared from Isotropic Coke Powders with a Packing-Based Particle Size Mixing Ratio",
-      "link": "https://www.mdpi.com/2227-9717/15/1/8",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-22T00:00:00.000Z",
-      "excerpt": "Two isotropic coke powders (IC-304.0 and IC-9.8) with median particle diameters (d50) of 304.0 and 9.8 &amp;mu;m, respectively, were produced. These coke powders were mixed at mass ratios of 70:30, 75:25, 80:20, 85:15, a…"
     },
     {
       "title": "Mubadala reaches FID on Indonesia’s Tangkulo deepwater gas project",
