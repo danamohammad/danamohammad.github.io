@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T06:35:13.370Z",
+  "generatedAt": "2026-12-26T13:40:17.067Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
       "ok": true,
-      "count": 36,
+      "count": 38,
       "error": null
     },
     {
@@ -75,6 +75,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Energies, Vol. 20, Pages 112: The Price of Isolation: Ex Post Costs and Benefits of Grid Interconnection for Oil-Dependent Island Power Systems",
+      "link": "https://www.mdpi.com/1996-1073/20/1/112",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-26T00:00:00.000Z",
+      "excerpt": "Submarine interconnection, the main option for oil-fired islands, has been appraised only ex ante. Greek non-interconnected islands generate oil-fired electricity well above the mainland price, recovered from all consume…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 111: Collector Step-Up Transformer Protection in VSC-HVDC-Connected Offshore Wind Farms Using Instantaneous Differential Power Time&ndash;Frequency Analysis",
+      "link": "https://www.mdpi.com/1996-1073/20/1/111",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-26T00:00:00.000Z",
+      "excerpt": "In offshore wind farms connected through voltage-source converter&amp;ndash;based high-voltage direct current (VSC-HVDC) transmission, the sources on both sides of the collector step-up transformer (CST) are converter co…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 110: Sliding Mode Control of Grid-Connected Three Level T-Type Inverter Operating at a Strongly Distorted Voltage",
+      "link": "https://www.mdpi.com/1996-1073/20/1/110",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-26T00:00:00.000Z",
+      "excerpt": "The rapidly increasing number of power electronic devices directly connected to the power grid is contributing to a deterioration in the quality of electrical energy supplied to end users. One of the major disturbances i…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 38: Neural Network Imitation of Model Predictive Control for RLC Circuit Voltage Regulation: A Simulation Case Study with PID Control Comparison",
+      "link": "https://www.mdpi.com/2227-9717/15/1/38",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-26T00:00:00.000Z",
+      "excerpt": "Model Predictive Controllers (MPCs) can handle constraints and measured disturbances better than classical PIDs, which form the backbone of industrial control systems. However, MPCs are computationally heavier. Earlier n…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 37: Robust Detection of Key Components for Process Monitoring in Automated Continuous Tubing Tripping Operations",
+      "link": "https://www.mdpi.com/2227-9717/15/1/37",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-26T00:00:00.000Z",
+      "excerpt": "Automated continuous tubing tripping involves interconnected operations, including tubing string hoisting and lowering, clamping and load transfer, connection make-up and break-out, and tubing handling and racking. Infor…"
+    },
     {
       "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
       "link": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
@@ -170,30 +210,6 @@
       "category": "energy",
       "published": "2026-12-25T00:00:00.000Z",
       "excerpt": "Thixotropic nanofluids have considerable potential for applications in advanced cooling systems, heat exchangers, industrial coating processes, electronic device cooling, and chemical engineering systems. Mass and heat t…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 100: Imbalance Price Forecasting in the Italian Energy Market Using Deep Neural Networks and Temporal Fusion Transformers",
-      "link": "https://www.mdpi.com/1996-1073/20/1/100",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-25T00:00:00.000Z",
-      "excerpt": "The Italian electricity imbalance market exhibits high volatility and non-linear dynamics, rendering deterministic forecasting inadequate. This paper studies the predictability limit of the Northern-zone imbalance price…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 99: Research Progress and Evaluation Methods for Wide-Load Combustion Adjustment in Utility Pulverized-Coal Boilers",
-      "link": "https://www.mdpi.com/1996-1073/20/1/99",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-25T00:00:00.000Z",
-      "excerpt": "With increasing renewable energy penetration, utility pulverized-coal boilers must operate safely, stably, economically, and within emission limits over wider load ranges. However, reported minimum loads are difficult to…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 95: Recovery Strategies for Cascading Failure in Complex Networks Under Limited Repair Resource Constraints",
-      "link": "https://www.mdpi.com/1996-1073/20/1/95",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-25T00:00:00.000Z",
-      "excerpt": "Repair teams often work while failures are still propagating. We compare repair-selection rules under identical team budgets and stochastic repair effects on a 29-node synthetic network and three transmission benchmarks…"
     },
     {
       "title": "Processes, Vol. 15, Pages 36: Viscous Heat Backflow in Extreme Thermal Conductors: Physics, Experimental Evidence, Engineering Constraints, and Technology Readiness",
@@ -338,22 +354,6 @@
       "category": "processing",
       "published": "2026-12-24T00:00:00.000Z",
       "excerpt": "We combined three-dimensional distinct-element modelling with field monitoring to examine overburden deformation and vertical stress redistribution during extraction of the approximately 1 m coal seam at the left No. 2 p…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 27: Comparative Evaluation of Commercial and Synthesized Chitosan for the Treatment of Denim Wastewater",
-      "link": "https://www.mdpi.com/2227-9717/15/1/27",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "This study investigated the applicability of chitosan&amp;mdash;synthesized in a laboratory setting from shrimp shell waste&amp;mdash;in the treatment of textile wastewater, and evaluated its performance in comparison to…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 25: Fatal Accidents Related to Non-Coal Mining Activities in Fujian Province During 2010&ndash;2025: Statistical Characteristics and a Stratified Prevention Framework",
-      "link": "https://www.mdpi.com/2227-9717/15/1/25",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-24T00:00:00.000Z",
-      "excerpt": "We analysed 101 fatal accidents related to non-coal mining activities in Fujian Province during 2010&amp;ndash;2025. The cases involved 150 fatalities and 26 recorded injuries. Accident and fatality counts were examined…"
     },
     {
       "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
