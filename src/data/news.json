@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:57:54.857Z",
+  "generatedAt": "2026-12-26T06:35:13.370Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": true,
-      "count": 7,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "no items parsed"
     },
     {
       "name": "Phys.org — Earth",
@@ -98,62 +98,6 @@
       "category": "geoscience",
       "published": "2026-12-25T11:19:41.000Z",
       "excerpt": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country."
-    },
-    {
-      "title": "Estimating Vadose-Zone Porosity and Volumetric Water Content Using Implicit Joint Full Waveform Inversion of Seismic and GPR Data",
-      "link": "https://arxiv.org/abs/2612.40232",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.40232v1 Announce Type: new Abstract: Accurate characterization of vadose-zone porosity and volumetric water content is essential for assessing soil water storage, infiltration capacity, and groundwater recharg…"
-    },
-    {
-      "title": "Wave propagation through consolidated and broken sea ice: consequences for wave-induced breakup and apparent attenuation",
-      "link": "https://arxiv.org/abs/2612.40404",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.40404v1 Announce Type: new Abstract: Surface waves break up initially consolidated sea ice covers, and, in turn, the broken ice changes how waves propagate. Laboratory experiments and theory indicate that a co…"
-    },
-    {
-      "title": "Which b-value estimator works best? A guide to incomplete and tapered seismic catalogues",
-      "link": "https://arxiv.org/abs/2612.40835",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.40835v1 Announce Type: new Abstract: The slope of the Gutenberg-Richter law, referred to as the b-value, is central to earthquake forecasting and fault mechanics. Works on its estimation have focused mostly on…"
-    },
-    {
-      "title": "Learning to Predict Subsurface Quantities of Interest from Their Own Histories",
-      "link": "https://arxiv.org/abs/2612.41216",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.41216v1 Announce Type: new Abstract: Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physi…"
-    },
-    {
-      "title": "Transport closures for charged porous materials",
-      "link": "https://arxiv.org/abs/2612.41062",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.41062v1 Announce Type: cross Abstract: Charged porous materials are central to electrochemical energy storage, membrane separations, subsurface transport, and biological tissues, among other systems. In these…"
-    },
-    {
-      "title": "A general lightweight global modeling framework for three-dimensional seismic exploration",
-      "link": "https://arxiv.org/abs/2609.18294",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2609.18294v2 Announce Type: replace Abstract: In seismic exploration, the propagation of seismic waves naturally gives rise to long-range dependencies in seismic data. Capturing such global correlations can signifi…"
-    },
-    {
-      "title": "Joint neural operator for efficient geothermal forecasting and inference under uncertainty",
-      "link": "https://arxiv.org/abs/2612.38372",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-25T05:00:00.000Z",
-      "excerpt": "arXiv:2612.38372v2 Announce Type: replace-cross Abstract: Reliable geothermal development requires forecasts of heat extraction and pressure buildup under uncertain permeability, but high-fidelity multiphysics simulation…"
     },
     {
       "title": "Energies, Vol. 20, Pages 109: Temporal Aggregation of DC Fast-Charger Demand: Field Evidence from a 100 kW Station on 15-Minute Metering, Contracted Capacity and Buffer-Battery Sizing",
@@ -874,6 +818,62 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Camilo Pedrosa, Arild Saasen, Jan David Ytrehus"
+    },
+    {
+      "title": "Design and performance study of a two-stage inline gas-liquid cyclone separator with large range of inlet gas volume fraction",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010701?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
+    },
+    {
+      "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
+    },
+    {
+      "title": "Pressure decay method: remarks on “Methane diffusivity in water and brine under hydrate formation conditions”",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045928?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Weifang Chen, Qiaoqiao Ma"
+    },
+    {
+      "title": "Oxygen vacancy modulated interfacial electron redistribution over Ru/NiTiO 3 for enhanced photothermal CO 2 methanation",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045333?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xinyi Lin, Xinbo Zhang, Yuemei Liu, Shaorui Jia, Junhong Ma, Hao Jiang"
+    },
+    {
+      "title": "Identification of active sites and low-energy-barrier radical chain self-accelerating reaction pathways for low-temperature oxidation of coal in the Yushen mining area",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045898?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yang Xiao, Yaping Zhu, Jie Yang, Jinlong Zhang, Jun Deng, Kunhua Liu, Yuheng Hou"
+    },
+    {
+      "title": "Fluorescent carbon dots derived from heavy products of coal mild liquefaction for selective ion detection and visual sensing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046065?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Chen Chen, Huan Li, Jing Xu, Shi-yong Wu, Wen-wen Tang, Feng Huang, Chao Li, Jin-feng Bai"
+    },
+    {
+      "title": "Machine-learning-assisted insights into the effect of polymer composition and interactions on product distribution for thermochemical conversion of mixed waste",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045886?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Surika van Wyk, Marc Bruggeman, Carlos F. Mourão Vilela"
     }
   ]
 }
