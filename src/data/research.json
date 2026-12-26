@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:14:43.075Z",
+  "generatedAt": "2026-12-26T19:27:25.094Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-26T10:14:28.772Z",
+      "lastSuccess": "2026-12-26T19:27:15.662Z",
       "error": null
     },
     "crossref": {
-      "ok": true,
+      "ok": false,
       "count": 4,
       "lastSuccess": "2026-12-26T10:14:40.298Z",
-      "error": null
+      "error": "HTTP 429"
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-26T10:14:42.897Z",
+      "lastSuccess": "2026-12-26T19:27:25.083Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -82,7 +82,7 @@
       "pdf": null,
       "type": "article",
       "abstract": null,
-      "citations": 11,
+      "citations": null,
       "source": "orcid"
     },
     {
@@ -894,7 +894,7 @@
       "url": "https://doi.org/10.3390/en15186833",
       "pdf": null,
       "type": "article",
-      "abstract": "Asphaltene are large molecular crude constituents and their existence is related to numerous problems. However, nanofluids have proven to be a very stable and effective way of dealing with asphaltene agglomerations. This research addresses the effectiveness of nanofluids as compared to traditional and available (FLOW-X) commercial inhibitors. The synthesis and characterization of two green NPs and",
+      "abstract": null,
       "citations": 16,
       "source": "scholar"
     },
