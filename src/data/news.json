@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:40:17.067Z",
+  "generatedAt": "2026-12-26T22:22:30.156Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -16,13 +16,13 @@
     {
       "name": "Fuel",
       "ok": true,
-      "count": 100,
+      "count": 90,
       "error": null
     },
     {
       "name": "International Journal of Greenhouse Gas Control",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null
     },
     {
@@ -75,6 +75,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Brazil swelters under intense Christmas Day heat wave",
+      "link": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-26T21:10:01.000Z",
+      "excerpt": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings."
+    },
+    {
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "link": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-26T20:52:43.000Z",
+      "excerpt": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon."
+    },
+    {
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2026-12-26T06:29:17.000Z",
+      "excerpt": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding g…"
+    },
     {
       "title": "Energies, Vol. 20, Pages 112: The Price of Isolation: Ex Post Costs and Benefits of Grid Interconnection for Oil-Dependent Island Power Systems",
       "link": "https://www.mdpi.com/1996-1073/20/1/112",
@@ -380,22 +404,6 @@
       "excerpt": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solut…"
     },
     {
-      "title": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
-      "link": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-23T19:20:01.000Z",
-      "excerpt": "Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major transform…"
-    },
-    {
-      "title": "Trawling has complex consequences for the carbon cycle",
-      "link": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-23T18:00:02.000Z",
-      "excerpt": "Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this disturbanc…"
-    },
-    {
       "title": "bp signs HoA for northern Gabon deepwater PSA talks",
       "link": "https://www.offshore-technology.com/news/bp-northern-gabon-deepwater-psa/",
       "source": "Offshore Technology",
@@ -586,14 +594,6 @@
       "category": "geoscience",
       "published": "2026-12-02T04:37:55.000Z",
       "excerpt": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of…"
-    },
-    {
-      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-11-29T04:15:58.000Z",
-      "excerpt": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest cr…"
     },
     {
       "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
@@ -828,52 +828,52 @@
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
     },
     {
+      "title": "Effects of ammonia energy ratio and ammonia pre-injection ratio on combustion and nitrogen-containing emissions in an HPDI ammonia-diesel engine",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045837?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Aamir Sajjad Nasir, Jianbing Gao, Yufeng Wang, Zhonghui Fu"
+    },
+    {
+      "title": "Laminar flame speed of methane under gas turbine conditions: Shock tube measurements, kinetic modeling and correlations",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043012?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Xin Zhang, Jiabiao Zou, Touqeer Anwar Kashif, Mohammad Adil, Janardhanraj Subburaj, Yingjia Zhang, Zuohua Huang, Aamir Farooq"
+    },
+    {
+      "title": "Dual-functionalized ionic liquid promoted n-methyldiethanolamine for integrated CO 2 capture and mineralization with CaO: mechanism, parametric optimization, and product characterization",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045734?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Swagat Sabyasachi Sahoo, Surya Chandra Tiwari, Sreedevi Upadhyayula"
+    },
+    {
+      "title": "In-situ catalytic pyrolysis of high-density polyethylene to produce hydrogen and carbon nanotubes using aluminum oxide-supported FeCoO x catalyst: Effects of catalyst preparation methods and structure",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046314?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Xuemei Zheng, Ying Zhang, Ying He, Shihong Tian, Chao Yuwen, Bingguo Liu, Aiyuan Ma"
+    },
+    {
+      "title": "Tuning the catalytic activity of SrCu x Co 1-x O 3±δ perovskites for efficient hydrogen production via hydrolysis of ammonia borane",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046235?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Nomathamsanqa Prudence Maqunga, Naftali Opembe, Machodi Mathaba, Ndzondelelo Bingwa"
+    },
+    {
       "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
       "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
       "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
-    },
-    {
-      "title": "Pressure decay method: remarks on “Methane diffusivity in water and brine under hydrate formation conditions”",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045928?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Weifang Chen, Qiaoqiao Ma"
-    },
-    {
-      "title": "Oxygen vacancy modulated interfacial electron redistribution over Ru/NiTiO 3 for enhanced photothermal CO 2 methanation",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045333?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xinyi Lin, Xinbo Zhang, Yuemei Liu, Shaorui Jia, Junhong Ma, Hao Jiang"
-    },
-    {
-      "title": "Identification of active sites and low-energy-barrier radical chain self-accelerating reaction pathways for low-temperature oxidation of coal in the Yushen mining area",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045898?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Yang Xiao, Yaping Zhu, Jie Yang, Jinlong Zhang, Jun Deng, Kunhua Liu, Yuheng Hou"
-    },
-    {
-      "title": "Fluorescent carbon dots derived from heavy products of coal mild liquefaction for selective ion detection and visual sensing",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046065?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Chen Chen, Huan Li, Jing Xu, Shi-yong Wu, Wen-wen Tang, Feng Huang, Chao Li, Jin-feng Bai"
-    },
-    {
-      "title": "Machine-learning-assisted insights into the effect of polymer composition and interactions on product distribution for thermochemical conversion of mixed waste",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045886?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Surika van Wyk, Marc Bruggeman, Carlos F. Mourão Vilela"
     }
   ]
 }
