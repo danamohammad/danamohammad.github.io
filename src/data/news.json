@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:55:11.247Z",
+  "generatedAt": "2026-12-27T22:37:44.277Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -16,7 +16,7 @@
     {
       "name": "Fuel",
       "ok": true,
-      "count": 90,
+      "count": 100,
       "error": null
     },
     {
@@ -75,6 +75,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-27T15:00:01.000Z",
+      "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finni…"
+    },
     {
       "title": "Energies, Vol. 20, Pages 123: Investigation and Multi-Criteria Evaluation of Neat Vegetable Oils as Potential Base Oils for Diesel Engines, Using the AHP Method and the Fuzzy SMART Method",
       "link": "https://www.mdpi.com/1996-1073/20/1/123",
@@ -394,14 +402,6 @@
       "category": "geoscience",
       "published": "2026-12-23T22:20:01.000Z",
       "excerpt": "When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thaw…"
-    },
-    {
-      "title": "Cooling locks CO₂ already captured by amines into ice-like crystals",
-      "link": "https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-23T20:00:10.000Z",
-      "excerpt": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solut…"
     },
     {
       "title": "bp signs HoA for northern Gabon deepwater PSA talks",
@@ -828,52 +828,52 @@
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
     },
     {
-      "title": "Effects of ammonia energy ratio and ammonia pre-injection ratio on combustion and nitrogen-containing emissions in an HPDI ammonia-diesel engine",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045837?dgcid=rss_sd_all",
+      "title": "Lanthanum-enhanced CO 2 activation and coke resistance of Ni/MgAl 2 O 4 catalysts for combined steam-CO 2 reforming and dry reforming of methane",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045771?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Aamir Sajjad Nasir, Jianbing Gao, Yufeng Wang, Zhonghui Fu"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Xingju Zhang, Xinbao Li, Qingji Deng, Huali Hu, Gonggang Sun, Qi Wang"
     },
     {
-      "title": "Laminar flame speed of methane under gas turbine conditions: Shock tube measurements, kinetic modeling and correlations",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126043012?dgcid=rss_sd_all",
+      "title": "Higher olefin oligomerization over mesoporous Nb-W oxide catalysts",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046387?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Xin Zhang, Jiabiao Zou, Touqeer Anwar Kashif, Mohammad Adil, Janardhanraj Subburaj, Yingjia Zhang, Zuohua Huang, Aamir Farooq"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Thi Trang Dao, Thi Ha Nguyen, Sunyoung Park, Pill Won Seo, Myung-June Park, Young-Min Chung"
     },
     {
-      "title": "Dual-functionalized ionic liquid promoted n-methyldiethanolamine for integrated CO 2 capture and mineralization with CaO: mechanism, parametric optimization, and product characterization",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045734?dgcid=rss_sd_all",
+      "title": "Dynamic resistivity monitoring of hydrogen storage and transport in porous medium: implications for large-scale hydrogen storage",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045667?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Swagat Sabyasachi Sahoo, Surya Chandra Tiwari, Sreedevi Upadhyayula"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Mahmoud Aboushanab, Maryana Emad Helmi, Arshad Raza, Muhammad Shahzad Kamal, Mohamed Mahmoud, Muhammad Arif"
     },
     {
-      "title": "In-situ catalytic pyrolysis of high-density polyethylene to produce hydrogen and carbon nanotubes using aluminum oxide-supported FeCoO x catalyst: Effects of catalyst preparation methods and structure",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046314?dgcid=rss_sd_all",
+      "title": "Flow regime transitions and lateral channeling limits during hydrogen injection and withdrawal in fractured porous media: An explicit discrete fracture network study",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045412?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Xuemei Zheng, Ying Zhang, Ying He, Shihong Tian, Chao Yuwen, Bingguo Liu, Aiyuan Ma"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Didi Li, Chuanghao Ye, Bangyou Liang, Zhimin Ao"
     },
     {
-      "title": "Tuning the catalytic activity of SrCu x Co 1-x O 3±δ perovskites for efficient hydrogen production via hydrolysis of ammonia borane",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046235?dgcid=rss_sd_all",
+      "title": "Isocyanic acid as a key precursor to urea-derived particle emissions in selective catalytic reduction systems",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046272?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Nomathamsanqa Prudence Maqunga, Naftali Opembe, Machodi Mathaba, Ndzondelelo Bingwa"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Georgi Trendafilov, Stefan Sterlepper, Nicolas Nusser, Jens Bertram, Manuel Werner, Eric Brückner, Thomas Kraus, Stefan Pischinger"
     },
     {
-      "title": "Dynamic modeling of a supercritical water gasification system for hydrogen production",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045539?dgcid=rss_sd_all",
+      "title": "High-Temperature pyrolysis and oxidation of R1234ze(E): Experimental study and kinetic modeling",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045540?dgcid=rss_sd_all",
       "source": "Fuel",
       "category": "processing",
       "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 434 Author(s): Xiaoge Zhang, Mingjing Fan, Citao Hu, Hao Wang, Youjun Lu"
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Rui Zhai, Siwei Tan, Xiang Li, Yuan Zhuang, Jinkun Chen, Bin Ye"
     }
   ]
 }
