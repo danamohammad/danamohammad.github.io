@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:56:24.296Z",
+  "generatedAt": "2026-12-29T07:38:08.496Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -76,6 +76,110 @@
   ],
   "items": [
     {
+      "title": "Energies, Vol. 20, Pages 147: Thermodynamic and Kinetic Controls on Mineral Precipitation in High-Temperature Geothermal Systems",
+      "link": "https://www.mdpi.com/1996-1073/20/1/147",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Mineral precipitation and scaling in high-temperature geothermal systems are governed by coupled thermodynamic, kinetic and transport processes. This review critically examines how these processes control mineral stabili…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 145: Bilevel Sizing and Dispatch of Shared Energy Storage for Interconnected Microgrids Considering Demand Response and Ladder-Type Carbon Trading",
+      "link": "https://www.mdpi.com/1996-1073/20/1/145",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "To assess the effects of demand response (DR) on shared energy storage sizing and operator returns under direct inter-microgrid electricity exchange, a bilevel sizing and coordinated dispatch model is developed. Price-ba…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 146: Comparative Analysis of Fuel Consumption and CO2 Emissions of a Naturally Aspirated Spark-Ignition Passenger Vehicle at Different Altitudes Based on Engine Maps and Vehicle-Specific Power",
+      "link": "https://www.mdpi.com/1996-1073/20/1/146",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Altitude can affect vehicle performance, fuel consumption, and CO2 emissions; however, limited information is available for vehicles operating under real-world conditions across a wide range of altitudes. On-board measur…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 143: Fuzzy-Tuned Backstepping Control for Maximum Power Point Tracking of Photovoltaic Systems",
+      "link": "https://www.mdpi.com/1996-1073/20/1/143",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Photovoltaic (PV) systems are highly non-linear and time-varying energy conversion systems, and accordingly, the maximum power point tracking (MPPT) control is extremely challenging and crucial to ensure a fast and stabl…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 144: Modeling and Multi-Objective Optimization of the Productivity&ndash;Efficiency Trade-Off in an Anion Exchange Membrane Water Electrolyzer Cell",
+      "link": "https://www.mdpi.com/1996-1073/20/1/144",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "The anion exchange membrane water electrolyzer (AEMWE) is an emerging H2 production system, and the effects of operating conditions on its performance are still being consolidated. Physically based 0D models coupled with…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 142: Experimental Studies of an Integrated Water Scrubbing and Microalgae-Based CO2 Capture System for Biogas Purification",
+      "link": "https://www.mdpi.com/1996-1073/20/1/142",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "The integration of biogas upgrading and carbon dioxide (CO2) capture offers a promising approach to improving renewable energy utilization while reducing greenhouse gas emissions. This study experimentally investigates t…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 141: Renewable and Sustainable Energy in Light of Energy Transition Processes",
+      "link": "https://www.mdpi.com/1996-1073/20/1/141",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "The increasing global demand for energy, together with the progressive depletion of conventional fossil fuels such as coal, oil, and natural gas, has intensified the search for sustainable energy solutions [...]"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 139: Model-Based Partial Shading Detection and Severity Estimation in Photovoltaic Strings Using an Inverse Single-Diode Model",
+      "link": "https://www.mdpi.com/1996-1073/20/1/139",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Partial shading (PS) is a major source of mismatch losses in photovoltaic (PV) strings that lead to distortion of the current&amp;ndash;voltage characteristic and energy loss. This paper presents a model-based method for…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 140: Highly Efficient SRDAB Based on Series-Connected SiC MOSFETs for Interfacing BESS and MVDC Grid",
+      "link": "https://www.mdpi.com/1996-1073/20/1/140",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "The rapid adoption of electric vehicles (EVs) and the development of charging infrastructures require efficient and reliable interfaces between medium-voltage DC (MVDC) grids and battery energy storage systems (BESS). Su…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 137: Decision-Focused Generative Learning for Multistage Distributionally Robust Expansion of EV Charging and Renewable Generation",
+      "link": "https://www.mdpi.com/1996-1073/20/1/137",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Once a charging station is full, its admission count gives only a lower bound on demand. We have quantified how this censoring affects forecasts and investment in chargers, photovoltaic generation, storage and grid conne…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 138: Trends at the Intersection of Energy Communities and Energy Poverty, 2015&ndash;2026: An Exploratory Scoping Review of Governance, Ownership, Participation and Inclusion",
+      "link": "https://www.mdpi.com/1996-1073/20/1/138",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Energy communities are promoted as a way to tackle energy poverty, but whether they reach energy-poor households, and with what voice, is debated. This exploratory scoping review, following PRISMA-ScR, is a descriptive a…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 60: CFD-Based Design and Scale-Up of a Pumped-Storage Hydropower Diffuser: Reynolds-Number Effects on Flow Symmetry and Hydraulic Head Losses",
+      "link": "https://www.mdpi.com/2227-9717/15/1/60",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "This study investigates whether diffuser geometries identified as favorable under Froude-scaled model conditions retain their relative hydraulic performance at prototype scale. A CFD model employing the GEKO turbulence f…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 59: Effects of an Oblique Single-Blade Knife on Specific Energy Consumption During Beef Grinding and Sausage Texture",
+      "link": "https://www.mdpi.com/2227-9717/15/1/59",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-29T00:00:00.000Z",
+      "excerpt": "Knife design can affect grinder load, but lower motor power does not necessarily reduce energy demand per kilogram of collected mince or preserve product properties. This study compared an oblique single-blade knife with…"
+    },
+    {
       "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
       "link": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
       "source": "Phys.org — Earth",
@@ -138,94 +242,6 @@
       "category": "energy",
       "published": "2026-12-28T00:00:00.000Z",
       "excerpt": "This study quantifies the electrical flexibility of molten salt thermal energy storage when steam availability and heat transfer are both limited. We link a dynamic steam cycle model of a 300 MW class coal-fired unit to…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 135: Tracking Knowledge Evolution and Emerging Hotspots in Global Energy Poverty Research: A Bibliometric Analysis from 2016 to 2025",
-      "link": "https://www.mdpi.com/1996-1073/20/1/135",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "This study used CiteSpace 6.4.R2 as the analytical platform to conduct a scientometric analysis of 2575 English-language publications from 2016 to 2025 extracted from the Web of Science Core Collection. Through methods s…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 134: Influence of Driver Behavior on Energy Consumption and Emissions Across Multi-Powertrain Vehicles: Simulated Real-Route Conditions in Northern Spain",
-      "link": "https://www.mdpi.com/1996-1073/20/1/134",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "The main factors affecting road transport energy consumption and emissions are differences in driver profiles, vehicle powertrain technology, and route-specific operating conditions. This study uses a route-based simulat…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 132: Context- and Scale-Aware Model Selection for Multi-Building Energy Demand Forecasting: Evidence from Three Heterogeneous Datasets",
-      "link": "https://www.mdpi.com/1996-1073/20/1/132",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Positive Energy Districts (PEDs) are integrated energy systems in which energy-demand forecasting may support the coordinated management of buildings and infrastructure. In multi-building systems, forecasting model selec…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 133: Angle-Based Repetitive Compensation for Ultra-Local Model-Free Speed Control of Low-Speed PMSM Drives",
-      "link": "https://www.mdpi.com/1996-1073/20/1/133",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Permanent magnet synchronous motor (PMSM) drives are widely used in industrial automation, renewable energy conversion, and aerospace actuation. Position-synchronized periodic disturbances cause persistent speed ripple b…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 131: Seismic, Magnetotelluric and Gravity Perspective Analysis on Mesozoic Geothermal Aquifers Around the Szamotu&#322;y Salt Diapir: A Case Study from Obrzycko, Polish Lowlands",
-      "link": "https://www.mdpi.com/1996-1073/20/1/131",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Low-temperature geothermal reservoirs in the Mesozoic cover of the Polish Lowlands are usually assessed with sparse well data, although large volumes of geophysical data from hydrocarbon exploration exist. This study reu…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 130: Transformer-Based Photovoltaic Power Forecasting with Meteorological Feature Processing and Residual Prediction",
-      "link": "https://www.mdpi.com/1996-1073/20/1/130",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Accurate photovoltaic power forecasting is essential for power system scheduling and renewable energy integration. However, future power generation is strongly influenced by changing weather conditions, which cannot be f…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 129: Wireless Classification of Surface-Temperature Levels Using WiFi CSI and mmWave FMCW Radar: A Comparative Study of RF-Penetrable and Reflective Heated Targets",
-      "link": "https://www.mdpi.com/1996-1073/20/1/129",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "The growing deployment of lithium-ion batteries in energy storage, electric mobility, warehousing, and transportation has increased the need for scalable thermal-safety monitoring. Abnormal internal heat generation can m…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 128: Energy-Efficient Monetisation of Lean Associated Gas at the Oguta Flare Station, Nigeria: An Integrated Process Simulation, Techno-Economic, Greenhouse Gas and Multi-Criteria Assessment",
-      "link": "https://www.mdpi.com/1996-1073/20/1/128",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Routine flaring at the Oguta flare station (Niger Delta, Nigeria) destroys about 40 MW of fuel energy and emits about 76,400 t CO2e/yr. An Aspen HYSYS (Peng&amp;ndash;Robinson) model of the 3.0 MMscfd lean feed is linked…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 127: Comparing Solar Thermal Collectors Under Parameter and Operating-Condition Uncertainty: A Robust Decision Framework",
-      "link": "https://www.mdpi.com/1996-1073/20/1/127",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "The choice between flat-plate and evacuated-tube heat-pipe solar collectors depends on irradiance, operating temperature, and the uncertainty of their thermal characteristics. We derive an interval-based comparison of in…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 126: An Evolution-Optimized Hybrid Model for Dissolved Gas Prediction in Transformer Oil",
-      "link": "https://www.mdpi.com/1996-1073/20/1/126",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Accurate prediction of dissolved gas concentration in transformer oil supports early fault detection. The series exhibits slowly varying trends, short-term fluctuations, and multi-scale behavior, making prediction sensit…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 125: Mathematical Model of a Low-Pressure Arc Discharge Incorporating Geometric and Thermodynamic Parameters",
-      "link": "https://www.mdpi.com/1996-1073/20/1/125",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "This paper presents a method for modeling a low-pressure arc discharge in mercury vapor. The classical macroscopic Cassie and Mayr models, commonly used for switching arc analysis, are adapted to the specific environment…"
     },
     {
       "title": "Processes, Vol. 15, Pages 58: Scenario-Based Energy Assessment and Kinetic Modeling of Biogas from Anaerobic Mono-Digestion and Co-Digestion of Cow Dung and Meat Chicken Manure",
@@ -308,28 +324,12 @@
       "excerpt": "A one-dimensional two-layer transient model is used to calculate cuttings concentration and equivalent circulating density (ECD) during drilling in coal-rock slim-hole horizontal wells. The model accounts for the solid&a…"
     },
     {
-      "title": "Processes, Vol. 15, Pages 48: Evaluation of Bacterial Profiles Identified in Microbiological Environmental Monitoring in a Pharmaceutical Facility: Criteria for Classification and Management of Results",
-      "link": "https://www.mdpi.com/2227-9717/15/1/48",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Environmental monitoring (EM) is essential for controlling microbiological contamination in pharmaceutical manufacturing, but microbial identification results are not routinely translated into a standardized species-leve…"
-    },
-    {
       "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
       "link": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
       "source": "Phys.org — Earth",
       "category": "geoscience",
       "published": "2026-12-27T15:00:01.000Z",
       "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finni…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 47: Coordinated Operational Optimization of Renewable Energy Bases Using Hierarchical Multi-Storage Synergy",
-      "link": "https://www.mdpi.com/2227-9717/15/1/47",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-27T00:00:00.000Z",
-      "excerpt": "With the increasing penetration of wind and photovoltaic (PV) power, renewable energy bases face challenges associated with insufficient peak-shaving flexibility, renewable energy curtailment, and energy storage degradat…"
     },
     {
       "title": "Brazil swelters under intense Christmas Day heat wave",
