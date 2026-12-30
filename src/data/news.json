@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:25:26.545Z",
+  "generatedAt": "2026-12-30T07:11:47.094Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -75,6 +75,110 @@
     }
   ],
   "items": [
+    {
+      "title": "Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers",
+      "link": "https://arxiv.org/abs/2612.46149",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-30T05:00:00.000Z",
+      "excerpt": "arXiv:2612.46149v1 Announce Type: new Abstract: Acoustic impedance inversion is limited by band-limited reflections and nonuniqueness: reflection data cannot recover the low-frequency background, whereas seismic-to-imped…"
+    },
+    {
+      "title": "MadaAgent: Towards Agentic Workflows for Seismic Processing in Madagascar",
+      "link": "https://arxiv.org/abs/2612.46223",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-30T05:00:00.000Z",
+      "excerpt": "arXiv:2612.46223v1 Announce Type: new Abstract: Seismic data processing requires practitioners to coordinate heterogeneous operations, inspect intermediate products, and rerun dependent steps when parameters change. We p…"
+    },
+    {
+      "title": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
+      "link": "https://arxiv.org/abs/2612.46518",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-30T05:00:00.000Z",
+      "excerpt": "arXiv:2612.46518v1 Announce Type: new Abstract: Distributed acoustic sensing (DAS) enables dense, continuous observations across natural and engineered environments. A common approach treats DAS records as generic images…"
+    },
+    {
+      "title": "Three Ways to Afford 3D Implicit FWI: Source-Receiver Reciprocity, Frequency-Selection Encoding, and Domain Decomposition on a Field Ocean-Bottom-Node Dataset",
+      "link": "https://arxiv.org/abs/2612.46604",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-30T05:00:00.000Z",
+      "excerpt": "arXiv:2612.46604v1 Announce Type: new Abstract: The total cost of one iteration of full waveform inversion in three dimensions is controlled primarily by three quantities, the number of sources that must be simulated, th…"
+    },
+    {
+      "title": "Critical slip distance on rough faults",
+      "link": "https://arxiv.org/abs/2607.23736",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-30T05:00:00.000Z",
+      "excerpt": "arXiv:2607.23736v2 Announce Type: replace Abstract: The critical slip distance $D_c$ - the characteristic displacement over which a fault dynamically weakens from peak to residual strength - is a key parameter in earthqu…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 162: Low-Cost Edge-AI Multimodal Monitoring of Photovoltaic Modules Using Thermography and Electrical Trend Analysis",
+      "link": "https://www.mdpi.com/1996-1073/20/1/162",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-30T00:00:00.000Z",
+      "excerpt": "As the transition toward renewable energy accelerates, the reliability of photovoltaic (PV) systems has become increasingly critical. PV faults are commonly detected through periodic manual or drone-based inspections, wh…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 161: Physics-Informed Neural Networks for Online Lithium-Ion Battery State Prediction in Battery Management Systems: An Application-Organized Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/161",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-30T00:00:00.000Z",
+      "excerpt": "Lithium-ion battery management systems (BMS) must estimate state of charge (SOC), state of health (SOH), internal temperature, and fault indicators within fast control cycles, under two hard constraints: limited on-board…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 70: Gamma Irradiation of Persulfate-Containing Aqueous Solutions for the Degradation of Capecitabine",
+      "link": "https://www.mdpi.com/2227-9717/15/1/70",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-30T00:00:00.000Z",
+      "excerpt": "Conventional biological water treatment processes are generally ineffective for removing pharmaceutical residues, making complementary chemical treatments necessary. Ionizing radiation enables the in situ generation of r…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 69: Biotechnological Assessment of Cu2+-Tolerant Macromycetes for Copper Bioremediation and Their Potential for Metal Recovery",
+      "link": "https://www.mdpi.com/2227-9717/15/1/69",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-30T00:00:00.000Z",
+      "excerpt": "Heavy metal contamination poses significant risks to human health and ecosystems, while the increasing demand for critical raw materials has intensified interest in sustainable metal recovery technologies. Macromycetes r…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 68: Optimal Coordinated Planning of Shunt Capacitors and HVDC Links for Economic Operation Under Varying Load Conditions",
+      "link": "https://www.mdpi.com/2227-9717/15/1/68",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-30T00:00:00.000Z",
+      "excerpt": "This study tackles high power generation costs and emissions in power systems with Line Commutated Converter-based High Voltage Direct Current (LCC-HVDC) integration. Although LCC-HVDC reduces costs and emissions, it dem…"
+    },
+    {
+      "title": "New AI method turns rock scans into 3D models with less manual work",
+      "link": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-29T23:40:04.000Z",
+      "excerpt": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The te…"
+    },
+    {
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily — Energy Technology",
+      "category": "energy",
+      "published": "2026-12-29T23:07:29.000Z",
+      "excerpt": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new techn…"
+    },
+    {
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+      "link": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-29T21:40:01.000Z",
+      "excerpt": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published…"
+    },
     {
       "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
       "link": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
@@ -164,52 +268,12 @@
       "excerpt": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory a…"
     },
     {
-      "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
-      "link": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-29T10:00:01.000Z",
-      "excerpt": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a ne…"
-    },
-    {
-      "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
-      "link": "https://arxiv.org/abs/2612.45247",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-29T05:00:00.000Z",
-      "excerpt": "arXiv:2612.45247v1 Announce Type: new Abstract: We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in…"
-    },
-    {
-      "title": "RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation",
-      "link": "https://arxiv.org/abs/2612.45243",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-29T05:00:00.000Z",
-      "excerpt": "arXiv:2612.45243v1 Announce Type: cross Abstract: Achieving Norway's 20 Mt CO2/year offshore storage target by 2035 demands tools for navigating the high-dimensional, non-convex parameter spaces of saline aquifer storage…"
-    },
-    {
-      "title": "Geocenter Motion Estimated from GPS Array Observations Using Optimal Sequence Estimation",
-      "link": "https://arxiv.org/abs/2612.30396",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-29T05:00:00.000Z",
-      "excerpt": "arXiv:2612.30396v2 Announce Type: replace Abstract: Geocenter motion (GCM) describes the temporal variation of the Earth's center of mass relative to the origin of a terrestrial reference frame. GCM serves as an integrat…"
-    },
-    {
-      "title": "Propagation of Rayleigh and Love Waves on Curved Surfaces of Homogeneous and Layered Media",
-      "link": "https://arxiv.org/abs/2612.37837",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-29T05:00:00.000Z",
-      "excerpt": "arXiv:2612.37837v2 Announce Type: replace Abstract: Boundary curvature modifies the local phase velocity of elastic surface waves across ultrasonic nondestructive evaluation, curved surface-acoustic-wave waveguides, and…"
-    },
-    {
-      "title": "Do multi-model blends beat a large operational ensemble? A pre specified test of calibrated sub seasonal rainfall forecasts for Mexico",
-      "link": "https://arxiv.org/abs/2612.33614",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-29T05:00:00.000Z",
-      "excerpt": "arXiv:2612.33614v2 Announce Type: replace-cross Abstract: Sub-seasonal precipitation forecasts reach meteorological services from several global centres with different delays and ensemble sizes and no regional calibratio…"
+      "title": "Aker Solutions secures Åsgard B tie-back FEED contract",
+      "link": "https://www.offshore-technology.com/news/aker-solutions-asgard-b-tie-back-feed-contract/",
+      "source": "Offshore Technology",
+      "category": "industry",
+      "published": "2026-12-29T08:03:25.000Z",
+      "excerpt": "Aker Solutions has secured a front-end engineering and design (FEED) contract from Equinor to modify the Åsgard B platform for gas production from the Linnorm and Mistral Sør subsea tie-back development offshore Norway."
     },
     {
       "title": "Energies, Vol. 20, Pages 160: A Unified Electrochemical Model for PEM Electrolysis Stacks",
@@ -292,22 +356,6 @@
       "excerpt": "Reliable, location-specific estimates of photovoltaic (PV) electricity yield are needed to plan solar and green hydrogen projects in Oman, yet validated city-level normalized PV electricity yields (derived from, but dist…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 150: Progress in Model Construction, Network Optimization and Intelligent Prediction Technology of District Heating System: An Overview",
-      "link": "https://www.mdpi.com/1996-1073/20/1/150",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "District heating and cooling systems have evolved into the fifth generation (5G) to integrate electricity, heat and cold, and the coupling among these forms challenges the selection of appropriate modeling paradigms. Thi…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 149: Energy-Aware Selection of Inlet Air Conditions for Cold-Start Activation of Mushroom Compost",
-      "link": "https://www.mdpi.com/1996-1073/20/1/149",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "How much energy can be saved by changing inlet conditions when cold mushroom compost must warm within a fixed time? We used a one-dimensional model with separate gas and matrix temperatures, vapor&amp;ndash;liquid exchan…"
-    },
-    {
       "title": "Processes, Vol. 15, Pages 66: A Dual Attention Transformer for Soil Heavy Metals: Joint Multielement Prediction, Source Apportionment and Exceedance Probability Risk Assessment",
       "link": "https://www.mdpi.com/2227-9717/15/1/66",
       "source": "Processes (MDPI)",
@@ -380,44 +428,12 @@
       "excerpt": "Knife design can affect grinder load, but lower motor power does not necessarily reduce energy demand per kilogram of collected mince or preserve product properties. This study compared an oblique single-blade knife with…"
     },
     {
-      "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
-      "link": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-28T21:20:01.000Z",
-      "excerpt": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The…"
-    },
-    {
       "title": "Woodside to sell 10.67% Browse stake to XRG for up to $400m",
       "link": "https://www.offshore-technology.com/news/woodside-to-sell-browse-stake-xrg-400m/",
       "source": "Offshore Technology",
       "category": "industry",
       "published": "2026-12-28T07:44:51.000Z",
       "excerpt": "Australian energy company Woodside Energy has agreed to divest a 10.67% participating interest in the Browse Joint Venture (BJV) to an affiliate of Abu Dhabi-based XRG for consideration of up to $400m."
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 58: Scenario-Based Energy Assessment and Kinetic Modeling of Biogas from Anaerobic Mono-Digestion and Co-Digestion of Cow Dung and Meat Chicken Manure",
-      "link": "https://www.mdpi.com/2227-9717/15/1/58",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "This study compared wet biogas production from cow dung (CD), meat chicken manure (MC), and a 1:1 wet mass mixture in three batch trials per treatment at a 35 &amp;deg;C setpoint. Each trial contained 60 g of feed and 35…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 57: Crosslinking Behavior and Optical Characteristics of EVA Encapsulant Sheets Under Different Lamination Conditions",
-      "link": "https://www.mdpi.com/2227-9717/15/1/57",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "Controlling peroxide-induced crosslinking during lamination is important for manufacturing ethylene&amp;ndash;vinyl acetate (EVA) encapsulants for photovoltaic modules. This study examined apparent gel-content developmen…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 56: Photocatalytic Degradation of a Five-Component Haloacetic Acid Mixture Using Microwave-Synthesized TiO2-Based Photocatalysts",
-      "link": "https://www.mdpi.com/2227-9717/15/1/56",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-28T00:00:00.000Z",
-      "excerpt": "This study investigates the synthesis, characterization, and photocatalytic performance of three photocatalysts: (i) TiO2 nanoparticles synthesized by a microwave-assisted method (TiO2 MW), (ii) a nitrogen-doped titanium…"
     },
     {
       "title": "Arctic sea ice is hiding far more life than scientists expected",
@@ -506,14 +522,6 @@
       "category": "industry",
       "published": "2026-12-22T11:34:38.000Z",
       "excerpt": "QatarEnergy Trading has agreed to supply KOGAS with up to two million tonnes per annum (mtpa) of LNG for three years from 2028."
-    },
-    {
-      "title": "EPH to acquire German oil and gas producer Neptune Energy",
-      "link": "https://www.offshore-technology.com/news/eph-acquire-german-neptune-energy/",
-      "source": "Offshore Technology",
-      "category": "industry",
-      "published": "2026-12-22T09:40:58.000Z",
-      "excerpt": "Energetický a průmyslový holding (EPH), through its subsidiary EP Terravis, has reached a sale and purchase agreement (SPA) to acquire the entire issued share capital of Neptune Energy."
     },
     {
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -666,14 +674,6 @@
       "category": "energy",
       "published": "2026-11-18T12:16:46.000Z",
       "excerpt": "A major breakthrough in superconductivity research has revealed that one of the essential ingredients for electricity to flow without resistance can exist at room temperature. Scientists discovered that electrons can for…"
-    },
-    {
-      "title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
-      "source": "ScienceDaily — Energy Technology",
-      "category": "energy",
-      "published": "2026-11-13T01:40:17.000Z",
-      "excerpt": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem…"
     },
     {
       "title": "Reservoir conditioning during CO 2 -enhanced oil recovery in depleted sandstone reservoirs: Implications for long-term carbon storage and reservoir reuse",
