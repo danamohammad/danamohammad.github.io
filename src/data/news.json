@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:15:23.491Z",
+  "generatedAt": "2026-12-31T20:10:11.887Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -22,7 +22,7 @@
     {
       "name": "International Journal of Greenhouse Gas Control",
       "ok": true,
-      "count": 29,
+      "count": 31,
       "error": null
     },
     {
@@ -76,6 +76,22 @@
   ],
   "items": [
     {
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-31T17:40:01.000Z",
+      "excerpt": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade."
+    },
+    {
+      "title": "Saipem secures $3bn offshore EPCI contract in Sub-Saharan Africa",
+      "link": "https://www.offshore-technology.com/news/saipem-3bn-offshore-epci-contract/",
+      "source": "Offshore Technology",
+      "category": "industry",
+      "published": "2026-12-31T08:35:44.000Z",
+      "excerpt": "Saipem has been awarded an Engineering, Procurement, Construction and Installation contract in Sub-Saharan Africa valued at around $3bn."
+    },
+    {
       "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
       "link": "https://arxiv.org/abs/2612.47573",
       "source": "arXiv — Geophysics",
@@ -124,6 +140,70 @@
       "excerpt": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, i…"
     },
     {
+      "title": "Energies, Vol. 20, Pages 185: Model-Order-Aware Critical Clearing Time Assessment for Distributed Generation Planning",
+      "link": "https://www.mdpi.com/1996-1073/20/1/185",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Critical clearing time (CCT) assessment by time-domain simulation (TDS) requires repeated simulations across contingencies. This study examines whether energy-informed trajectory markers, including potential energy bound…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 184: Distributed Coordinated Control of Multiple Wind Farms for Transient Stability Enhancement",
+      "link": "https://www.mdpi.com/1996-1073/20/1/184",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The large-scale integration of wind power challenges the transient stability of power systems. This paper proposes a distributed coordinated control (DCC) framework for multiple variable-speed wind turbine (VSWT)-based w…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 183: Technological and Operational Aspects of Solar Sewage Sludge Drying: A Comprehensive Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/183",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The wastewater treatment process is accompanied by the generation of sewage sludge. Sewage sludge is defined as an organic&amp;ndash;mineral solid phase separated from wastewater, accounting for approximately 1&amp;ndash…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 182: Drift-Aware Fuzzy-Constrained Reinforcement Learning for SLA- and Energy-Aware Virtual Machine Consolidation in Cloud Data Centers",
+      "link": "https://www.mdpi.com/1996-1073/20/1/182",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Dynamic virtual machine (VM) consolidation saves electricity in cloud data centers, but aggressive consolidation under non-stationary workloads causes host overloads, service-level agreement (SLA) violations and costly l…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 181: The Influence of Winding Pitch on the Characteristics of a Multi-Channel Permanent Magnet Synchronous Generator Under Critical Operating Conditions",
+      "link": "https://www.mdpi.com/1996-1073/20/1/181",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "This paper investigates the influence of winding pitch on the performance of a four-channel permanent magnet synchronous generator (PMSG). The analysis is limited to the critical operating condition in which only one gen…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 180: Impacts of Global Crude Oil Price Increases on China&rsquo;s and the U.S. Macroeconomy and Manufacturing",
+      "link": "https://www.mdpi.com/1996-1073/20/1/180",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Crude oil price increase is a significant source of uncertainty for the global economy and for manufacturing cost structures, driven by geopolitical events. This paper builds an MRIO-based partial-equilibrium price model…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 179: Competence-Based Energy Transition Readiness of SMEs in a Coal-Dependent Just Transition Region: An Exploratory Seven-Dimensional Assessment",
+      "link": "https://www.mdpi.com/1996-1073/20/1/179",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The energy transition in coal-dependent regions creates adaptation challenges for small and medium-sized enterprises (SMEs). This exploratory study proposes a seven-dimensional, theoretically informed Competence-Based En…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 177: Large-Scale Bus Fleet Electrification: Integrated Energy Modeling and Charging Infrastructure Optimization for Istanbul",
+      "link": "https://www.mdpi.com/1996-1073/20/1/177",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The electrification of metropolitan bus fleets requires coordinated assessment of vehicle energy demand, charging infrastructure and computational tractability. This study integrates simplified physics-informed energy de…"
+    },
+    {
       "title": "Energies, Vol. 20, Pages 178: Glass-Box Screening of Li-Ion Cells for Second-Life Reuse from Impedance Spectra",
       "link": "https://www.mdpi.com/1996-1073/20/1/178",
       "source": "Energies (MDPI)",
@@ -154,6 +234,54 @@
       "category": "energy",
       "published": "2026-12-31T00:00:00.000Z",
       "excerpt": "With the increasing share of renewable energy, unit commitment (UC) must be solved more frequently, often within a few seconds, which challenges mixed-integer linear programming (MILP) solvers. This paper proposes a fast…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 83: Continuous-Flow Microwave-Assisted Conversion of Cannabinoids in Hemp Extracts to Cannabinol and Evaluation of Its Anti-Inflammatory Activity in IL-17A-Stimulated Keratinocytes",
+      "link": "https://www.mdpi.com/2227-9717/15/1/83",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Cannabis sativa L. contains various cannabinoids, including cannabinol (CBN), which has attracted attention for its pharmacological potential, particularly its ability to modulate immune responses and inflammatory pathwa…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 82: Sintering Swelling and Pressure-Dependent Wear of a Cu&ndash;Sn&ndash;Graphite&ndash;SiC Friction Composite Containing Chopped Carbon Fibres: A Quantitative Re-Analysis of Archival Data",
+      "link": "https://www.mdpi.com/2227-9717/15/1/82",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Archival measurements on a pressed-and-sintered, Fe-free friction composite (CuFC; Cu 88.5&amp;ndash;Sn 8.4&amp;ndash;graphite 2.0&amp;ndash;SiC 0.5&amp;ndash;uncoated chopped PAN carbon fibre 0.6, wt.%), compacted at 40…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 81: Adaptive Modal Control of a Four-Bed Ammonia Synthesis Converter with Flow-Scheduled Finite Spectrum Assignment and Regularised Synthesis",
+      "link": "https://www.mdpi.com/2227-9717/15/1/81",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Bed temperatures in multi-bed ammonia converters are hard to control: the beds are coupled, delays are long and dynamics drift. An adaptive modal control algorithm is developed for a four-bed quench converter using indus…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 80: Germination Time, Inclusion Level, and Gluten Strength Determine Flour Functionality and Bread Quality of Germinated Soft Wheat (Triticum aestivum L.): A Two-Stage Response-Surface Analysis",
+      "link": "https://www.mdpi.com/2227-9717/15/1/80",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Pre-harvest sprouting can sharply reduce wheat technological quality, yet the controlled use of germinated grain may provide a route for valorizing weather-affected wheat. This study integrated grain, flour, dough, and b…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 79: Thermal Processing and Phase Evolution of Ferrochrome Slag&ndash;Clay Ceramics: Effects of Composition, Compaction Pressure, and Firing Temperature",
+      "link": "https://www.mdpi.com/2227-9717/15/1/79",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The utilization of ferrochrome slag (FCS) in ceramic production offers a potential approach to metallurgical waste valorization and the reduction of natural raw material consumption. This study investigated the combined…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 78: Life Cycle Assessment of Industrial Black Mass Production from End-of-Life Lithium-Ion Batteries: Environmental Hotspots, Electrolyte Management and Renewable Electricity Scenarios",
+      "link": "https://www.mdpi.com/2227-9717/15/1/78",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The rapid expansion of lithium-ion battery (LIB) applications has intensified the demand for efficient recycling technologies capable of recovering critical raw materials and supporting circular economy objectives. Black…"
     },
     {
       "title": "Processes, Vol. 15, Pages 77: An Efficient Alkaline Hot Water Treatment for the Release of Wheat Straw-Bound Polyphenols",
@@ -220,70 +348,6 @@
       "excerpt": "Seatrium has secured an engineering, procurement, construction, installation and commissioning (EPCIC) contract valued at more than S$3bn ($2.3bn) for the Amigo LNG project located in Guaymas, Mexico."
     },
     {
-      "title": "Energies, Vol. 20, Pages 173: Energy and Exergy Analysis of Evacuated Tube Solar Collectors: Experimental Investigation and Dynamic Modelling in MATLAB/Simulink Under Bengaluru Tropical Climate",
-      "link": "https://www.mdpi.com/1996-1073/20/1/173",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "The present study is an energy and exergy analysis of three configurations of an evacuated tube collector (ETC) in the tropical climate of Bengaluru, India, tested side by side, with a common inlet and storage tank, unde…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 172: AI-Based Fault Detection Techniques for Predictive Maintenance of Electrical Machines in Smart Grids and Renewable Energy Systems: A Comprehensive Review",
-      "link": "https://www.mdpi.com/1996-1073/20/1/172",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Electrical machines are key assets in smart grids and renewable energy systems. They drive industrial processes and convert energy in wind turbines and electric vehicles, so an unexpected failure causes costly downtime,…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 171: Exploiting Wake Synergy for Enhanced Aerodynamic Performance of Co-Rotating Vertical-Axis Wind Turbine Pairs: A 3D URANS CFD Study",
-      "link": "https://www.mdpi.com/1996-1073/20/1/171",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Vertical-axis wind turbines (VAWTs) produce localised flow acceleration regions in the surrounding flow due to their cross-flow aerodynamics, offering opportunities to enhance paired-rotor performance and power density t…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 170: Energy Management of Plug-In Hybrid Electric Vehicles via Discrete Reinforcement Learning with Adaptive Expert Guidance",
-      "link": "https://www.mdpi.com/1996-1073/20/1/170",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Advanced energy management is crucial for plug-in hybrid electric vehicles to achieve low energy consumption under different driving conditions. And deep reinforcement learning (DRL) shows great potential. However, exist…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 169: FAREB: Fairness-Aware Renewable Energy Budgeting for Sustainable Multihop IoT Networks",
-      "link": "https://www.mdpi.com/1996-1073/20/1/169",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Renewable energy harvesting can extend the availability of wireless sensing devices, but unequal replenishment and cooperative forwarding can exhaust individual batteries. Fairness-Aware Renewable Energy Budgeting (FAREB…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 168: Gas Exchange and Combustion in Three Exhaust Gas Recirculation Operating Modes of a Low-Speed Two-Stroke Diesel Engine: Shop Test Analysis and Gas Exchange Simulation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/168",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Low-speed two-stroke engines can meet the IMO Tier III NOx limit with exhaust gas recirculation (EGR), but in-cylinder data from production engines with EGR are scarce. Sixteen cylinder pressure records from the shop tes…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 167: Integrated GIS&ndash;Energy Screening and Structural Assessment of Rooftop Photovoltaic Potential Under Wind and Snow Scenarios",
-      "link": "https://www.mdpi.com/1996-1073/20/1/167",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Rooftop photovoltaic (PV) potential studies rarely check whether roofs and support frames can carry the proposed arrays. This case study for Fergana, Uzbekistan, combines GIS screening, PVGIS yield scenarios, row-layout…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 165: Active Disturbance Rejection Control for Robust Collective Pitch Regulation of Variable-Speed Wind Turbines Under Wind and Model Uncertainties",
-      "link": "https://www.mdpi.com/1996-1073/20/1/165",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "The key control mechanism behind variable-speed operation of a wind turbine is the pitch control, which is responsible for maintaining rated speed and power above rated wind speed; however, the controlled system itself i…"
-    },
-    {
       "title": "Processes, Vol. 15, Pages 75: Matched-Robustness PID Tuning for Delayed Chemical Processes: Multi-Operating-Point CSTR and Heated-Tank Benchmarks",
       "link": "https://www.mdpi.com/2227-9717/15/1/75",
       "source": "Processes (MDPI)",
@@ -314,38 +378,6 @@
       "category": "processing",
       "published": "2026-12-30T00:00:00.000Z",
       "excerpt": "Roof bending in backfill mining depends on support continuity and stiffness. A segmented Euler&amp;ndash;Bernoulli beam and simulations using Fast Lagrangian Analysis of Continua in Three Dimensions (FLAC3D) were used to…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 71: Microwave-Assisted Curing of Alkali-Activated and Geopolymer Materials: Mechanisms, Performance, and Challenges",
-      "link": "https://www.mdpi.com/2227-9717/15/1/71",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Curing conditions strongly influence reaction and strength development in alkali-activated materials and geopolymers. Unlike conventional thermal curing, which relies on external heat transfer, microwave curing can provi…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 70: Gamma Irradiation of Persulfate-Containing Aqueous Solutions for the Degradation of Capecitabine",
-      "link": "https://www.mdpi.com/2227-9717/15/1/70",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Conventional biological water treatment processes are generally ineffective for removing pharmaceutical residues, making complementary chemical treatments necessary. Ionizing radiation enables the in situ generation of r…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 69: Biotechnological Assessment of Cu2+-Tolerant Macromycetes for Copper Bioremediation and Their Potential for Metal Recovery",
-      "link": "https://www.mdpi.com/2227-9717/15/1/69",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Heavy metal contamination poses significant risks to human health and ecosystems, while the increasing demand for critical raw materials has intensified interest in sustainable metal recovery technologies. Macromycetes r…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 68: Optimal Coordinated Planning of Shunt Capacitors and HVDC Links for Economic Operation Under Varying Load Conditions",
-      "link": "https://www.mdpi.com/2227-9717/15/1/68",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "This study tackles high power generation costs and emissions in power systems with Line Commutated Converter-based High Voltage Direct Current (LCC-HVDC) integration. Although LCC-HVDC reduces costs and emissions, it dem…"
     },
     {
       "title": "New AI method turns rock scans into 3D models with less manual work",
@@ -396,14 +428,6 @@
       "excerpt": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur…"
     },
     {
-      "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
-      "link": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-29T15:00:06.000Z",
-      "excerpt": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNS…"
-    },
-    {
       "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
       "source": "ScienceDaily — Geology",
@@ -418,22 +442,6 @@
       "category": "industry",
       "published": "2026-12-29T08:03:25.000Z",
       "excerpt": "Aker Solutions has secured a front-end engineering and design (FEED) contract from Equinor to modify the Åsgard B platform for gas production from the Linnorm and Mistral Sør subsea tie-back development offshore Norway."
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 66: A Dual Attention Transformer for Soil Heavy Metals: Joint Multielement Prediction, Source Apportionment and Exceedance Probability Risk Assessment",
-      "link": "https://www.mdpi.com/2227-9717/15/1/66",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "Regional assessment of soil heavy metals is usually split into three separate steps: spatial prediction of each element, source apportionment with a receptor model, and risk grading by thresholding a deterministic map. T…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 67: Digital Matchmaking of Lignocellulosic Agro-Industrial Residues with High-Value Construction Applications: Feedstock Properties, Conversion Routes and Material Performance",
-      "link": "https://www.mdpi.com/2227-9717/15/1/67",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "Lignocellulosic agro-industrial residues are abundant but heterogeneous, and their use in construction is still organised around individual residue&amp;ndash;product pairs. This work characterises the evidence database o…"
     },
     {
       "title": "Woodside to sell 10.67% Browse stake to XRG for up to $400m",
@@ -506,14 +514,6 @@
       "category": "industry",
       "published": "2026-12-23T06:27:53.000Z",
       "excerpt": "US-based McDermott has completed a multi-scope subsea transportation and installation campaign for a Brazilian independent operator across fields in the Campos basin."
-    },
-    {
-      "title": "SLB to provide three-year production support for Shell in Venezuela",
-      "link": "https://www.offshore-technology.com/news/slb-three-year-production-support-shell-venezuela/",
-      "source": "Offshore Technology",
-      "category": "industry",
-      "published": "2026-12-23T05:26:52.000Z",
-      "excerpt": "SLB has commenced a three-year agreement to deliver well intervention and production support services for Shell at the Carito and Pirital fields in the North Monagas region of Venezuela."
     },
     {
       "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
