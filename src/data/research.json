@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:27:44.564Z",
+  "generatedAt": "2026-12-31T11:12:58.663Z",
   "sources": {
     "manual": {
       "ok": true,
@@ -9,19 +9,19 @@
     "orcid": {
       "ok": true,
       "count": 40,
-      "lastSuccess": "2026-12-30T21:27:34.040Z",
+      "lastSuccess": "2026-12-31T11:12:45.140Z",
       "error": null
     },
     "crossref": {
-      "ok": false,
+      "ok": true,
       "count": 4,
-      "lastSuccess": "2026-12-29T11:15:35.064Z",
-      "error": "HTTP 429"
+      "lastSuccess": "2026-12-31T11:12:56.098Z",
+      "error": null
     },
     "zenodo": {
       "ok": true,
       "count": 0,
-      "lastSuccess": "2026-12-30T21:27:44.552Z",
+      "lastSuccess": "2026-12-31T11:12:58.578Z",
       "error": null,
       "note": "no records deposited under this ORCID yet"
     },
@@ -82,7 +82,7 @@
       "pdf": null,
       "type": "article",
       "abstract": null,
-      "citations": null,
+      "citations": 11,
       "source": "orcid"
     },
     {
@@ -246,7 +246,7 @@
       "pdf": null,
       "type": "article",
       "abstract": "Abstract This evaluation inspects an analytical computation of magneto carboxymethylcellulose (CMC)–water-based hybrid nanofluid containing molybdenum disulfide (MoS 2 ) and zinc oxide (ZnO) nanoparticles through an immersed porous surface. The flow is considered an exponential surface along a hybrid nanofluid. The energy and mass expression has been computed through thermal radiation, heat genera",
-      "citations": 2,
+      "citations": 1,
       "source": "orcid"
     },
     {
@@ -894,7 +894,7 @@
       "url": "https://doi.org/10.3390/en15186833",
       "pdf": null,
       "type": "article",
-      "abstract": null,
+      "abstract": "Asphaltene are large molecular crude constituents and their existence is related to numerous problems. However, nanofluids have proven to be a very stable and effective way of dealing with asphaltene agglomerations. This research addresses the effectiveness of nanofluids as compared to traditional and available (FLOW-X) commercial inhibitors. The synthesis and characterization of two green NPs and",
       "citations": 16,
       "source": "scholar"
     },
