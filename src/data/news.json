@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:52:18.393Z",
+  "generatedAt": "2026-12-31T07:15:23.491Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -76,6 +76,102 @@
   ],
   "items": [
     {
+      "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
+      "link": "https://arxiv.org/abs/2612.47573",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-31T05:00:00.000Z",
+      "excerpt": "arXiv:2612.47573v1 Announce Type: new Abstract: Interferometric synthetic aperture radar (InSAR) measures ground deformation with millimeter precision, but turning image archives into deformation time series is limited m…"
+    },
+    {
+      "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
+      "link": "https://arxiv.org/abs/2612.47679",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-31T05:00:00.000Z",
+      "excerpt": "arXiv:2612.47679v1 Announce Type: new Abstract: Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using…"
+    },
+    {
+      "title": "Warning timing and route access limit evacuation in Himalayan hazard cascades",
+      "link": "https://arxiv.org/abs/2612.48382",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-31T05:00:00.000Z",
+      "excerpt": "arXiv:2612.48382v1 Announce Type: new Abstract: On 26 August 2026 a rock-ice avalanche crossed the China-Nepal border and reached valley settlements within minutes, killing nearly 1,500 people and leaving more than 5,000…"
+    },
+    {
+      "title": "Swift Tsunami Arrival Time Estimation (STATE)",
+      "link": "https://arxiv.org/abs/2612.48897",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-31T05:00:00.000Z",
+      "excerpt": "arXiv:2612.48897v1 Announce Type: new Abstract: We propose an algorithm that calculates the arrival time of a tsunami wave given minimal information about the source of that tsunami, i.e. only the longitude-latitude and…"
+    },
+    {
+      "title": "Designing and continuously developing a postgraduate module in mathematical and computational modelling: student-centred practice through the Covid-19 pandemic",
+      "link": "https://arxiv.org/abs/2612.47455",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2026-12-31T05:00:00.000Z",
+      "excerpt": "arXiv:2612.47455v1 Announce Type: cross Abstract: We reflect on the design and continuous development of a cross-disciplinary postgraduate module in mathematical and computational modelling over its first three editions…"
+    },
+    {
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "source": "Phys.org — Earth",
+      "category": "geoscience",
+      "published": "2026-12-31T01:20:01.000Z",
+      "excerpt": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, i…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 178: Glass-Box Screening of Li-Ion Cells for Second-Life Reuse from Impedance Spectra",
+      "link": "https://www.mdpi.com/1996-1073/20/1/178",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Second-life use of retired lithium-ion cells requires a fast estimate of state of health (SOH) and an explicit rule for cases in which the measurement cannot decide. We examine a glass-box screening procedure for impedan…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 176: Applied Optical Techniques and Data Analysis for Investigating Hydrogen and Methane Combustion in Spark-Ignition Engines",
+      "link": "https://www.mdpi.com/1996-1073/20/1/176",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "The use of alternative fuels, pure as well as blended, represents a potential intermediate step toward improving the sustainability of most ground propulsion systems currently in use. In this work, applied optical techni…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 175: Advances in Coordinated Optimization and Control of Coal-Fired Boiler Combustion and SCR for Ammonia Slip Suppression",
+      "link": "https://www.mdpi.com/1996-1073/20/1/175",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Flexible operation of coal-fired units couples furnace NOx formation, flue-gas flow and temperature, heterogeneous SCR-inlet fields, catalyst ammonia storage, and delayed emissions measurements. The central question is n…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 174: A Fast Feasible Solution Method for Unit Commitment Under Tight Time Limits Based on Symmetry-Aware Graph Learning and Risk Calibration",
+      "link": "https://www.mdpi.com/1996-1073/20/1/174",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "With the increasing share of renewable energy, unit commitment (UC) must be solved more frequently, often within a few seconds, which challenges mixed-integer linear programming (MILP) solvers. This paper proposes a fast…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 77: An Efficient Alkaline Hot Water Treatment for the Release of Wheat Straw-Bound Polyphenols",
+      "link": "https://www.mdpi.com/2227-9717/15/1/77",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Wheat straw (WS) is an abundant lignocellulosic agricultural residue that represents an unexploited source of hydroxycinnamic acids with significant antioxidant potential. In this study, an alkali-catalyzed hot water tre…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 76: Surrogate-Assisted Search for RDX/TNT/HTPB Formulations Using Thermochemical Simulations: A Grid-Referenced Benchmark of Surrogate Topology, Thermochemical-Call Efficiency and Explanation Fidelity",
+      "link": "https://www.mdpi.com/2227-9717/15/1/76",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2026-12-31T00:00:00.000Z",
+      "excerpt": "Surrogate models are widely used to search constrained formulation spaces, but their benefit is rarely checked against the model that generated their training data. This study uses synthetic Kamlet&amp;ndash;Jacobs (K&am…"
+    },
+    {
       "title": "How climate change is complicating lending to some of the world's poorest",
       "link": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
       "source": "Phys.org — Earth",
@@ -122,46 +218,6 @@
       "category": "industry",
       "published": "2026-12-30T10:07:00.000Z",
       "excerpt": "Seatrium has secured an engineering, procurement, construction, installation and commissioning (EPCIC) contract valued at more than S$3bn ($2.3bn) for the Amigo LNG project located in Guaymas, Mexico."
-    },
-    {
-      "title": "Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers",
-      "link": "https://arxiv.org/abs/2612.46149",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-30T05:00:00.000Z",
-      "excerpt": "arXiv:2612.46149v1 Announce Type: new Abstract: Acoustic impedance inversion is limited by band-limited reflections and nonuniqueness: reflection data cannot recover the low-frequency background, whereas seismic-to-imped…"
-    },
-    {
-      "title": "MadaAgent: Towards Agentic Workflows for Seismic Processing in Madagascar",
-      "link": "https://arxiv.org/abs/2612.46223",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-30T05:00:00.000Z",
-      "excerpt": "arXiv:2612.46223v1 Announce Type: new Abstract: Seismic data processing requires practitioners to coordinate heterogeneous operations, inspect intermediate products, and rerun dependent steps when parameters change. We p…"
-    },
-    {
-      "title": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
-      "link": "https://arxiv.org/abs/2612.46518",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-30T05:00:00.000Z",
-      "excerpt": "arXiv:2612.46518v1 Announce Type: new Abstract: Distributed acoustic sensing (DAS) enables dense, continuous observations across natural and engineered environments. A common approach treats DAS records as generic images…"
-    },
-    {
-      "title": "Three Ways to Afford 3D Implicit FWI: Source-Receiver Reciprocity, Frequency-Selection Encoding, and Domain Decomposition on a Field Ocean-Bottom-Node Dataset",
-      "link": "https://arxiv.org/abs/2612.46604",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-30T05:00:00.000Z",
-      "excerpt": "arXiv:2612.46604v1 Announce Type: new Abstract: The total cost of one iteration of full waveform inversion in three dimensions is controlled primarily by three quantities, the number of sources that must be simulated, th…"
-    },
-    {
-      "title": "Critical slip distance on rough faults",
-      "link": "https://arxiv.org/abs/2607.23736",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-30T05:00:00.000Z",
-      "excerpt": "arXiv:2607.23736v2 Announce Type: replace Abstract: The critical slip distance $D_c$ - the characteristic displacement over which a fault dynamically weakens from peak to residual strength - is a key parameter in earthqu…"
     },
     {
       "title": "Energies, Vol. 20, Pages 173: Energy and Exergy Analysis of Evacuated Tube Solar Collectors: Experimental Investigation and Dynamic Modelling in MATLAB/Simulink Under Bengaluru Tropical Climate",
@@ -226,38 +282,6 @@
       "category": "energy",
       "published": "2026-12-30T00:00:00.000Z",
       "excerpt": "The key control mechanism behind variable-speed operation of a wind turbine is the pitch control, which is responsible for maintaining rated speed and power above rated wind speed; however, the controlled system itself i…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 166: Transparent Conducting Oxides and Oxide Semiconductors at Electrochemical Interfaces: Stability, Degradation, and Machine Learning Outlook for Energy Storage",
-      "link": "https://www.mdpi.com/1996-1073/20/1/166",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Transparent conducting oxides (TCOs) such as indium tin oxide (ITO), fluorine-doped tin oxide (FTO) and Al-doped ZnO (AZO) serve as current collectors, substrates, diffusion barriers and thin-film electrodes in electroch…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 163: Possibilities for Achieving Climate Neutrality in Times of Uncertainty&mdash;The Role of Renewable Energy Sources in the EU",
-      "link": "https://www.mdpi.com/1996-1073/20/1/163",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "For decades, the European Union has taken a range of measures to improve the state of the environment, setting specific targets for climate neutrality. The primary objective of this study is to assess the feasibility of…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 164: Service Restoration and Network Reconfiguration in Weak Grids with Intelligent Three-Position Transfer Circuit Breakers",
-      "link": "https://www.mdpi.com/1996-1073/20/1/164",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Mountainous weak grids are subject to geographical constraints, weak network structures, and frequent natural hazards, resulting in limited backup supply paths, frequent network reconfiguration, and stringent restoration…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 162: Low-Cost Edge-AI Multimodal Monitoring of Photovoltaic Modules Using Thermography and Electrical Trend Analysis",
-      "link": "https://www.mdpi.com/1996-1073/20/1/162",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "As the transition toward renewable energy accelerates, the reliability of photovoltaic (PV) systems has become increasingly critical. PV faults are commonly detected through periodic manual or drone-based inspections, wh…"
     },
     {
       "title": "Processes, Vol. 15, Pages 75: Matched-Robustness PID Tuning for Delayed Chemical Processes: Multi-Operating-Point CSTR and Heated-Tank Benchmarks",
@@ -380,14 +404,6 @@
       "excerpt": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNS…"
     },
     {
-      "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
-      "link": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
-      "source": "Phys.org — Earth",
-      "category": "geoscience",
-      "published": "2026-12-29T14:40:05.000Z",
-      "excerpt": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure…"
-    },
-    {
       "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
       "source": "ScienceDaily — Geology",
@@ -418,22 +434,6 @@
       "category": "processing",
       "published": "2026-12-29T00:00:00.000Z",
       "excerpt": "Lignocellulosic agro-industrial residues are abundant but heterogeneous, and their use in construction is still organised around individual residue&amp;ndash;product pairs. This work characterises the evidence database o…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 65: Effect of Direct Incorporation of Chopped Basalt Fibres on the Mechanical and Thermomechanical Properties of Impact-Modified PVC: A Preliminary Process-Feasibility Study",
-      "link": "https://www.mdpi.com/2227-9717/15/1/65",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "Chopped basalt fibre is a mineral alternative to E-glass, but its behaviour in poly(vinyl chloride) (PVC) is scarcely documented. This preliminary process-feasibility study examines whether 1 and 3 wt% of chopped basalt…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 64: Hepatic and Neurological Antioxidant Effects of Chlorich&reg;AgeDefy in Aged SAMP8 Mouse Model",
-      "link": "https://www.mdpi.com/2227-9717/15/1/64",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-29T00:00:00.000Z",
-      "excerpt": "Driven by multiple biological factors, aging leads to progressive physiological deterioration and heightened oxidative stress, contributing to the onset of age-related disorders, such as neurodegeneration, cardiovascular…"
     },
     {
       "title": "Woodside to sell 10.67% Browse stake to XRG for up to $400m",
