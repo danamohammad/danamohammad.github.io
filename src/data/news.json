@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:10:11.887Z",
+  "generatedAt": "2027-01-01T07:35:20.138Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -58,7 +58,7 @@
     {
       "name": "arXiv — Geophysics",
       "ok": true,
-      "count": 5,
+      "count": 8,
       "error": null
     },
     {
@@ -76,6 +76,182 @@
   ],
   "items": [
     {
+      "title": "On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion",
+      "link": "https://arxiv.org/abs/2612.49659",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.49659v1 Announce Type: new Abstract: Uncertainty in full-waveform inversion (FWI) arises from multiple sources and affects decisions in subsurface energy and environmental applications. Advances in machine lea…"
+    },
+    {
+      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+      "link": "https://arxiv.org/abs/2612.50713",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.50713v1 Announce Type: new Abstract: Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpos…"
+    },
+    {
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "link": "https://arxiv.org/abs/2612.49162",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.49162v1 Announce Type: cross Abstract: PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptune…"
+    },
+    {
+      "title": "OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain",
+      "link": "https://arxiv.org/abs/2612.50326",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.50326v1 Announce Type: cross Abstract: Laser scans from aircraft can show the ground beneath a forest, but only if the points that hit the ground are separated from those that hit the vegetation. This is harde…"
+    },
+    {
+      "title": "Rethinking the value of noise on seismic denoising via diffusion models",
+      "link": "https://arxiv.org/abs/2509.03629",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2509.03629v4 Announce Type: replace Abstract: For most seismic measurements, noise occupies the majority of the recorded data and is routinely discarded as unwanted signals. Learning-based denoisers follow the same…"
+    },
+    {
+      "title": "Warning timing and route access limit evacuation in Himalayan hazard cascades",
+      "link": "https://arxiv.org/abs/2612.48382",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.48382v2 Announce Type: replace Abstract: On 26 August 2026 a rock-ice avalanche crossed the China-Nepal border and reached valley settlements within minutes, killing nearly 1,500 people and leaving more than 5…"
+    },
+    {
+      "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+      "link": "https://arxiv.org/abs/2612.09506",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:2612.09506v2 Announce Type: replace-cross Abstract: Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelo…"
+    },
+    {
+      "title": "A selection of papers with some relevance to the investigation of the Sun-Climate link: Papers on Data, Methods and Commentary",
+      "link": "https://arxiv.org/abs/physics/0106033",
+      "source": "arXiv — Geophysics",
+      "category": "preprints",
+      "published": "2027-01-01T05:00:00.000Z",
+      "excerpt": "arXiv:physics/0106033v3 Announce Type: replace-cross Abstract: This is simply a long list of papers that I have found useful, generally related to aspects of the search for evidence that the Sun influences the climate so…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 190: Business and Operational Models of Rural Electrification Projects: A Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/190",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Rural electrification in many developing countries continues to lag behind urban access, and decentralized energy solutions have become the primary route to closing this gap. However, a mismatch between designed and actu…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 192: Local Supplementary Control and Joint Selection of Battery Energy Storage Locations and Control Gains for LCC-HVDC Sending-End Overvoltage Mitigation",
+      "link": "https://www.mdpi.com/1996-1073/20/1/192",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Blocking of a line-commutated converter high-voltage direct-current (LCC-HVDC) link can cause a rapid voltage rise followed by sustained overvoltage at the sending end. Based on the different time scales of electromagnet…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 191: Direct Quantile Forecasting of 15-Minute Photovoltaic Energy Shortfall for Reserve Sizing",
+      "link": "https://www.mdpi.com/1996-1073/20/1/191",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Photovoltaic generation can meet its scheduled energy over a 15-min interval while falling short in individual minutes. To estimate the energy reserve needed to cover these deficits, we directly forecast the 90th percent…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 189: A&nbsp;LENIUV Indicator for Comparing the Annual Electricity Demand of Building-Integrated UV-C Surface Disinfection Systems",
+      "link": "https://www.mdpi.com/1996-1073/20/1/189",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Building-integrated ultraviolet germicidal irradiation (UVGI) systems can improve microbiological safety. However, standardized indicators for comparing their annual electricity demand remain underdeveloped. This study i…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 186: Biogas Plants for Source-Separated Biowaste and Mechanically Separated Organic Fractions of Municipal Solid Waste: A Comparative Review and Bibliometric Analysis",
+      "link": "https://www.mdpi.com/1996-1073/20/1/186",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Biogas production technology is based on the anaerobic decomposition and stabilization of organic matter, which supports the optimization of the energy structure. According to a literature review with a bibliometric anal…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 188: Artificial Intelligence, Digital Twins and Simulation Technologies for Sustainable Energy Learning in Higher Education: A Scoping Review and Five-Stage Framework",
+      "link": "https://www.mdpi.com/1996-1073/20/1/188",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "The transition towards sustainable energy systems and carbon neutrality requires graduates who can integrate disciplinary knowledge and address complex energy problems. Artificial intelligence (AI), digital twins and sim…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 187: Microwave Antennas Integrated with Solar Cells: Integration Technologies and Emerging Applications",
+      "link": "https://www.mdpi.com/1996-1073/20/1/187",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Antennas integrated with solar cells concentrate photovoltaic power generation and wireless communication functions within the same aperture, which is an effective approach to alleviating the volume, weight, and power su…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 90: Multidimensional Feature Fusion for Lithium-Ion Battery Consistency Evaluation Based on Physical&ndash;BPEC&ndash;EKNN Algorithm",
+      "link": "https://www.mdpi.com/2227-9717/15/1/90",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "With the widespread adoption of energy storage systems, inconsistencies among individual cells have become a key factor affecting the safe and stable operation of these systems. Existing methods typically rely on single-…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 89: Benzoic Acid-Mediated Electrochemical Epoxidation of Styrene on PbO2/Ti Anode: Parameter Optimization and Synergistic Regulation",
+      "link": "https://www.mdpi.com/2227-9717/15/1/89",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Alkene epoxidation is of significant importance in the synthesis of fine chemicals and pharmaceutical intermediates. However, traditional strategies relying on stoichiometric oxidants suffer from bottlenecks such as safe…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 88: Process Monitoring of Five Active Constituents and Density During the Concentration of Niaoganning Extracts Through Artificial Intelligence-Driven Hyperspectral Camera Imaging and UPLC-MS/MS Analysis",
+      "link": "https://www.mdpi.com/2227-9717/15/1/88",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "The concentration endpoint of Niaoganning extract is currently judged by offline density measurement, which cannot capture the enrichment status of multiple active constituents and may introduce process deviation. This s…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 86: Extrusion&ndash;Dislocation Slip Instability Mechanism of Coal Roadways Containing Argillized Weak Interlayers Under Mining-Induced Stress",
+      "link": "https://www.mdpi.com/2227-9717/15/1/86",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Coal roadways containing argillized weak interlayers exhibit localized interlayer extrusion and differential coal movement under mining-induced loading, yet the mechanical linkage between these two deformation behaviors…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 87: Research on Convex Hull Pricing for Inertia Based on the McCormick Envelope Method",
+      "link": "https://www.mdpi.com/2227-9717/15/1/87",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "With the integration of a high proportion of renewable energy, assigning economic value to inertia has become an effective means of ensuring system frequency security. However, the non-convexity of the joint energy and i…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 85: Complementing Polarization-Curve Validation with Faradaic and Stoichiometric Verification Checks in CFD Modelling of PEM Hydrogen Electrolysis Cells",
+      "link": "https://www.mdpi.com/2227-9717/15/1/85",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Polarization-curve agreement is commonly used to validate computational fluid dynamics (CFD) models of proton exchange membrane electrolysis cells (PEMECs), but does not necessarily ensure consistency in predicted gas-pr…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 84: Lightweight Deep Learning for High-Efficiency Weld Defect Detection and Quality Assessment in Pressure Vessel Fabrication",
+      "link": "https://www.mdpi.com/2227-9717/15/1/84",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Accurate and efficient weld defect detection is essential for ensuring the manufacturing quality and operational safety of pressure vessels. However, conventional deep learning-based inspection methods often face challen…"
+    },
+    {
       "title": "California storms force Rose Parade delay as worst yet to come",
       "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
       "source": "Phys.org — Earth",
@@ -90,46 +266,6 @@
       "category": "industry",
       "published": "2026-12-31T08:35:44.000Z",
       "excerpt": "Saipem has been awarded an Engineering, Procurement, Construction and Installation contract in Sub-Saharan Africa valued at around $3bn."
-    },
-    {
-      "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
-      "link": "https://arxiv.org/abs/2612.47573",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-31T05:00:00.000Z",
-      "excerpt": "arXiv:2612.47573v1 Announce Type: new Abstract: Interferometric synthetic aperture radar (InSAR) measures ground deformation with millimeter precision, but turning image archives into deformation time series is limited m…"
-    },
-    {
-      "title": "Distilling vision-language models into satellite classifiers without expert labels as training targets",
-      "link": "https://arxiv.org/abs/2612.47679",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-31T05:00:00.000Z",
-      "excerpt": "arXiv:2612.47679v1 Announce Type: new Abstract: Satellite imagery provides a nearly continuous record of human activities and environmental change across the Earth. However, extracting information from this record using…"
-    },
-    {
-      "title": "Warning timing and route access limit evacuation in Himalayan hazard cascades",
-      "link": "https://arxiv.org/abs/2612.48382",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-31T05:00:00.000Z",
-      "excerpt": "arXiv:2612.48382v1 Announce Type: new Abstract: On 26 August 2026 a rock-ice avalanche crossed the China-Nepal border and reached valley settlements within minutes, killing nearly 1,500 people and leaving more than 5,000…"
-    },
-    {
-      "title": "Swift Tsunami Arrival Time Estimation (STATE)",
-      "link": "https://arxiv.org/abs/2612.48897",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-31T05:00:00.000Z",
-      "excerpt": "arXiv:2612.48897v1 Announce Type: new Abstract: We propose an algorithm that calculates the arrival time of a tsunami wave given minimal information about the source of that tsunami, i.e. only the longitude-latitude and…"
-    },
-    {
-      "title": "Designing and continuously developing a postgraduate module in mathematical and computational modelling: student-centred practice through the Covid-19 pandemic",
-      "link": "https://arxiv.org/abs/2612.47455",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2026-12-31T05:00:00.000Z",
-      "excerpt": "arXiv:2612.47455v1 Announce Type: cross Abstract: We reflect on the design and continuous development of a cross-disciplinary postgraduate module in mathematical and computational modelling over its first three editions…"
     },
     {
       "title": "Study identifies invasive plants that can intensify wildfires in Chile",
@@ -180,62 +316,6 @@
       "excerpt": "This paper investigates the influence of winding pitch on the performance of a four-channel permanent magnet synchronous generator (PMSG). The analysis is limited to the critical operating condition in which only one gen…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 180: Impacts of Global Crude Oil Price Increases on China&rsquo;s and the U.S. Macroeconomy and Manufacturing",
-      "link": "https://www.mdpi.com/1996-1073/20/1/180",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Crude oil price increase is a significant source of uncertainty for the global economy and for manufacturing cost structures, driven by geopolitical events. This paper builds an MRIO-based partial-equilibrium price model…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 179: Competence-Based Energy Transition Readiness of SMEs in a Coal-Dependent Just Transition Region: An Exploratory Seven-Dimensional Assessment",
-      "link": "https://www.mdpi.com/1996-1073/20/1/179",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The energy transition in coal-dependent regions creates adaptation challenges for small and medium-sized enterprises (SMEs). This exploratory study proposes a seven-dimensional, theoretically informed Competence-Based En…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 177: Large-Scale Bus Fleet Electrification: Integrated Energy Modeling and Charging Infrastructure Optimization for Istanbul",
-      "link": "https://www.mdpi.com/1996-1073/20/1/177",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The electrification of metropolitan bus fleets requires coordinated assessment of vehicle energy demand, charging infrastructure and computational tractability. This study integrates simplified physics-informed energy de…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 178: Glass-Box Screening of Li-Ion Cells for Second-Life Reuse from Impedance Spectra",
-      "link": "https://www.mdpi.com/1996-1073/20/1/178",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Second-life use of retired lithium-ion cells requires a fast estimate of state of health (SOH) and an explicit rule for cases in which the measurement cannot decide. We examine a glass-box screening procedure for impedan…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 176: Applied Optical Techniques and Data Analysis for Investigating Hydrogen and Methane Combustion in Spark-Ignition Engines",
-      "link": "https://www.mdpi.com/1996-1073/20/1/176",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The use of alternative fuels, pure as well as blended, represents a potential intermediate step toward improving the sustainability of most ground propulsion systems currently in use. In this work, applied optical techni…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 175: Advances in Coordinated Optimization and Control of Coal-Fired Boiler Combustion and SCR for Ammonia Slip Suppression",
-      "link": "https://www.mdpi.com/1996-1073/20/1/175",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Flexible operation of coal-fired units couples furnace NOx formation, flue-gas flow and temperature, heterogeneous SCR-inlet fields, catalyst ammonia storage, and delayed emissions measurements. The central question is n…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 174: A Fast Feasible Solution Method for Unit Commitment Under Tight Time Limits Based on Symmetry-Aware Graph Learning and Risk Calibration",
-      "link": "https://www.mdpi.com/1996-1073/20/1/174",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "With the increasing share of renewable energy, unit commitment (UC) must be solved more frequently, often within a few seconds, which challenges mixed-integer linear programming (MILP) solvers. This paper proposes a fast…"
-    },
-    {
       "title": "Processes, Vol. 15, Pages 83: Continuous-Flow Microwave-Assisted Conversion of Cannabinoids in Hemp Extracts to Cannabinol and Evaluation of Its Anti-Inflammatory Activity in IL-17A-Stimulated Keratinocytes",
       "link": "https://www.mdpi.com/2227-9717/15/1/83",
       "source": "Processes (MDPI)",
@@ -274,30 +354,6 @@
       "category": "processing",
       "published": "2026-12-31T00:00:00.000Z",
       "excerpt": "The utilization of ferrochrome slag (FCS) in ceramic production offers a potential approach to metallurgical waste valorization and the reduction of natural raw material consumption. This study investigated the combined…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 78: Life Cycle Assessment of Industrial Black Mass Production from End-of-Life Lithium-Ion Batteries: Environmental Hotspots, Electrolyte Management and Renewable Electricity Scenarios",
-      "link": "https://www.mdpi.com/2227-9717/15/1/78",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The rapid expansion of lithium-ion battery (LIB) applications has intensified the demand for efficient recycling technologies capable of recovering critical raw materials and supporting circular economy objectives. Black…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 77: An Efficient Alkaline Hot Water Treatment for the Release of Wheat Straw-Bound Polyphenols",
-      "link": "https://www.mdpi.com/2227-9717/15/1/77",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Wheat straw (WS) is an abundant lignocellulosic agricultural residue that represents an unexploited source of hydroxycinnamic acids with significant antioxidant potential. In this study, an alkali-catalyzed hot water tre…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 76: Surrogate-Assisted Search for RDX/TNT/HTPB Formulations Using Thermochemical Simulations: A Grid-Referenced Benchmark of Surrogate Topology, Thermochemical-Call Efficiency and Explanation Fidelity",
-      "link": "https://www.mdpi.com/2227-9717/15/1/76",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Surrogate models are widely used to search constrained formulation spaces, but their benefit is rarely checked against the model that generated their training data. This study uses synthetic Kamlet&amp;ndash;Jacobs (K&am…"
     },
     {
       "title": "How climate change is complicating lending to some of the world's poorest",
@@ -346,38 +402,6 @@
       "category": "industry",
       "published": "2026-12-30T10:07:00.000Z",
       "excerpt": "Seatrium has secured an engineering, procurement, construction, installation and commissioning (EPCIC) contract valued at more than S$3bn ($2.3bn) for the Amigo LNG project located in Guaymas, Mexico."
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 75: Matched-Robustness PID Tuning for Delayed Chemical Processes: Multi-Operating-Point CSTR and Heated-Tank Benchmarks",
-      "link": "https://www.mdpi.com/2227-9717/15/1/75",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Prescribed-sensitivity PID optimization is established, but equal nominal sensitivity need not imply equal nonlinear reliability. This study separates controller-shape freedom, objective-model fidelity and delayed transi…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 73: Experimental Study on the Effect of Elevated Maximum Operating Pressure on Cement Sheath Interface Sealing in Salt Cavern Underground Gas Storage",
-      "link": "https://www.mdpi.com/2227-9717/15/1/73",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Operating salt cavern underground gas storage (UGS) at a higher maximum pressure can increase working gas capacity and improve peak-shaving performance, but increased wellbore loading may affect cement sheath interfacial…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 74: Cascading Valorisation of Tropical Postharvest Residues: Linking Feedstock Chemistry, Technology Readiness and Distributed Biorefinery Design in Malaysia",
-      "link": "https://www.mdpi.com/2227-9717/15/1/74",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Tropical fruit and agro-industrial systems generate highly heterogeneous postharvest residues whose economic value is routinely lost because valorisation research is organised around individual products rather than whole…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 72: Sensitivity of Roof Bending to Support Layout and Backfill Stiffness at Tangshan Mine",
-      "link": "https://www.mdpi.com/2227-9717/15/1/72",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-30T00:00:00.000Z",
-      "excerpt": "Roof bending in backfill mining depends on support continuity and stiffness. A segmented Euler&amp;ndash;Bernoulli beam and simulations using Fast Lagrangian Analysis of Continua in Three Dimensions (FLAC3D) were used to…"
     },
     {
       "title": "New AI method turns rock scans into 3D models with less manual work",
@@ -850,30 +874,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Mourad Bédir, Amina Mabrouk El Asmi"
-    },
-    {
-      "title": "Hole cleaning and wet-granular rheology of rock cutting beds: Impact of drilling fluid composition",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011196?dgcid=rss_sd_all",
-      "source": "Journal of Petroleum Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Camilo Pedrosa, Arild Saasen, Jan David Ytrehus"
-    },
-    {
-      "title": "Design and performance study of a two-stage inline gas-liquid cyclone separator with large range of inlet gas volume fraction",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010701?dgcid=rss_sd_all",
-      "source": "Journal of Petroleum Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
-    },
-    {
-      "title": "Biomass co-pyrolysis with diverse feedstocks: Synergistic mechanisms, product regulation, and application prospects",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046375?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jishuo Li, Zhaopeng Liu, Junpu Zhu, Tie Wang, Xiwen Yao, Kaili Xu, Lufan Li"
     }
   ]
 }
