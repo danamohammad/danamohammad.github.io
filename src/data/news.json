@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:35:20.138Z",
+  "generatedAt": "2027-01-01T20:26:29.991Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -140,6 +140,70 @@
       "excerpt": "arXiv:physics/0106033v3 Announce Type: replace-cross Abstract: This is simply a long list of papers that I have found useful, generally related to aspects of the search for evidence that the Sun influences the climate so…"
     },
     {
+      "title": "Energies, Vol. 20, Pages 200: Connecting Explainable Artificial Intelligence (XAI) to Operational Actions in Building Energy Management: A Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/200",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Intelligent building energy management increasingly uses learning-based control, fault diagnosis and recommendations to improve energy efficiency and comfort. However, explanations of model behaviour provide limited insi…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 198: Oil&ndash;Source Correlation of the Triassic Chang 9 Oils in the Longdong Area, Ordos Basin, China Using Biomarkers and Principal Component Analysis",
+      "link": "https://www.mdpi.com/1996-1073/20/1/198",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "The Upper Triassic Yanchang Formation (T3y) is an important oil-bearing layer in the Ordos Basin with abundant hydrocarbon resources. Significant breakthroughs have recently been made in oil exploration in the Chang 9 Me…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 199: Adaptive Transient Stability Control of Grid-Forming Battery Energy Storage Systems Based on Deep Reinforcement Learning",
+      "link": "https://www.mdpi.com/1996-1073/20/1/199",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "The inertia and damping available to a power system shrink as synchronous generation gives way to converter-interfaced renewables, and grid-forming (GFM) converters paired with battery storage are widely regarded as the…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 196: Hydrogen Production from Methane Cracking: A Review of Thermal, Thermo-Catalytic, and Plasma Activation Technologies",
+      "link": "https://www.mdpi.com/1996-1073/20/1/196",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Rising global energy demand and the need to reduce carbon emissions are accelerating interest in low-emission hydrogen production, driving the exploration of alternatives to conventional, CO2-intensive processes. This re…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 197: Facility Type and the Selection of Electricity Consumption Forecasting Methods: A Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/197",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Facility-level electricity consumption forecasts support peak-load reduction, demand response, energy procurement, and fault detection, yet load profiles depend on facility function. This review analyses 108 publications…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 195: Energy, Exergy, and Economic Analysis of a Concentrated Solar Power Compressed Air Energy Storage System Under Variable Conditions",
+      "link": "https://www.mdpi.com/1996-1073/20/1/195",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Against the backdrop of carbon peak and carbon neutrality goals, the large-scale integration of renewable energy has led to increasingly severe wind and solar curtailment. Compressed air energy storage (CAES) has attract…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 193: Techno-Operational Assessment of Liquid Hydrogen Supply Chains for Diesel Dual-Fuel Offshore Support Vessels",
+      "link": "https://www.mdpi.com/1996-1073/20/1/193",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Liquid hydrogen (LH2) can reduce emissions from offshore support vessels with diesel dual-fuel (DDF) engines, but it remains unclear how LH2 can be supplied to vessels operating at sea. Existing studies focus either on t…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 194: Selecting Sensor Layouts and Regression Models for Hotspot Temperature Estimation in T-Shaped Cable Joints Under Placement Uncertainty",
+      "link": "https://www.mdpi.com/1996-1073/20/1/194",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-01T00:00:00.000Z",
+      "excerpt": "Installation tolerances affect hotspot temperature estimation in T-shaped cable joints because a displaced surface sensor samples a different part of the temperature field. This study combines a laboratory temperature-ri…"
+    },
+    {
       "title": "Energies, Vol. 20, Pages 190: Business and Operational Models of Rural Electrification Projects: A Review",
       "link": "https://www.mdpi.com/1996-1073/20/1/190",
       "source": "Energies (MDPI)",
@@ -172,28 +236,12 @@
       "excerpt": "Building-integrated ultraviolet germicidal irradiation (UVGI) systems can improve microbiological safety. However, standardized indicators for comparing their annual electricity demand remain underdeveloped. This study i…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 186: Biogas Plants for Source-Separated Biowaste and Mechanically Separated Organic Fractions of Municipal Solid Waste: A Comparative Review and Bibliometric Analysis",
-      "link": "https://www.mdpi.com/1996-1073/20/1/186",
-      "source": "Energies (MDPI)",
-      "category": "energy",
+      "title": "Processes, Vol. 15, Pages 91: Temporal Provenance and Probabilistic Forecasting of Hourly Wind Turbine RMS Indicators",
+      "link": "https://www.mdpi.com/2227-9717/15/1/91",
+      "source": "Processes (MDPI)",
+      "category": "processing",
       "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Biogas production technology is based on the anaerobic decomposition and stabilization of organic matter, which supports the optimization of the energy structure. According to a literature review with a bibliometric anal…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 188: Artificial Intelligence, Digital Twins and Simulation Technologies for Sustainable Energy Learning in Higher Education: A Scoping Review and Five-Stage Framework",
-      "link": "https://www.mdpi.com/1996-1073/20/1/188",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "The transition towards sustainable energy systems and carbon neutrality requires graduates who can integrate disciplinary knowledge and address complex energy problems. Artificial intelligence (AI), digital twins and sim…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 187: Microwave Antennas Integrated with Solar Cells: Integration Technologies and Emerging Applications",
-      "link": "https://www.mdpi.com/1996-1073/20/1/187",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Antennas integrated with solar cells concentrate photovoltaic power generation and wireless communication functions within the same aperture, which is an effective approach to alleviating the volume, weight, and power su…"
+      "excerpt": "Archived wind-turbine telemetry is often used to evaluate forecasting models retrospectively, yet a timestamp alone does not show that a measurement was available at the forecast origin. This case study audits the tempor…"
     },
     {
       "title": "Processes, Vol. 15, Pages 90: Multidimensional Feature Fusion for Lithium-Ion Battery Consistency Evaluation Based on Physical&ndash;BPEC&ndash;EKNN Algorithm",
@@ -276,46 +324,6 @@
       "excerpt": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, i…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 185: Model-Order-Aware Critical Clearing Time Assessment for Distributed Generation Planning",
-      "link": "https://www.mdpi.com/1996-1073/20/1/185",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Critical clearing time (CCT) assessment by time-domain simulation (TDS) requires repeated simulations across contingencies. This study examines whether energy-informed trajectory markers, including potential energy bound…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 184: Distributed Coordinated Control of Multiple Wind Farms for Transient Stability Enhancement",
-      "link": "https://www.mdpi.com/1996-1073/20/1/184",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The large-scale integration of wind power challenges the transient stability of power systems. This paper proposes a distributed coordinated control (DCC) framework for multiple variable-speed wind turbine (VSWT)-based w…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 183: Technological and Operational Aspects of Solar Sewage Sludge Drying: A Comprehensive Review",
-      "link": "https://www.mdpi.com/1996-1073/20/1/183",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The wastewater treatment process is accompanied by the generation of sewage sludge. Sewage sludge is defined as an organic&amp;ndash;mineral solid phase separated from wastewater, accounting for approximately 1&amp;ndash…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 182: Drift-Aware Fuzzy-Constrained Reinforcement Learning for SLA- and Energy-Aware Virtual Machine Consolidation in Cloud Data Centers",
-      "link": "https://www.mdpi.com/1996-1073/20/1/182",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Dynamic virtual machine (VM) consolidation saves electricity in cloud data centers, but aggressive consolidation under non-stationary workloads causes host overloads, service-level agreement (SLA) violations and costly l…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 181: The Influence of Winding Pitch on the Characteristics of a Multi-Channel Permanent Magnet Synchronous Generator Under Critical Operating Conditions",
-      "link": "https://www.mdpi.com/1996-1073/20/1/181",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "This paper investigates the influence of winding pitch on the performance of a four-channel permanent magnet synchronous generator (PMSG). The analysis is limited to the critical operating condition in which only one gen…"
-    },
-    {
       "title": "Processes, Vol. 15, Pages 83: Continuous-Flow Microwave-Assisted Conversion of Cannabinoids in Hemp Extracts to Cannabinol and Evaluation of Its Anti-Inflammatory Activity in IL-17A-Stimulated Keratinocytes",
       "link": "https://www.mdpi.com/2227-9717/15/1/83",
       "source": "Processes (MDPI)",
@@ -346,14 +354,6 @@
       "category": "processing",
       "published": "2026-12-31T00:00:00.000Z",
       "excerpt": "Pre-harvest sprouting can sharply reduce wheat technological quality, yet the controlled use of germinated grain may provide a route for valorizing weather-affected wheat. This study integrated grain, flour, dough, and b…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 79: Thermal Processing and Phase Evolution of Ferrochrome Slag&ndash;Clay Ceramics: Effects of Composition, Compaction Pressure, and Firing Temperature",
-      "link": "https://www.mdpi.com/2227-9717/15/1/79",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "The utilization of ferrochrome slag (FCS) in ceramic production offers a potential approach to metallurgical waste valorization and the reduction of natural raw material consumption. This study investigated the combined…"
     },
     {
       "title": "How climate change is complicating lending to some of the world's poorest",
