@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:26:29.991Z",
+  "generatedAt": "2027-01-02T07:00:54.329Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -57,9 +57,9 @@
     },
     {
       "name": "arXiv — Geophysics",
-      "ok": true,
-      "count": 8,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "no items parsed"
     },
     {
       "name": "Phys.org — Earth",
@@ -76,68 +76,44 @@
   ],
   "items": [
     {
-      "title": "On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion",
-      "link": "https://arxiv.org/abs/2612.49659",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.49659v1 Announce Type: new Abstract: Uncertainty in full-waveform inversion (FWI) arises from multiple sources and affects decisions in subsurface energy and environmental applications. Advances in machine lea…"
+      "title": "Energies, Vol. 20, Pages 201: Analytical Exergy Optimisation and Selection Chart for Flexible CIGS Photovoltaic Thermal Collectors",
+      "link": "https://www.mdpi.com/1996-1073/20/1/201",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Flexible copper indium gallium selenide (CIGS) modules bonded to roofs and curved surfaces lose the rear ventilation of framed modules and run hotter. The simplest way to cool such a module is a bonded flat water duct, w…"
     },
     {
-      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
-      "link": "https://arxiv.org/abs/2612.50713",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.50713v1 Announce Type: new Abstract: Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpos…"
+      "title": "Processes, Vol. 15, Pages 95: Material Selection and Thickness Optimization of Metal Top Electrodes in Perovskite Solar Cells: Impact on Optoelectronic Parameters",
+      "link": "https://www.mdpi.com/2227-9717/15/1/95",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "This study investigates the influence of magnetron-sputtered metal top electrode material and thickness on the structural, electrical, and photovoltaic properties of perovskite solar cells. While noble metal contacts are…"
     },
     {
-      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
-      "link": "https://arxiv.org/abs/2612.49162",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.49162v1 Announce Type: cross Abstract: PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptune…"
+      "title": "Processes, Vol. 15, Pages 94: Damage Evolution and Anisotropic Failure Processes in Slate with Orthogonal Bedding&ndash;Joint Structural Configurations Under Staged Uniaxial Compression",
+      "link": "https://www.mdpi.com/2227-9717/15/1/94",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "To investigate the mechanical and fracture responses of coupled bedding&amp;ndash;joint structural configurations, this study focuses on slate containing pre-existing joints perpendicular to the bedding planes. Uniaxial…"
     },
     {
-      "title": "OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain",
-      "link": "https://arxiv.org/abs/2612.50326",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.50326v1 Announce Type: cross Abstract: Laser scans from aircraft can show the ground beneath a forest, but only if the points that hit the ground are separated from those that hit the vegetation. This is harde…"
+      "title": "Processes, Vol. 15, Pages 93: Integrated State Estimation, Comprehensive Evaluation and Multi-Objective Optimisation for Sucker-Rod Pumping Wells",
+      "link": "https://www.mdpi.com/2227-9717/15/1/93",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Production metering, energy-efficiency evaluation and parameter optimisation of sucker-rod pumping wells are usually performed in isolation, so model outputs can hardly be converted into remedial plans. An integrated fra…"
     },
     {
-      "title": "Rethinking the value of noise on seismic denoising via diffusion models",
-      "link": "https://arxiv.org/abs/2509.03629",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2509.03629v4 Announce Type: replace Abstract: For most seismic measurements, noise occupies the majority of the recorded data and is routinely discarded as unwanted signals. Learning-based denoisers follow the same…"
-    },
-    {
-      "title": "Warning timing and route access limit evacuation in Himalayan hazard cascades",
-      "link": "https://arxiv.org/abs/2612.48382",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.48382v2 Announce Type: replace Abstract: On 26 August 2026 a rock-ice avalanche crossed the China-Nepal border and reached valley settlements within minutes, killing nearly 1,500 people and leaving more than 5…"
-    },
-    {
-      "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
-      "link": "https://arxiv.org/abs/2612.09506",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:2612.09506v2 Announce Type: replace-cross Abstract: Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelo…"
-    },
-    {
-      "title": "A selection of papers with some relevance to the investigation of the Sun-Climate link: Papers on Data, Methods and Commentary",
-      "link": "https://arxiv.org/abs/physics/0106033",
-      "source": "arXiv — Geophysics",
-      "category": "preprints",
-      "published": "2027-01-01T05:00:00.000Z",
-      "excerpt": "arXiv:physics/0106033v3 Announce Type: replace-cross Abstract: This is simply a long list of papers that I have found useful, generally related to aspects of the search for evidence that the Sun influences the climate so…"
+      "title": "Processes, Vol. 15, Pages 92: Improved DeepLabv3+ with Watershed Postprocessing for Semantic Segmentation of Ironmaking Raw Materials",
+      "link": "https://www.mdpi.com/2227-9717/15/1/92",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Monitoring the quality of ironmaking raw materials requires the size of individual particles to be measured from images collected at industrial sites. In practice hematite, coke, pellets and sinter are packed closely tog…"
     },
     {
       "title": "Energies, Vol. 20, Pages 200: Connecting Explainable Artificial Intelligence (XAI) to Operational Actions in Building Energy Management: A Review",
@@ -228,14 +204,6 @@
       "excerpt": "Photovoltaic generation can meet its scheduled energy over a 15-min interval while falling short in individual minutes. To estimate the energy reserve needed to cover these deficits, we directly forecast the 90th percent…"
     },
     {
-      "title": "Energies, Vol. 20, Pages 189: A&nbsp;LENIUV Indicator for Comparing the Annual Electricity Demand of Building-Integrated UV-C Surface Disinfection Systems",
-      "link": "https://www.mdpi.com/1996-1073/20/1/189",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Building-integrated ultraviolet germicidal irradiation (UVGI) systems can improve microbiological safety. However, standardized indicators for comparing their annual electricity demand remain underdeveloped. This study i…"
-    },
-    {
       "title": "Processes, Vol. 15, Pages 91: Temporal Provenance and Probabilistic Forecasting of Hourly Wind Turbine RMS Indicators",
       "link": "https://www.mdpi.com/2227-9717/15/1/91",
       "source": "Processes (MDPI)",
@@ -322,38 +290,6 @@
       "category": "geoscience",
       "published": "2026-12-31T01:20:01.000Z",
       "excerpt": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, i…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 83: Continuous-Flow Microwave-Assisted Conversion of Cannabinoids in Hemp Extracts to Cannabinol and Evaluation of Its Anti-Inflammatory Activity in IL-17A-Stimulated Keratinocytes",
-      "link": "https://www.mdpi.com/2227-9717/15/1/83",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Cannabis sativa L. contains various cannabinoids, including cannabinol (CBN), which has attracted attention for its pharmacological potential, particularly its ability to modulate immune responses and inflammatory pathwa…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 82: Sintering Swelling and Pressure-Dependent Wear of a Cu&ndash;Sn&ndash;Graphite&ndash;SiC Friction Composite Containing Chopped Carbon Fibres: A Quantitative Re-Analysis of Archival Data",
-      "link": "https://www.mdpi.com/2227-9717/15/1/82",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Archival measurements on a pressed-and-sintered, Fe-free friction composite (CuFC; Cu 88.5&amp;ndash;Sn 8.4&amp;ndash;graphite 2.0&amp;ndash;SiC 0.5&amp;ndash;uncoated chopped PAN carbon fibre 0.6, wt.%), compacted at 40…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 81: Adaptive Modal Control of a Four-Bed Ammonia Synthesis Converter with Flow-Scheduled Finite Spectrum Assignment and Regularised Synthesis",
-      "link": "https://www.mdpi.com/2227-9717/15/1/81",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Bed temperatures in multi-bed ammonia converters are hard to control: the beds are coupled, delays are long and dynamics drift. An adaptive modal control algorithm is developed for a four-bed quench converter using indus…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 80: Germination Time, Inclusion Level, and Gluten Strength Determine Flour Functionality and Bread Quality of Germinated Soft Wheat (Triticum aestivum L.): A Two-Stage Response-Surface Analysis",
-      "link": "https://www.mdpi.com/2227-9717/15/1/80",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2026-12-31T00:00:00.000Z",
-      "excerpt": "Pre-harvest sprouting can sharply reduce wheat technological quality, yet the controlled use of germinated grain may provide a route for valorizing weather-affected wheat. This study integrated grain, flour, dough, and b…"
     },
     {
       "title": "How climate change is complicating lending to some of the world's poorest",
@@ -874,6 +810,70 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Mourad Bédir, Amina Mabrouk El Asmi"
+    },
+    {
+      "title": "Hole cleaning and wet-granular rheology of rock cutting beds: Impact of drilling fluid composition",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522011196?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Camilo Pedrosa, Arild Saasen, Jan David Ytrehus"
+    },
+    {
+      "title": "Design and performance study of a two-stage inline gas-liquid cyclone separator with large range of inlet gas volume fraction",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0920410522010701?dgcid=rss_sd_all",
+      "source": "Journal of Petroleum Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: January 2023 Source: Journal of Petroleum Science and Engineering, Volume 220, Part B Author(s): Qiang-qiang Wang, Jia-qing Chen, Chun-sheng Wang, Yi-peng Ji, Chao Shang, Ming Zhang, Yi Shi, Guo-dong Di…"
+    },
+    {
+      "title": "Electrolyte materials enabling high-performance reversible solid oxide cells",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045527?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Yijie Zhao, Libo Fan, Jing Li, Defu Cai, Yihang Li, Youjun Lu, Yubin Chen, Jianbing Huang"
+    },
+    {
+      "title": "Biomass co-pyrolysis with diverse feedstocks: Synergistic mechanisms, product regulation, and application prospects",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046375?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jishuo Li, Zhaopeng Liu, Junpu Zhu, Tie Wang, Xiwen Yao, Kaili Xu, Lufan Li"
+    },
+    {
+      "title": "Effects of integrated thermal preheating and partial cracking on flame stability and emissions of pure ammonia combustion",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126045965?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Bernd Feller, Marcel Biebl, Anne Giese, Christoph Wieland"
+    },
+    {
+      "title": "Rational design of CoMo/Al 2 O 3 for selective hydrodeoxygenation of methyl palmitate to carbon-retentive renewable fuels",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046557?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jinping Zhao, Chenxi Zhao, Yao Li, Haonan Liu, Wenjun Zhu, Changhai Liang"
+    },
+    {
+      "title": "Combustion characteristics and NO formation pathways in COG/NH 3 jet diffusion flames",
+      "link": "https://www.sciencedirect.com/science/article/pii/S001623612604682X?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Min-Jong Ku, Kyeong-Ho Kim, Hyeng-Bin Jeong, Joonwoo Kweon, Hyeng-Bin Moon, Seung-Mo Kim, Chung-Hwan Jeon"
+    },
+    {
+      "title": "Simultaneous dewatering and dechlorination of High-Chlorine coal by Mechanical–Nonuniform thermal treatment",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126047009?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jialisen Yimanhazi, Jiyun Li, Lingqi Meng, Mingqiang Gao, Keji Wan, Zhenyong Miao"
     }
   ]
 }
