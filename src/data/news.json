@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:00:54.329Z",
+  "generatedAt": "2027-01-02T18:41:23.828Z",
   "sources": [
     {
       "name": "Geoenergy Science and Engineering",
@@ -76,12 +76,148 @@
   ],
   "items": [
     {
+      "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2027-01-02T15:37:19.000Z",
+      "excerpt": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles…"
+    },
+    {
+      "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2027-01-02T14:41:40.000Z",
+      "excerpt": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable cl…"
+    },
+    {
+      "title": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+      "source": "ScienceDaily — Geology",
+      "category": "geoscience",
+      "published": "2027-01-02T11:52:34.000Z",
+      "excerpt": "Scientists may have cracked the mystery of how Earth's largest oceanic plateau formed beneath the Pacific Ocean. Their findings suggest that an unusual combination of intense heat and dense, easily melted rock deep withi…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 207: Machine Learning-Assisted Consequence Prediction for Ammonia Facilities Using PHAST Simulation Data",
+      "link": "https://www.mdpi.com/1996-1073/20/1/207",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Accidental ammonia releases can cause toxic dispersion, fire, and explosion hazards, necessitating rapid and reliable consequence assessment. This study developed a machine learning (ML)-based framework for predicting am…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 206: Energy Security and Energy Mix Diversification: Management of Lock-In Risks and Investment Flexibility&mdash;A Narrative Review",
+      "link": "https://www.mdpi.com/1996-1073/20/1/206",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Energy security during the energy transition depends on decisions concerning the energy mix, infrastructure development and long-term investment priorities. Diversification can reduce dependence on individual fuels and s…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 205: Mechanisms and Performance of Bacillus-Mediated Microbial Enhanced Oil Recovery in High-Temperature, High-Pressure Heterogeneous Reservoirs",
+      "link": "https://www.mdpi.com/1996-1073/20/1/205",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Microbial enhanced oil recovery (MEOR) provides a potential route to mobilize residual oil, but its performance depends on interactions among microorganisms, reservoir fluids, and porous media. This study investigates re…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 204: Creep Deformation and Staged Support of Mining Roadways in a Composite Synclinal Zone",
+      "link": "https://www.mdpi.com/1996-1073/20/1/204",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "This study addresses sustained deformation of an intake roadway in the composite synclinal zone at Dananhu No. 1 Coal Mine. Measurements using the rheological stress recovery method revealed dominant horizontal tectonic…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 203: Economic Policy Uncertainty and Carbon Dioxide Emissions in Europe: Energy Demand, Efficiency Gains, or Structural Transformation?",
+      "link": "https://www.mdpi.com/1996-1073/20/1/203",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "The mechanisms through which economic policy uncertainty (EPU) affects carbon dioxide (CO2) emissions remain poorly understood. Using the World Uncertainty Index as a proxy for EPU, this paper examines 25 European countr…"
+    },
+    {
+      "title": "Energies, Vol. 20, Pages 202: The Hidden Size Assumption in Interruption Cost Data: How the Normalization Basis Changes Cost-Based Priorities in Distribution Planning",
+      "link": "https://www.mdpi.com/1996-1073/20/1/202",
+      "source": "Energies (MDPI)",
+      "category": "energy",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Utilities justify reliability projects by comparing their cost with the outage costs they save for customers. In the United States, these costs usually come from one meta-analysis of customer surveys, which lists each co…"
+    },
+    {
       "title": "Energies, Vol. 20, Pages 201: Analytical Exergy Optimisation and Selection Chart for Flexible CIGS Photovoltaic Thermal Collectors",
       "link": "https://www.mdpi.com/1996-1073/20/1/201",
       "source": "Energies (MDPI)",
       "category": "energy",
       "published": "2027-01-02T00:00:00.000Z",
       "excerpt": "Flexible copper indium gallium selenide (CIGS) modules bonded to roofs and curved surfaces lose the rear ventilation of framed modules and run hotter. The simplest way to cool such a module is a bonded flat water duct, w…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 103: Thermal Effects and Thermodynamic Phase Transitions in High-Pressure Fuel Injector Nozzle Flows: A Review",
+      "link": "https://www.mdpi.com/2227-9717/15/1/103",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Increasing fuel injection pressures improve engine efficiency and emissions but intensify thermal effects in high-pressure injector nozzle flows conventionally treated as isothermal. These effects arise from viscous heat…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 102: Dual Application of Carbon Quantum Dot-Doped Cobalt Sulfide Composites in DSSCs: Photoanode Modification and Counter Electrode Replacement",
+      "link": "https://www.mdpi.com/2227-9717/15/1/102",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Dye-sensitized solar cells (DSSCs) offer a low-cost, environmentally friendly alternative to conventional silicon photovoltaics, but their performance is limited by inadequate light harvesting in the photoanode and the h…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 101: Oil Refineries as Low-Carbon Energy Hubs: A Techno-Economic Analysis in Energy Transition Scenarios",
+      "link": "https://www.mdpi.com/2227-9717/15/1/101",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Petroleum refineries can become low-carbon energy hubs during the energy transition. This study quantifies under which market conditions an existing refinery profits from converting its streams into hydrogen and electric…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 100: Techno-Economic and Life Cycle Assessment of Catalyst and Separation Improvements for Sustainable Aviation Fuel Production via Direct CO2 Hydrogenation",
+      "link": "https://www.mdpi.com/2227-9717/15/1/100",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Direct CO2 hydrogenation, which combines reverse water&amp;ndash;gas shift and Fischer&amp;ndash;Tropsch synthesis in one reactor, can simplify sustainable aviation fuel (SAF) production, but the low jet-range (C8&amp;nd…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 99: Effect of CO2 Dissolution on the Viscosity&ndash;Temperature Behavior of Daqing Waxy Crude Oil",
+      "link": "https://www.mdpi.com/2227-9717/15/1/99",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Dissolved CO2 can change the low-temperature flow behavior of waxy crude oil produced by CO2 flooding. This study measured the volumetric solubility of CO2 in Daqing waxy crude oil at 50 &amp;deg;C and 0.2&amp;ndash;8 MP…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 98: Natural Zeolite-Reinforced Chitosan Aerogels: Improved Dimensional Stability for Heavy Metal Removal from Aqueous Solution",
+      "link": "https://www.mdpi.com/2227-9717/15/1/98",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Natural zeolites and porous biopolymers are promising adsorbents for removing pollutants from water. However, their practical application can be limited by difficulties in handling and recovering powdered zeolites, as we…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 97: Machine Learning Surrogates for Ten-Year Field Water-Cut Prediction in Simulated Heterogeneous Reservoirs",
+      "link": "https://www.mdpi.com/2227-9717/15/1/97",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "Estimating long-term water cut before detailed simulation requires accounting for geological variability and operating intensity. This study evaluated machine learning surrogates for day-3650 field water cut in heterogen…"
+    },
+    {
+      "title": "Processes, Vol. 15, Pages 96: Photocatalytic Degradation of Low-Density Polyethylene Using Metal Oxide Composites Under UV Irradiation",
+      "link": "https://www.mdpi.com/2227-9717/15/1/96",
+      "source": "Processes (MDPI)",
+      "category": "processing",
+      "published": "2027-01-02T00:00:00.000Z",
+      "excerpt": "The Zn-Co bimetallic oxide (ZCO) was synthesized by calcining a bimetallic zeolitic imidazolate framework. The structural property and surface morphology of the Zn-Co bimetallic oxide were characterized using Fourier tra…"
     },
     {
       "title": "Processes, Vol. 15, Pages 95: Material Selection and Thickness Optimization of Metal Top Electrodes in Perovskite Solar Cells: Impact on Optoelectronic Parameters",
@@ -154,118 +290,6 @@
       "category": "energy",
       "published": "2027-01-01T00:00:00.000Z",
       "excerpt": "Facility-level electricity consumption forecasts support peak-load reduction, demand response, energy procurement, and fault detection, yet load profiles depend on facility function. This review analyses 108 publications…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 195: Energy, Exergy, and Economic Analysis of a Concentrated Solar Power Compressed Air Energy Storage System Under Variable Conditions",
-      "link": "https://www.mdpi.com/1996-1073/20/1/195",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Against the backdrop of carbon peak and carbon neutrality goals, the large-scale integration of renewable energy has led to increasingly severe wind and solar curtailment. Compressed air energy storage (CAES) has attract…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 193: Techno-Operational Assessment of Liquid Hydrogen Supply Chains for Diesel Dual-Fuel Offshore Support Vessels",
-      "link": "https://www.mdpi.com/1996-1073/20/1/193",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Liquid hydrogen (LH2) can reduce emissions from offshore support vessels with diesel dual-fuel (DDF) engines, but it remains unclear how LH2 can be supplied to vessels operating at sea. Existing studies focus either on t…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 194: Selecting Sensor Layouts and Regression Models for Hotspot Temperature Estimation in T-Shaped Cable Joints Under Placement Uncertainty",
-      "link": "https://www.mdpi.com/1996-1073/20/1/194",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Installation tolerances affect hotspot temperature estimation in T-shaped cable joints because a displaced surface sensor samples a different part of the temperature field. This study combines a laboratory temperature-ri…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 190: Business and Operational Models of Rural Electrification Projects: A Review",
-      "link": "https://www.mdpi.com/1996-1073/20/1/190",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Rural electrification in many developing countries continues to lag behind urban access, and decentralized energy solutions have become the primary route to closing this gap. However, a mismatch between designed and actu…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 192: Local Supplementary Control and Joint Selection of Battery Energy Storage Locations and Control Gains for LCC-HVDC Sending-End Overvoltage Mitigation",
-      "link": "https://www.mdpi.com/1996-1073/20/1/192",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Blocking of a line-commutated converter high-voltage direct-current (LCC-HVDC) link can cause a rapid voltage rise followed by sustained overvoltage at the sending end. Based on the different time scales of electromagnet…"
-    },
-    {
-      "title": "Energies, Vol. 20, Pages 191: Direct Quantile Forecasting of 15-Minute Photovoltaic Energy Shortfall for Reserve Sizing",
-      "link": "https://www.mdpi.com/1996-1073/20/1/191",
-      "source": "Energies (MDPI)",
-      "category": "energy",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Photovoltaic generation can meet its scheduled energy over a 15-min interval while falling short in individual minutes. To estimate the energy reserve needed to cover these deficits, we directly forecast the 90th percent…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 91: Temporal Provenance and Probabilistic Forecasting of Hourly Wind Turbine RMS Indicators",
-      "link": "https://www.mdpi.com/2227-9717/15/1/91",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Archived wind-turbine telemetry is often used to evaluate forecasting models retrospectively, yet a timestamp alone does not show that a measurement was available at the forecast origin. This case study audits the tempor…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 90: Multidimensional Feature Fusion for Lithium-Ion Battery Consistency Evaluation Based on Physical&ndash;BPEC&ndash;EKNN Algorithm",
-      "link": "https://www.mdpi.com/2227-9717/15/1/90",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "With the widespread adoption of energy storage systems, inconsistencies among individual cells have become a key factor affecting the safe and stable operation of these systems. Existing methods typically rely on single-…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 89: Benzoic Acid-Mediated Electrochemical Epoxidation of Styrene on PbO2/Ti Anode: Parameter Optimization and Synergistic Regulation",
-      "link": "https://www.mdpi.com/2227-9717/15/1/89",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Alkene epoxidation is of significant importance in the synthesis of fine chemicals and pharmaceutical intermediates. However, traditional strategies relying on stoichiometric oxidants suffer from bottlenecks such as safe…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 88: Process Monitoring of Five Active Constituents and Density During the Concentration of Niaoganning Extracts Through Artificial Intelligence-Driven Hyperspectral Camera Imaging and UPLC-MS/MS Analysis",
-      "link": "https://www.mdpi.com/2227-9717/15/1/88",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "The concentration endpoint of Niaoganning extract is currently judged by offline density measurement, which cannot capture the enrichment status of multiple active constituents and may introduce process deviation. This s…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 86: Extrusion&ndash;Dislocation Slip Instability Mechanism of Coal Roadways Containing Argillized Weak Interlayers Under Mining-Induced Stress",
-      "link": "https://www.mdpi.com/2227-9717/15/1/86",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Coal roadways containing argillized weak interlayers exhibit localized interlayer extrusion and differential coal movement under mining-induced loading, yet the mechanical linkage between these two deformation behaviors…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 87: Research on Convex Hull Pricing for Inertia Based on the McCormick Envelope Method",
-      "link": "https://www.mdpi.com/2227-9717/15/1/87",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "With the integration of a high proportion of renewable energy, assigning economic value to inertia has become an effective means of ensuring system frequency security. However, the non-convexity of the joint energy and i…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 85: Complementing Polarization-Curve Validation with Faradaic and Stoichiometric Verification Checks in CFD Modelling of PEM Hydrogen Electrolysis Cells",
-      "link": "https://www.mdpi.com/2227-9717/15/1/85",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Polarization-curve agreement is commonly used to validate computational fluid dynamics (CFD) models of proton exchange membrane electrolysis cells (PEMECs), but does not necessarily ensure consistency in predicted gas-pr…"
-    },
-    {
-      "title": "Processes, Vol. 15, Pages 84: Lightweight Deep Learning for High-Efficiency Weld Defect Detection and Quality Assessment in Pressure Vessel Fabrication",
-      "link": "https://www.mdpi.com/2227-9717/15/1/84",
-      "source": "Processes (MDPI)",
-      "category": "processing",
-      "published": "2027-01-01T00:00:00.000Z",
-      "excerpt": "Accurate and efficient weld defect detection is essential for ensuring the manufacturing quality and operational safety of pressure vessels. However, conventional deep learning-based inspection methods often face challen…"
     },
     {
       "title": "California storms force Rose Parade delay as worst yet to come",
@@ -556,36 +580,12 @@
       "excerpt": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of…"
     },
     {
-      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-12-10T03:10:07.000Z",
-      "excerpt": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are general…"
-    },
-    {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-12-09T12:31:22.000Z",
-      "excerpt": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geologic…"
-    },
-    {
       "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
       "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
       "source": "ScienceDaily — Energy Technology",
       "category": "energy",
       "published": "2026-12-09T12:04:16.000Z",
       "excerpt": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge wit…"
-    },
-    {
-      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-      "source": "ScienceDaily — Geology",
-      "category": "geoscience",
-      "published": "2026-12-08T12:49:00.000Z",
-      "excerpt": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden clim…"
     },
     {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
@@ -634,6 +634,14 @@
       "category": "energy",
       "published": "2026-11-18T12:16:46.000Z",
       "excerpt": "A major breakthrough in superconductivity research has revealed that one of the essential ingredients for electricity to flow without resistance can exist at room temperature. Scientists discovered that electrons can for…"
+    },
+    {
+      "title": "CO 2 injectivity in saline aquifers: A systematic review of controls, impairment mechanisms, assessment methods, and mitigation strategies",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026006482?dgcid=rss_sd_all",
+      "source": "Geoenergy Science and Engineering",
+      "category": "reservoir",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Geoenergy Science and Engineering, Volume 271 Author(s): Lukmon Olakunle Jimoh, Zahiraniza Mustaffa, Iskandar B. Dzulkarnain"
     },
     {
       "title": "Reservoir conditioning during CO 2 -enhanced oil recovery in depleted sandstone reservoirs: Implications for long-term carbon storage and reservoir reuse",
@@ -722,14 +730,6 @@
       "category": "reservoir",
       "published": null,
       "excerpt": "Publication date: April 2027 Source: Geoenergy Science and Engineering, Volume 271 Author(s): Auby Baban, Muhammad Ali, Nurudeen Yekeen, Misbah Khan, Alireza Keshavarz, Stefan Iglauer, Hussein Hoteit"
-    },
-    {
-      "title": "Cooling-plume interaction and thermal short-circuiting in multi-fracture enhanced geothermal systems: A verified thermal-hydraulic model and the limits of surrogate-assisted design",
-      "link": "https://www.sciencedirect.com/science/article/pii/S2949891026006317?dgcid=rss_sd_all",
-      "source": "Geoenergy Science and Engineering",
-      "category": "reservoir",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Geoenergy Science and Engineering, Volume 271 Author(s): Md Mojahidul Islam, James J. Sheng"
     },
     {
       "title": "A review of vertical closed-loop geothermal heating and cooling systems with an Emphasis on the importance of the subsurface",
@@ -852,6 +852,14 @@
       "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Bernd Feller, Marcel Biebl, Anne Giese, Christoph Wieland"
     },
     {
+      "title": "Modified SRC process for ethane recovery from medium- and high-pressure lean natural gas",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126047022?dgcid=rss_sd_all",
+      "source": "Fuel",
+      "category": "processing",
+      "published": null,
+      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jiatong Tan, Chen Wang, Ruogan Chai, Haili Hu"
+    },
+    {
       "title": "Rational design of CoMo/Al 2 O 3 for selective hydrodeoxygenation of methyl palmitate to carbon-retentive renewable fuels",
       "link": "https://www.sciencedirect.com/science/article/pii/S0016236126046557?dgcid=rss_sd_all",
       "source": "Fuel",
@@ -866,14 +874,6 @@
       "category": "processing",
       "published": null,
       "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Min-Jong Ku, Kyeong-Ho Kim, Hyeng-Bin Jeong, Joonwoo Kweon, Hyeng-Bin Moon, Seung-Mo Kim, Chung-Hwan Jeon"
-    },
-    {
-      "title": "Simultaneous dewatering and dechlorination of High-Chlorine coal by Mechanical–Nonuniform thermal treatment",
-      "link": "https://www.sciencedirect.com/science/article/pii/S0016236126047009?dgcid=rss_sd_all",
-      "source": "Fuel",
-      "category": "processing",
-      "published": null,
-      "excerpt": "Publication date: April 2027 Source: Fuel, Volume 435 Author(s): Jialisen Yimanhazi, Jiyun Li, Lingqi Meng, Mingqiang Gao, Keji Wan, Zhenyong Miao"
     }
   ]
 }
